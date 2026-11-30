@@ -1199,6 +1199,7 @@ end)
 ["npc_vj_asrd_queen"] = true,
 ["npc_vj_ss2_jackoverse_soldier_sergeant"] = true,
 ["obj_vj_ss2_jackoverse_soldier_sergeant_drone"] = true,
+["obj_vj_ss2_jackoverse_drone"] = true,
 ["npc_vj_ssc_concept_airelemental"] = true,
 ["npc_vj_ss2_jackoverse_bone_thing"] = true,
 ["npc_vj_ss2_jackoverse_mental"] = true,
