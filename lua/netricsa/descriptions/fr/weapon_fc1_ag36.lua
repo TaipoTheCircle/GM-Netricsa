@@ -2,7 +2,7 @@ G36 ASSAULT RIFLE WTCH AG36 SOUS GRENADE LAUNCHER
 
 
 ARME: G36 avec module AG36
-MUNITIONS:   5.56x45 mm OTAN (primaire) / 40×46 mm grenades à faible vitesse (sous baril)
+MUNITIONS:   5.56x45 mm OTAN (primaire) / 40x46 mm grenades à faible vitesse (sous baril)
 CADENCE DE TIR:    ~750 tours/min
 
 DESCRIPTION:

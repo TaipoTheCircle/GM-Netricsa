@@ -2,7 +2,7 @@ ARCTIC WARFARE L96A1
 
 
 WEAPON: Arctic Warfare L96A1
-AMMO:   7.62×51 mm NATO (.308 Winchester)
+AMMO:   7.62x51 mm NATO (.308 Winchester)
 ROF:    12 shots/min
 WEIGHT: 7.5 kg
 LENGTH: 1,200 mm

@@ -2,7 +2,7 @@ CIRCULATION AUTOMATIQUE M1918 (BAR)
 
 
 ARME: Rifle automatique Browning M1918 (BAR)
-MUNITIONS:   .30-06 Springfield (7.62×63mm)
+MUNITIONS:   .30-06 Springfield (7.62x63mm)
 CADENCE DE TIR:    ~500-650 tours/min
 POIDS: ~7,25 kg
 

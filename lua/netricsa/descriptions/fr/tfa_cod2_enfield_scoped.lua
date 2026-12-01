@@ -2,7 +2,7 @@ RIF LEE-ENFIELD
 
 
 ARME: Lee-Enfield Rifle
-MUNITIONS:   .303 Anglais (7.7×56mm R)
+MUNITIONS:   .303 Anglais (7.7x56mm R)
 CADENCE DE TIR:    ~20-30 tours/min
 POIDS: ~3,96 kg
 

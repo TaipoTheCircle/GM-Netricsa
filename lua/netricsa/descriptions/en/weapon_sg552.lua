@@ -2,7 +2,7 @@ SG-552 ASSAULT RIFLE
 
 
 WEAPON:      SIG SG-552 
-AMMO:        5.56×45mm NATO cartridges
+AMMO:        5.56x45mm NATO cartridges
 ROF:         ~700 rounds / min
 
 DESCRIPTION:

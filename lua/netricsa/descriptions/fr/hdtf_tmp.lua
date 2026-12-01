@@ -2,7 +2,7 @@ MACHINE TACTIQUE
 
 
 ARME: Pistol de machine tactique Steyr TMP
-MUNITIONS:   9×19 mm Parabellum
+MUNITIONS:   9x19 mm Parabellum
 CADENCE DE TIR:    900 tours/min. 
 POIDS: 1,3 kg
 LENGTH: 282 mm au total

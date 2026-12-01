@@ -2,7 +2,7 @@ SG-552 RISQUE D'ASSAULT
 
 
 ARME:      SIG SG-552 
-MUNITIONS:        5.56×45mm Cartouches de l'OTAN
+MUNITIONS:        5.56x45mm Cartouches de l'OTAN
 CADENCE DE TIR:         ~700 tours/min
 
 DESCRIPTION:

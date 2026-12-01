@@ -7,7 +7,7 @@ ROF:    ~900 rounds / min
 
 DESCRIPTION:
 
-A modern modification of the iconic assault rifle, known for its reliability and durability. Redesigned to fire 5.45×39 mm cartridges. Various modules can be attached to it. Developed in 2011 and presented as the assault rifle of the future for the Russian Armed Forces.
+A modern modification of the iconic assault rifle, known for its reliability and durability. Redesigned to fire 5.45x39 mm cartridges. Various modules can be attached to it. Developed in 2011 and presented as the assault rifle of the future for the Russian Armed Forces.
 
 NOTES:
 

@@ -2,12 +2,12 @@ RISQUE D'ASSAULT AK-200
 
 
 ARME:      AK-200 fusil d'assaut
-AMMUNITION:  5,45×39 mm
+AMMUNITION:  5,45x39 mm
 CADENCE DE TIR:         ~900 tours/min
 
 DESCRIPTION:
 
-Une modification moderne du fusil d'assaut emblématique, connu pour sa fiabilité et sa durabilité. Reconçu pour tirer des cartouches de 5,45×39 mm. Divers modules peuvent y être attachés.
+Une modification moderne du fusil d'assaut emblématique, connu pour sa fiabilité et sa durabilité. Reconçu pour tirer des cartouches de 5,45x39 mm. Divers modules peuvent y être attachés.
 
 REMARQUES:
 

@@ -2,7 +2,7 @@ RISQUE D'ASSAULT HK416
 
 
 ARME:      HK416
-AMMUNITION:  5.56×45mm Cartouches de l'OTAN
+AMMUNITION:  5.56x45mm Cartouches de l'OTAN
 CADENCE DE TIR:         ~850 tours/min
 
 DESCRIPTION:

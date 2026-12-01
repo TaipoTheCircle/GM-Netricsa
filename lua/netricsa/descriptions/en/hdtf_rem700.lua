@@ -2,7 +2,7 @@ REMINGTON 700 SNIPER RIFLE
 
 
 WEAPON: Remington 700 Sniper Rifle
-AMMO:   Various calibers: .308 Win (7.62×51 mm), .30-06, .223 Rem, .300 Win Mag, .338 Lapua, etc.
+AMMO:   Various calibers: .308 Win (7.62x51 mm), .30-06, .223 Rem, .300 Win Mag, .338 Lapua, etc.
 ROF:    Single shot 
 WEIGHT: 4.5 kg
 LENGTH: 1300 mm

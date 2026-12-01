@@ -7,7 +7,7 @@ CADENCE DE TIR:        ~20 tours/min
 
 DESCRIPTION:
 
-Mitrailleuse parabellum américaine 9×19 mm. Basé sur le fusil automatique M16, mais utilise une action de boulon flottante, contrairement au prototype M16, qui utilise un système à gaz direct.
+Mitrailleuse parabellum américaine 9x19 mm. Basé sur le fusil automatique M16, mais utilise une action de boulon flottante, contrairement au prototype M16, qui utilise un système à gaz direct.
 
 REMARQUES:
 

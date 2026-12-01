@@ -9,7 +9,7 @@ DESCRIPTION:
 
 An American experimental submachine gun developed by KRISS USA as an improved version of the KRISS Vector. It was first unveiled in 2011. The weapon utilizes the proprietary Super V delayed-blowback system, which directs the bolt’s movement downward, helping to reduce recoil and muzzle climb.
 
-The K10 features a telescoping stock, a redesigned charging handle, ambidextrous controls, and four Picatinny rails. Its modular design allows for caliber conversion between .45 ACP, 9×19mm, and .40 S&W. It was designed to use 13- or 25-round magazines, with the option to use extended magazines as well.
+The K10 features a telescoping stock, a redesigned charging handle, ambidextrous controls, and four Picatinny rails. Its modular design allows for caliber conversion between .45 ACP, 9x19mm, and .40 S&W. It was designed to use 13- or 25-round magazines, with the option to use extended magazines as well.
 
 NOTES:
 

@@ -2,7 +2,7 @@ SR-25 RIVEAU D'AUTORISATION
 
 
 ARME:      SR-25
-MUNITIONS:        7.62×51 Cartouches de l'OTAN
+MUNITIONS:        7.62x51 Cartouches de l'OTAN
 CADENCE DE TIR:         ~20 tours/min
 
 DESCRIPTION:

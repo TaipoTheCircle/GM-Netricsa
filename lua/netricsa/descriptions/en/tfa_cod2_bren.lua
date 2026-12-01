@@ -2,7 +2,7 @@ BREN LIGHT MACHINE GUN
 
 
 WEAPON: Bren Light Machine Gun
-AMMO:   .303 British (7.7×56 mm R)
+AMMO:   .303 British (7.7x56 mm R)
 ROF:    ~500-520 rounds / min
 WEIGHT: ~10 kg
 

@@ -2,7 +2,7 @@ BROWNING AUTOMATIC RIFLE M1918 (BAR)
 
 
 WEAPON: Browning Automatic Rifle M1918 (BAR)
-AMMO:   .30-06 Springfield (7.62×63mm)
+AMMO:   .30-06 Springfield (7.62x63mm)
 ROF:    ~500-650 rounds / min
 WEIGHT: ~7.25 kg
 

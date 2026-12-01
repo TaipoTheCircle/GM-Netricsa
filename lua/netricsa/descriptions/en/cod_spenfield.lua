@@ -2,7 +2,7 @@ LEE-ENFIELD RIFLE
 
 
 WEAPON: Lee-Enfield Rifle
-AMMO:   .303 British (7.7×56mm R)
+AMMO:   .303 British (7.7x56mm R)
 ROF:    ~20-30 rounds / min
 WEIGHT: ~3.96 kg
 

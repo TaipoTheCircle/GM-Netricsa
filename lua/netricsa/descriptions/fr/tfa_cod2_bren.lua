@@ -2,7 +2,7 @@ BREN LUMIÈRE MACHINE GUN
 
 
 ARME: Bren mitrailleuse légère
-MUNITIONS:   .303 Anglais (7.7×56 mm R)
+MUNITIONS:   .303 Anglais (7.7x56 mm R)
 CADENCE DE TIR:    ~500-520 tours/min
 POIDS: ~10 kg
 

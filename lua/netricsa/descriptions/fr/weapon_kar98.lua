@@ -2,7 +2,7 @@ KARABINER 98K
 
 
 ARME:      Kar98k
-AMMUNITION:  7.92×57 mm
+AMMUNITION:  7.92x57 mm
 CADENCE DE TIR:         ~15 tours / min (action de bolt, recharge manuelle après chaque tir)
 
 DESCRIPTION:

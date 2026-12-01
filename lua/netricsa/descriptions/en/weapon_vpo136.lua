@@ -2,12 +2,12 @@ VPO-136 HUNTING CARABINE
 
 
 WEAPON:      VPO-136
-AMMO:        7.62×39 cartridges
+AMMO:        7.62x39 cartridges
 ROF:         ~15 rounds / min
 
 DESCRIPTION:
 
-Self-loading hunting carbine chambered for 7.62×39 cartridges. Based on the Kalashnikov AKM assault rifle, modified to meet the requirements for civilian rifled hunting weapons.
+Self-loading hunting carbine chambered for 7.62x39 cartridges. Based on the Kalashnikov AKM assault rifle, modified to meet the requirements for civilian rifled hunting weapons.
 
 NOTES:
 

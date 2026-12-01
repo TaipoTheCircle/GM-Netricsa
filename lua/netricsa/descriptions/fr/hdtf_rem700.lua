@@ -2,7 +2,7 @@ REMINGTON 700 RISQUES
 
 
 ARME: Remington 700 Sniper Rifle
-MUNITIONS:   Différents calibres: .308 Win (7.62×51 mm), .30-06, .223 Rem, .300 Win Mag, .338 Lapua, etc.
+MUNITIONS:   Différents calibres: .308 Win (7.62x51 mm), .30-06, .223 Rem, .300 Win Mag, .338 Lapua, etc.
 CADENCE DE TIR:    Un seul coup 
 POIDS: 4,5 kg
 LENGTH: 1300 mm

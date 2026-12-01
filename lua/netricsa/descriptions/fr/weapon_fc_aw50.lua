@@ -2,7 +2,7 @@ ACCURACITÉ INTERNATIONALE AW50
 
 
 ARME:   AW50 
-MUNITIONS:     50 BMG (12,7×99 mm OTAN)
+MUNITIONS:     50 BMG (12,7x99 mm OTAN)
 CADENCE DE TIR:      Bolt-action - prise unique
 MAGAZINE: Magazine de boîtes amovibles, 5 tours
 POIDS:   15 kg

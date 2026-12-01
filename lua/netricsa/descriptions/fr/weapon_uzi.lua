@@ -2,7 +2,7 @@ IMI UZI SUBMACHINE GUN
 
 
 ARME:     IMI UZI
-AMMUNITION: Cartouches de parabellum 9×19 mm
+AMMUNITION: Cartouches de parabellum 9x19 mm
 CADENCE DE TIR:        ~600 tours/min
 
 DESCRIPTION:
