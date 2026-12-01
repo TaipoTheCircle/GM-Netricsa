@@ -1,11 +1,11 @@
 WARFARE ARCTIQUE L96A1
 
 
-ARME: Guerre arctique / L96A1
-MUNITIONS:   7,62×51 mm OTAN (308 Winchester)
-CADENCE DE TIR:    12 tirs/min
-POIDS: 7,5 kg
-LENGTH: 1 200 mm
+ARME:           Guerre Arctique L96A1
+MUNITIONS:      7,62x51 mm OTAN (308 Winchester)
+CADENCE DE TIR: 12 tirs / min
+POIDS:          7,5 kg
+LENGTH:         1 200 mm
 
 DESCRIPTION:
 
