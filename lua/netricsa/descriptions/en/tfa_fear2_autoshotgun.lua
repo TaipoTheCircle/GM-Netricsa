@@ -17,4 +17,4 @@ NOTES:
 - The magazine holds 12 rounds (10 rounds in multiplayer mode).
 - Based on a combination of design features from the Heckler & Koch CAWS and the Franchi SPAS-12.
 - Despite its name, it does not feature a fully automatic firing mode.
-- The weapon is reloaded by swapping out the entire magazine rather than loading individual shells—a convenience any soldier would appreciate.
+- The weapon is reloaded by swapping out the entire magazine rather than loading individual shells-a convenience any soldier would appreciate.

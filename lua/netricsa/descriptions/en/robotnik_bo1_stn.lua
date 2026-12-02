@@ -16,4 +16,4 @@ NOTES:
 - Effective against infantry at close to medium ranges.
 - Can utilize either belt or magazine feed, depending on the configuration.
 - Designed by Eugene Stoner.
-- Other configurations—including rifle, carbine, and sustained-fire (tripod-mounted) variants—also existed.
+- Other configurations-including rifle, carbine, and sustained-fire (tripod-mounted) variants-also existed.

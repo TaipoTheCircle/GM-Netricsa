@@ -9,7 +9,7 @@ DESCRIPTION:
 
 An Austro-Hungarian bolt-action rifle, designed by Ferdinand Mannlicher and Otto Schönauer in 1900 and adopted by the Greek Army in 1903. Manufactured by Steyr, the rifle was noted for its high build quality, reliability, and a magazine design that was unconventional for its time. It was intended for infantry use, while a shortened carbine variant was employed by cavalry and other units.
 
-The rifle utilizes a manually operated, rotating bolt action. Its most distinctive feature is the five-round rotary magazine—a Schönauer design—housed within the stock. Cartridges are placed into a rotating mechanism that ensures reliable feeding. The rifle is loaded from the top, either via a stripper clip or by inserting individual rounds. It is equipped with open iron sights, featuring an adjustable rear sight leaf.
+The rifle utilizes a manually operated, rotating bolt action. Its most distinctive feature is the five-round rotary magazine-a Schönauer design-housed within the stock. Cartridges are placed into a rotating mechanism that ensures reliable feeding. The rifle is loaded from the top, either via a stripper clip or by inserting individual rounds. It is equipped with open iron sights, featuring an adjustable rear sight leaf.
 
 NOTES:
 

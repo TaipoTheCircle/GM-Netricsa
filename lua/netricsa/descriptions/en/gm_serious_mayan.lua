@@ -1,7 +1,7 @@
 THE FUTURE SITE OF TEOTIHUACAN, GIANT PIT - MESSAGE
 
 
-Sam, stop! We... we aren't in the city. It looks like we've ended up somewhere before the city was even built... Just a pit. A huge pit—the place where Teotihuacan will eventually be constructed.
+Sam, stop! We... we aren't in the city. It looks like we've ended up somewhere before the city was even built... Just a pit. A huge pit-the place where Teotihuacan will eventually be constructed.
 
 Look at these walls. They don't look natural. Someone dug this pit. Or maybe they didn't... The walls are of unknown origin, and my sensors can't identify the material. It's not stone, not metal, not anything terrestrial. It's something *else*.
 

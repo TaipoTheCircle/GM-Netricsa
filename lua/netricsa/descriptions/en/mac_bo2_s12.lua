@@ -16,7 +16,7 @@ NOTES:
 - Based on the design of the Kalashnikov assault rifle.
 - Chambered for 12/70 mm and 12/76 mm "Magnum" cartridges.
 - Available with 2-, 4-, 5-, and 8-round magazines, as well as higher-capacity options.
-- Some variants are externally almost indistinguishable from a Kalashnikov assault rifle—until you look into the barrel.
+- Some variants are externally almost indistinguishable from a Kalashnikov assault rifle-until you look into the barrel.
 - Semi-automatic firing mode.
 - Standard 10-round magazine; extended 14-round magazine also available.
 - Rate of fire is approximately 468 rounds per minute.

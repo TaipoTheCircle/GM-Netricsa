@@ -15,5 +15,5 @@ NOTES:
 
 - Not to be confused with the German Heckler & Koch G3A3 rifle.
 - The receiver is marked with a 7.62mm caliber designation, though the exact ammunition type has not been officially confirmed.
-- Three rounds per trigger pull—ideal for conserving ammunition.
+- Three rounds per trigger pull-ideal for conserving ammunition.
 - With good marksmanship, it can serve as a substitute for a sniper rifle at medium ranges.

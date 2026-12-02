@@ -11,7 +11,7 @@ By the way, do you see the stepped ziggurats above the horizon? They dominate th
 
 And there's a lake here. Almost calm. But I don't believe in silence in a place Mental visited.
 
-There's also a stone tower here. It leads higher—to the suburbs, where ordinary people once lived. Before Mental got here. Before the Ark-al-Magi mages abandoned this place.
+There's also a stone tower here. It leads higher-to the suburbs, where ordinary people once lived. Before Mental got here. Before the Ark-al-Magi mages abandoned this place.
 
 I, who knew the secrets of the Sirians, once lived here. Mages who could have helped us. But they're gone. Or not quite... Now this tower is the only way up. And up there, Mental's freaks await us, having already seized everything that could be seized.
 

@@ -23,6 +23,6 @@ Son corps ressemble à celui d'un humain, mais ses bras et ses jambes sont de lo
 
 CONSEILS:
 
-- Toujours viser à détruire la tête — sans elle, les Tueuses deviennent moins vigilantes.
+- Toujours viser à détruire la tête - sans elle, les Tueuses deviennent moins vigilantes.
 - Continuez à bouger - debout invite toujours leur embuscade.
 - Écoutez attentivement – leurs lames sur les murs et les plafonds vous avertissent souvent avant de frapper.

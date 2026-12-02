@@ -15,7 +15,7 @@ NOTES:
 
 - Particularly effective against wood and other soft materials.
 - Suitable for cutting large wooden objects.
-- Can be used against unprotected adversaries—including zombies—at very close range, though it requires direct physical contact.
+- Can be used against unprotected adversaries-including zombies-at very close range, though it requires direct physical contact.
 - Produced from 1967 to 1986.
 - Engine displacement: 61 cc.
 - Engine power: approximately 5.5 hp.

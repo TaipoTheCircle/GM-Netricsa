@@ -16,4 +16,4 @@ NOTES:
 - One of the pioneers among light machine guns, appearing even before the First World War.
 - It served in the militaries of approximately 30 countries.
 - The top-mounted magazine gives it a very distinctive silhouette.
-- Production continued until the early 1950s—a true veteran among automatic weapons.
+- Production continued until the early 1950s-a true veteran among automatic weapons.

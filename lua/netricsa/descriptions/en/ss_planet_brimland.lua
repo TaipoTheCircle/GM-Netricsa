@@ -17,7 +17,7 @@ A unique world whose natural conditions are ideal for the existence of giant fly
 
 The planet's landscape is shaped by vast canyons that serve as urban eaves for titanic-sized nesting sites for birds, gigantic mushroom forests that support the weight of multi-ton birds, and abundant open plains, essential for the takeoff and landing of large flying creatures. The food supply includes fields of mega-grains with seeds the size of watermelons, giant insects, and rocky salt flats.
 
-After the conquest of the planet by Mental's forces, Brimland was converted into a military complex. The native giant pigeons became the basis for the creation of the Flying Kleers—hybrid creatures combining the flesh of birds and the skeletons of cattle killed during the bombardment of the planet Kleer. The fusion process is accomplished using "Skin-o-Master" technology, which fuses organic and bony tissues to create obedient and deadly flying soldiers.
+After the conquest of the planet by Mental's forces, Brimland was converted into a military complex. The native giant pigeons became the basis for the creation of the Flying Kleers-hybrid creatures combining the flesh of birds and the skeletons of cattle killed during the bombardment of the planet Kleer. The fusion process is accomplished using "Skin-o-Master" technology, which fuses organic and bony tissues to create obedient and deadly flying soldiers.
 
 After four years of intensive training and genetic adaptation, these creatures were integrated into the Mental Air Force. The planet continues to function as an incubator, where pigeons are raised, crossbred, and trained for deployment to war zones.
 

@@ -7,7 +7,7 @@ Regarde. Le Serpent-Quetzalcoatl, également connu sous le nom de Kukulkan. Il p
 
 A côté se trouve un pilier en pierre sculptée. Une stèle Maya. Une chronique historique, un calendrier, un registre des ancêtres. Si vous trouvez un indice dessus, lisez-le attentivement. Ça pourrait nous dire comment échapper à cette folie.
 
-Plus loin, il y a une idole assise. Une divinité domestique. Ces gars cachent généralement des trésors ou des paquets de santé. Donnez-lui un coup — quelque chose d'utile pourrait abandonner. Ou peut-être rien. Mais ça vaut le coup d'essayer !
+Plus loin, il y a une idole assise. Une divinité domestique. Ces gars cachent généralement des trésors ou des paquets de santé. Donnez-lui un coup - quelque chose d'utile pourrait abandonner. Ou peut-être rien. Mais ça vaut le coup d'essayer !
 
 Une grosse tête de pierre Olmec. Il a un regard sévère. Il vaut mieux lui donner une grande couchette !
 

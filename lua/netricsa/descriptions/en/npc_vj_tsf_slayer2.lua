@@ -23,6 +23,6 @@ Its body resembles that of a human, but its arms and legs are long, sharp blades
 
 TIPS:
 
-- Always aim to destroy the head—without it, Slayers become less vigilant.
+- Always aim to destroy the head-without it, Slayers become less vigilant.
 - Keep moving - standing still invites their ambush.
-- Listen carefully—their blades on the walls and ceilings often warn you before striking.
+- Listen carefully-their blades on the walls and ceilings often warn you before striking.

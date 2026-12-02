@@ -15,7 +15,7 @@ DESCRIPTION:
 
 These arachnids were called "Scorpions" by humans, although the official EDF database calls them "Arachnid Soldiers". However, Scorpion Soldier sounds cooler.
 
-These alien arachnids originate from a distant, harsh planet, where they were the dominant species. They even managed to form an advanced society—at least as advanced as is possible for giant insects.
+These alien arachnids originate from a distant, harsh planet, where they were the dominant species. They even managed to form an advanced society-at least as advanced as is possible for giant insects.
 
 Mental has formed an alliance with their Matriarch, and she provides her warriors to fight for his cause in exchange for allowing her broods to infest the planets they help Mental conquer.
 

@@ -17,4 +17,4 @@ REMARQUES:
 - Le magazine compte 12 tours (10 tours en mode multijoueur).
 - Basé sur une combinaison de caractéristiques de conception du Heckler & Koch CAWS et du Franchi SPAS-12.
 - Malgré son nom, il ne dispose pas d'un mode de tir entièrement automatique.
-- L'arme est rechargée en échangeant l'intégralité du magazine plutôt que de charger des obus individuels — une commodité que tout soldat apprécierait.
+- L'arme est rechargée en échangeant l'intégralité du magazine plutôt que de charger des obus individuels - une commodité que tout soldat apprécierait.

@@ -13,7 +13,7 @@ The FD-99 fires from a closed bolt and is equipped with a low-magnification red-
 
 NOTES:
 
-- Uses the 5.7x28mm cartridge—an unconventional choice for a submachine gun.
+- Uses the 5.7x28mm cartridge-an unconventional choice for a submachine gun.
 - The magazine holds 50 rounds, with a total ammunition capacity of up to 500 rounds.
 - The magazine design is inspired by the FN P90, while the exterior of the receiver resembles the FN F2000.
 - Equipped with a red-dot sight and a side-mounted "LIGHTBRINGER" tactical light.

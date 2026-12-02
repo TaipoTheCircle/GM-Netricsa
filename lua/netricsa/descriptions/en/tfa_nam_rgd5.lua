@@ -9,7 +9,7 @@ DESCRIPTION:
 
 A Soviet offensive-type hand fragmentation grenade, developed and adopted for service in 1954. It is designed to neutralize enemy personnel through the use of casing fragments and a blast wave. It features a compact, oval-shaped body made of thin steel, consisting of two main parts. Compared to the earlier RG-42, it is lighter and has a more streamlined shape.
 
-It consists of a metal casing, an explosive charge, and a time-delay fuze. A fully assembled grenade weighs approximately 310 grams. TNT is used as the explosive filler. Over the years, various fuzes—specifically the UZRG, UZRGM, and UZRGM-2—have been used. Due to its low weight and compact dimensions, it became widely deployed within the Soviet Army and the armed forces of several other nations.
+It consists of a metal casing, an explosive charge, and a time-delay fuze. A fully assembled grenade weighs approximately 310 grams. TNT is used as the explosive filler. Over the years, various fuzes-specifically the UZRG, UZRGM, and UZRGM-2-have been used. Due to its low weight and compact dimensions, it became widely deployed within the Soviet Army and the armed forces of several other nations.
 
 NOTES:
 

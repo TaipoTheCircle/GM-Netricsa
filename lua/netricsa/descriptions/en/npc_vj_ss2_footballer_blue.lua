@@ -21,7 +21,7 @@ After a lengthy trial and irrefutable evidence against him, he was found not gui
 
 Rumor has it that he can be found on Sirius, where he trains Mental's sons in football.
 
-Despite being too rough for regular infantry, some commanders still hire Footballers. However, they don't give them specific orders—they simply let them do what they want. They pursue targets and try to score or throw explosive footballs at them.
+Despite being too rough for regular infantry, some commanders still hire Footballers. However, they don't give them specific orders-they simply let them do what they want. They pursue targets and try to score or throw explosive footballs at them.
 
 TIPS:
 

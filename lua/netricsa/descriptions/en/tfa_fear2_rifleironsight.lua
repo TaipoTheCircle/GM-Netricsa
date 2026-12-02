@@ -17,4 +17,4 @@ NOTES:
 - Does not feature an ACOG optical sight.
 - Magazine capacity is 30 rounds.
 - Uses 5.56x45mm NATO ammunition.
-- Less optics, fewer unnecessary components—more room for old-school aiming.
+- Less optics, fewer unnecessary components-more room for old-school aiming.

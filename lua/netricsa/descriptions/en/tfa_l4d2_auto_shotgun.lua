@@ -9,7 +9,7 @@ DESCRIPTION:
 
 A homemade semi-automatic shotgun, crafted by the Order's gunsmiths following the nuclear war. It features an unconventional design with an exposed revolving cylinder that holds six 12-gauge shells. Instead of a traditional feeding system, it utilizes a unique mechanism with spring-loaded clips to secure the ammunition. It delivers high stopping power at close range and is primarily intended for combat against mutants or adversaries in confined spaces.
 
-The weapon operates via a short-recoil barrel system combined with a toggle-link locking mechanism. After each shot, the action ejects the spent casing and advances the next shell from the cylinder. In the standard configuration, reloading is performed manually—one shell at a time—which is a time-consuming process. Later modifications allow for the use of high-capacity drum or box magazines.
+The weapon operates via a short-recoil barrel system combined with a toggle-link locking mechanism. After each shot, the action ejects the spent casing and advances the next shell from the cylinder. In the standard configuration, reloading is performed manually-one shell at a time-which is a time-consuming process. Later modifications allow for the use of high-capacity drum or box magazines.
 
 NOTES:
 

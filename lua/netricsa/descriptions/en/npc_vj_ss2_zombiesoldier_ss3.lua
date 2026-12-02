@@ -15,9 +15,9 @@ DESCRIPTION:
 
 After witnessing how effectively demon-led zombies decimated entire infantry hordes with miniguns, Mental decided to add these soldiers to his arsenal.
 
-Arachnoids were too large, bulky, and slow for mass deployment. Consequently, Mental forged an alliance with the Lord of Hell, who lent him several types of creatures—including these monstrosities.
+Arachnoids were too large, bulky, and slow for mass deployment. Consequently, Mental forged an alliance with the Lord of Hell, who lent him several types of creatures-including these monstrosities.
 
-These zombies are former Marines who underwent a complex demonic transformation ritual. Unlike standard zombies—which are merely possessed by demons—Commandos were completely remade, becoming a hybrid of human and abyss-spawn.
+These zombies are former Marines who underwent a complex demonic transformation ritual. Unlike standard zombies-which are merely possessed by demons-Commandos were completely remade, becoming a hybrid of human and abyss-spawn.
 
 This Commando variant is distinguished by the gear retained from his service in desert regions. Instead of a green T-shirt, he wears desert-pattern trousers and a distinctive German desert helmet, designed for hot, arid climates. This uniform partially persisted after the demonic transformation, even though its original purpose had long since become irrelevant.
 

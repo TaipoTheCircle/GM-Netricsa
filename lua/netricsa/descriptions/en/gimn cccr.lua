@@ -8,7 +8,7 @@ DESCRIPTION:
 
 An unusual guitar designed to perform the anthem of the Soviet Union. To activate it, simply wave your hand in the air, and the instrument will begin playing the musical composition on its own.
 
-It plays the USSR anthem—featuring both the real-world version and the version from the game "Red Alert 3". It requires no strings, no musical skill, and not even any physical contact with the instrument.
+It plays the USSR anthem-featuring both the real-world version and the version from the game "Red Alert 3". It requires no strings, no musical skill, and not even any physical contact with the instrument.
 
 NOTES:
 

@@ -7,7 +7,7 @@ ROF:    Medium, Semi-Automatic
 
 DESCRIPTION:
 
-A homemade pneumatic weapon, crafted by the inhabitants of the Metro and based on a revolver-style design. It features a unique multi-shot system with eight metal barrels arranged in a revolving configuration. It uses compressed air-stored in a dedicated reservoir—to fire projectiles. The weapon is highly accurate, virtually silent, and allows for the reuse of ammunition.
+A homemade pneumatic weapon, crafted by the inhabitants of the Metro and based on a revolver-style design. It features a unique multi-shot system with eight metal barrels arranged in a revolving configuration. It uses compressed air-stored in a dedicated reservoir-to fire projectiles. The weapon is highly accurate, virtually silent, and allows for the reuse of ammunition.
 
 Arrows are fed into the firing position via the rotating barrel assembly. To increase shot power, the reservoir must be pressurized (pumped up); however, excess pressure will gradually bleed off. The weapon is configured like a crossbow and supports the attachment of various magazines, optical sights, and other mechanisms. It can also fire explosive arrows.
 

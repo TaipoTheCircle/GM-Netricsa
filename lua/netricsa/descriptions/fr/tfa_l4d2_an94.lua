@@ -9,7 +9,7 @@ DESCRIPTION:
 
 Un fusil d'assaut russe développé par Gennady Nikonov dans le cadre du programme "Abakan". Il a été créé pour remplacer la famille des fusils AK-74. Il dispose d'un mécanisme automatique unique avec une "impulsion de recul déplacée", ce qui améliore significativement la précision lors du tir en courtes rafales.
 
-La caractéristique déterminante de l'AN-94 est son mode d'éclatement à deux tours, qui tire à 1 800 tours par minute. Les premier et deuxième tours sont déchargés presque simultanément — avant que le recul ne puisse affecter sensiblement la position de l'arme. En mode standard entièrement automatique, la vitesse d'incendie est d'environ 600 tours par minute. Il est compatible avec les magazines de 30 et 45 tours de l'AK-74, ainsi qu'avec les magazines spécialisés de 60 tours quad-stack.
+La caractéristique déterminante de l'AN-94 est son mode d'éclatement à deux tours, qui tire à 1 800 tours par minute. Les premier et deuxième tours sont déchargés presque simultanément - avant que le recul ne puisse affecter sensiblement la position de l'arme. En mode standard entièrement automatique, la vitesse d'incendie est d'environ 600 tours par minute. Il est compatible avec les magazines de 30 et 45 tours de l'AK-74, ainsi qu'avec les magazines spécialisés de 60 tours quad-stack.
 
 REMARQUES:
 
