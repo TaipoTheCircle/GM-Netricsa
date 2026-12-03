@@ -7,7 +7,7 @@ CADENCE DE TIR:    Une frappe toutes les 0,8 secondes
 
 DESCRIPTION:
 
-L'arme de signature des HellChicks, qui ont travaillé comme designers de mode dans les catacombes de la planète Clear.
+L'arme de signature des HellChicks, qui ont travaillé comme designers de mode dans les catacombes de la planète Kleer.
 
 C'est un trident en métal doré à trois fronts.
 

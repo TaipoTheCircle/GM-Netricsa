@@ -7,7 +7,7 @@ ROF:    One strike every 0.8 seconds
 
 DESCRIPTION:
 
-The signature weapon of the HellChicks, who worked as fashion designers in the catacombs of the planet Clear.
+The signature weapon of the HellChicks, who worked as fashion designers in the catacombs of the planet Kleer.
 
 It is a three-pronged, golden metal trident.
 
