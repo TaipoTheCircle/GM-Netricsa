@@ -1,16 +1,18 @@
-PHEROPOD
+FÉROPODE
 
 
-ARME:      PHEROPOD
-CADENCE DE TIR:         ~1 lancer/sec
+ARME:    Féropode
+CADENCE: ~1 lancer / sec.
 
 DESCRIPTION:
 
-Arme organique utilisée pour contrôler les fourmis. En jetant, les larves libèrent des phéromones qui attirent des fourmis à proximité pour attaquer les ennemis. Serait à la fois un outil de distraction tactique et de soutien offensif.
+Une poche organique extraite du corps d'un Gardien fourmilion. Ces formations contiennent des phéromones spécifiques capables d'influencer le comportement des fourmilions.
 
-REMARQUES:
+Lorsqu'elles sont lancées, ces poches libèrent des phéromones qui attirent les fourmilions se trouvant à proximité, les incitant à attaquer les ennemis. L'objet sert à la fois de moyen tactique pour détourner l'attention et d'outil de soutien offensif.
 
-- Efficace pour contrôler la foule et réorienter l'attention ennemie.
-- Approvisionnement en infini tant que les larves sont disponibles dans l'inventaire.
-- Nécessite un timing et un placement minutieux pour un effet maximum.
-- Meilleur usage dans les zones où des fourmis sont présentes.
+NOTES:
+
+- Efficace pour le contrôle de foule et pour détourner l'attention de l'ennemi.
+- Stock illimité, tant qu'il reste des poches dans l'inventaire.
+- Nécessite de choisir soigneusement le moment et l'endroit pour un effet optimal.
+- À utiliser de préférence dans des zones où des fourmilions sont présents.

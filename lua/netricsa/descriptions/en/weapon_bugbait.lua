@@ -1,16 +1,18 @@
 PHEROPOD
 
 
-WEAPON:      PHEROPOD
-ROF:         ~1 throw/sec
+WEAPON: Pheropod
+ROF:     ~1 throw / sec.
 
 DESCRIPTION:
 
-Organic weapon used to control antlions. Upon throwing, the larvae release pheromones that attract nearby antlions to attack enemies. Serves as both a tactical distraction and offensive support tool.
+An organic sac extracted from the body of an Antlion Guard. These growths contain specific pheromones that can influence the behavior of Antlions.
+
+When thrown, the sac releases pheromones that attract nearby Antlions, compelling them to attack enemies. It serves both as a tactical distraction and as a tool to support an offensive.
 
 NOTES:
 
 - Effective for crowd control and redirecting enemy attention.
-- Infinite supply as long as larvae are available in inventory.
+- Infinite supply, provided there are sacs in your inventory.
 - Requires careful timing and placement for maximum effect.
-- Best used in areas where antlions are present.
+- Best used in areas where Antlions are present.
