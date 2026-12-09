@@ -1,7 +1,7 @@
-STEN SUBMACHINE GUN
+STEN MK II SUBMACHINE GUN
 
 
-WEAPON: STEN Submachine Gun
+WEAPON: STEN Mk II Submachine Gun
 AMMO:   9x19mm Parabellum
 ROF:    Automatic, ~500 rounds / min
 WEIGHT: ~3,18 kg

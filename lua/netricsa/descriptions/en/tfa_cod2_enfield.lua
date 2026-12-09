@@ -1,7 +1,7 @@
-LEE-ENFIELD RIFLE
+LEE-ENFIELD RIFLE NO. 4 MK I
 
 
-WEAPON: Lee-Enfield Rifle
+WEAPON: Lee-Enfield Rifle No. 4 Mk I
 AMMO:   .303 British (7.7x56mm R)
 ROF:    ~20-30 rounds / min
 WEIGHT: ~3.96 kg

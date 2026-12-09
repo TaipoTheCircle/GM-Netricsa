@@ -1,10 +1,10 @@
-RIF LEE-ENFIELD
+LEE-ENFIELD RIFLE NO. 4 MK I
 
 
-ARME: Lee-Enfield Rifle
-MUNITIONS:   .303 Anglais (7.7x56mm R)
-CADENCE DE TIR:    ~20-30 tours/min
-POIDS: ~3,96 kg
+ARME:              Lee-Enfield Rifle No. 4 Mk I
+MUNITIONS:         .303 Anglais (7.7x56mm R)
+CADENCE DE TIR:    ~20-30 tours / min
+POIDS:             ~3,96 kg
 
 DESCRIPTION:
 
@@ -24,3 +24,4 @@ REMARQUES:
 - Le fusil excelle à longue portée, surtout quand il tire sur des cibles isolées.
 - Ce n'est pas une arme automatique, il est donc nécessaire de faire tourner le boulon après chaque tir.
 - Particulièrement adapté pour les tireurs qui sont habiles à utiliser le boulon rapidement et éviter de gaspiller des munitions.
+

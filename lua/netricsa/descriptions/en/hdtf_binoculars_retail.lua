@@ -1,8 +1,8 @@
 BINOCULARS
 
 
-ITEM: Binoculars (optical device)
-AMMO: None
+ITEM:   Binoculars (optical device)
+AMMO:   None
 OPTICS: Typical magnification 4x-10x+ / objective diameter 25-50 mm
 
 DESCRIPTION:

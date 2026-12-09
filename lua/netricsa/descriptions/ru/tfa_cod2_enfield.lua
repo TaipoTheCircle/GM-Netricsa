@@ -1,7 +1,7 @@
-ВИНТОВКА LEE-ENFIELD
+ВИНТОВКА LEE-ENFIELD NO. 4 MK I
 
 
-ОРУЖИЕ:  Винтовка Lee-Enfield
+ОРУЖИЕ:  Винтовка Lee-Enfield No. 4 Mk I
 ПАТРОНЫ: .303 British (7,7x56 мм R)
 СС:      ~20–30 выстрелов / мин.
 ВЕС:     ~3,96 кг.

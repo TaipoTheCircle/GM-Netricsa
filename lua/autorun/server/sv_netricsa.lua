@@ -1014,24 +1014,60 @@ print("[Netricsa] Sync complete. Total enemies: " .. newTotal)
 
     -- Остальной код для трекинга врагов и оружия...
 
-    -- Отслеживание оружия
-    hook.Add("PlayerSpawnedSWEP", "NetricsaTrackWeapon", function(ply, wep)
-if not IsValid(wep) then return end
+-- 🔹 Вспомогательная функция: это выдача оружия игроку (а не спавн в мире)?
+local function IsWeaponGivenToPlayer(ply, wep)
+    if not IsValid(wep) or not IsValid(ply) then return false end
 
-net.Start("Netricsa_AddWeapon")
-    net.WriteString(wep:GetClass())
-net.Broadcast()
-    end)
+    -- ВАЖНО: SpawnedBySpawnMenu == true у оружия, заспавненного в МИРЕ через спавн-меню.
+    -- Но при "выдаче себе" через спавн-меню этот флаг тоже может стоять!
+    -- Поэтому ориентируемся на ВЛАДЕЛЬЦА: если оружие уже у игрока в руках — это выдача.
 
-    -- Отслеживание ПОДБОРА оружия игроком
-    hook.Add("WeaponEquip", "NetricsaTrackPickupWeapon", function(wep, ply)
-if not IsValid(wep) or not IsValid(ply) or not wep:GetClass() then return end
+    local owner = wep:GetOwner()
+    if not IsValid(owner) then return false end
 
-net.Start("Netricsa_AddWeapon")
-    net.WriteString(wep:GetClass())
-    net.WriteString(wep:GetModel() or "models/weapons/w_pistol.mdl")
-net.Send(ply) -- только тому, кто подобрал
-    end)
+    -- Владелец должен быть игроком, и это должен быть тот же игрок, для которого сработал хук
+    if not owner:IsPlayer() then return false end
+    if owner ~= ply then return false end
+
+    -- Дополнительно: оружие должно быть в слоте игрока (а не просто привязано)
+    if wep:GetParent() ~= ply and not ply:HasWeapon(wep:GetClass()) then
+        return false
+    end
+
+    return true
+end
+
+-- ✅ Отслеживание ВЫДАЧИ оружия игроку (через спавн-меню "выдать себе" или give)
+--    Спавн в мире сюда НЕ попадает, т.к. там нет владельца-игрока
+hook.Add("PlayerSpawnedSWEP", "NetricsaTrackWeapon", function(ply, wep)
+    if not IsValid(wep) or not IsValid(ply) then return end
+
+    -- ❌ Оружие заспавнено в мире (нет владельца-игрока) — НЕ сканируем
+    if not IsWeaponGivenToPlayer(ply, wep) then return end
+
+    -- ❌ Явный флаг-исключение
+    if wep.Netricsa_IgnoreScan then return end
+
+    net.Start("Netricsa_AddWeapon")
+        net.WriteString(wep:GetClass())
+    net.Broadcast()
+end)
+
+-- ✅ Отслеживание ПОДБОРА оружия игроком с карты (и любой выдачи через WeaponEquip)
+hook.Add("WeaponEquip", "NetricsaTrackPickupWeapon", function(wep, ply)
+    if not IsValid(wep) or not IsValid(ply) or not wep:GetClass() then return end
+
+    -- ❌ Пропускаем оружие с явным флагом-исключением
+    if wep.Netricsa_IgnoreScan then return end
+
+    -- Примечание: в WeaponEquip владелец уже установлен, и это всегда игрок,
+    -- поэтому дополнительная проверка на владельца не нужна.
+
+    net.Start("Netricsa_AddWeapon")
+        net.WriteString(wep:GetClass())
+        net.WriteString(wep:GetModel() or "models/weapons/w_pistol.mdl")
+    net.Send(ply) -- только тому, кому выдали/кто подобрал
+end)
 
     -- Специальные NPC
     hook.Add("OnEntityCreated", "NetricsaTrackSpecialNPCs", function(ent)

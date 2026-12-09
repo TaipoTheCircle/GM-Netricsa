@@ -1,7 +1,7 @@
-STEN SOUS-MACHINE GUN
+STEN MK II SOUS-MACHINE GUN
 
 
-ARME: Gun sous-machine STEN
+ARME: Gun sous-machine STEN MK II
 MUNITIONS:   Parabellum 9x19mm
 CADENCE DE TIR:    Automatique, ~500 tours / min
 POIDS: ~3,18 kg

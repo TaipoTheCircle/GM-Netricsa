@@ -1,21 +1,18 @@
-WEBLEY MK IV REVOLVER
+WEBLEY MK VI REVOLVER
 
 
-WEAPON: Webley Mk IV Revolver
-AMMO:   .455 Webley Mk II
-ROF:    ~20-30 rounds / min
-WEIGHT: ~1,1 kg
+WEAPON: Webley Mk VI Revolver
+AMMO:   .455 Webley
+ROF:    40 rounds per minute
 
 DESCRIPTION:
 
-The Webley Mk IV, also known as the Boer War Model, is a British break-action revolver adopted in 1899. It saw widespread use by British troops during the Second Boer War and earned a reputation as a reliable and powerful military revolver.
-
-The revolver uses the powerful .455 Webley Mk II cartridge and has a six-shot cylinder. The break-action design allows the spent cartridges to be ejected simultaneously when the revolver is opened, significantly speeding up reloading compared to revolvers where the cylinder must be loaded through a separate door.
-
-The Webley Mk IV operates in double-action mode, so a single pull of the trigger is sufficient for each shot. The revolver was characterized by its robust construction and high reliability, making it particularly suitable for military service.
+A British military revolver developed by Webley & Scott and adopted for service in 1915. It is characterized by its robust construction, distinctive angular grip, and a hinged-frame design that automatically ejects spent casings. Due to its reliability and the powerful .455 Webley cartridge, it saw widespread use among British military personnel.
 
 NOTES:
 
-- The powerful .455 Webley provides excellent stopping power at close range.
-- The break-open frame and automatic six-casing ejection allow for relatively quick reloading.
-- Best suited for close-quarters combat, although the iron sights allow for fairly accurate shooting.
+- The cylinder holds 6 rounds.
+- Features a double- and single-action mechanism.
+- To reload, the frame is hinged upward, which simultaneously ejects spent casings.
+- The barrel length is 6 inches.
+- Adopted for service in 1915.
