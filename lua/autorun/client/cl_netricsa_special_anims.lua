@@ -461,6 +461,22 @@ SPECIAL_ANIMATIONS = {
         sequence = "idle_angry", 
         fallback = "Idle"    
     },
+                                                                        ["npc_vj_sscr_walker_artillery"] = {
+        sequence = "walkbig", 
+        fallback = "Idle"    
+    },
+                                                                        ["npc_vj_ssc_walker_female"] = {
+        sequence = "walkbig", 
+        fallback = "Idle"    
+    },
+                                                                        ["npc_vj_ssc_walker_big"] = {
+        sequence = "walkbig", 
+        fallback = "Idle"    
+    },
+                                                                            ["npc_vj_ssc_walker_orange"] = {
+        sequence = "walkbig", 
+        fallback = "Idle"    
+    },
                                                                                                                                                             ["npc_vj_ss2_harpy"] = {
         sequence = "loadingscreen", 
         fallback = "Idle"   

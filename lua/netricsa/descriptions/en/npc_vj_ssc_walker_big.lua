@@ -14,6 +14,7 @@ THREAT:     high
 DESCRIPTION:
 
 A biological mechanism grown in Mental's bio-tanks. Its genome is programmed to give it biologically grown mechanical parts and side slots where rocket launchers are attached and directly connected to its nervous system.
+
 Adjusted to attack without thinking.
 
 TIPS:
