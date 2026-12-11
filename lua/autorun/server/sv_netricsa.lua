@@ -548,6 +548,12 @@ local FRIENDLY_NPCS = {
 ["npc_vj_hqr_blood_barney_wounded"] = true,
 ["npc_vj_hlr1a_ted"] = true,
 ["npc_vj_hlr1a_ted_new"] = true,
+["npc_vj_granny_spectral_rat"] = true,
+["npc_vj_granny_spider_wall"] = true,
+["npc_vj_ss2_sirius_car05_blue"] = true,
+["npc_vj_ss2_sirius_car05_yellow"] = true,
+["npc_vj_ss2_sirius_car05_green"] = true,
+["npc_vj_ss2_sirius_car05_red"] = true,
 ["npc_vj_ss2_jackoverse_kungfumaster"] = true,
 }
 
@@ -1247,6 +1253,9 @@ end)
 ["npc_turok_giganotosaurus_2006"] = true,
 ["npc_vj_ss2_pyramidslow"] = true,
 ["obj_ss2_zeppelin"] = true,
+["npc_vj_granny_grandma"] = true,
+["npc_vj_granny_angela_spider"] = true,
+["npc_vj_ss2_jackoverse_darkmartialarts_master"] = true,
     }
 
 local function AnnounceSpecialNPC(ent)
