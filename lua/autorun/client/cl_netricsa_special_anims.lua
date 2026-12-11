@@ -445,7 +445,11 @@ SPECIAL_ANIMATIONS = {
         sequence = "idle_all_angry", 
         fallback = "Idle"    
     },
-                                                        ["npc_vj_turok_kein_solder_sniper"] = {
+                                                        ["npc_vj_mer_scarycrow"] = {
+        sequence = "look_around", 
+        fallback = "Idle"    
+    },
+                                                            ["npc_vj_turok_kein_solder_sniper"] = {
         sequence = "idle_all_angry", 
         fallback = "Idle"    
     },
