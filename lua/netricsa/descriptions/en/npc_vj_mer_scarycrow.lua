@@ -13,7 +13,7 @@ THREAT:       High
 
 DESCRIPTION:
 
-An animated straw effigy, brought to life by Zarok’s magic to guard the fields. At first glance, it appears quite peculiar: a tattered blue shirt, a body made of straw, and a chilling, sack-like head that resembles a skull adorned with protruding spikes. Yet, beneath this bizarre exterior lies a highly dangerous creature, ready to dispatch any uninvited guest.
+An animated straw effigy, brought to life by Zarok's magic to guard the fields. At first glance, it appears quite peculiar: a tattered blue shirt, a body made of straw, and a chilling, sack-like head that resembles a skull adorned with protruding spikes. Yet, beneath this bizarre exterior lies a highly dangerous creature, ready to dispatch any uninvited guest.
 
 A traveler encountering these beings for the first time might be forgiven for finding them rather charming—perhaps even elegant—but doing so would be a grave mistake. In the blink of an eye, they can transform into a terrifying engine of war, equipped with sinister steel claws designed to pierce their victims in precise, lethal spots. If your combat skills are up to the task, the most effective approach is to set these creatures ablaze; driving a stake through one should finish the job for good!
 
