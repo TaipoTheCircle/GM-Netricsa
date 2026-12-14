@@ -1,7 +1,7 @@
 WHITE BULLSOLDIER
 
 
-CLASS:      White Bullsoldier
+CLASS:      White BullSoldier
 METABOLISM: Mammalian
 PERCEPTION: Trained Soldier
 SIZE:       12 ft

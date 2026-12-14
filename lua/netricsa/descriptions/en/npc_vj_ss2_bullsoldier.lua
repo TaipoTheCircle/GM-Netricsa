@@ -1,7 +1,7 @@
 BULLSOLDIER
 
 
-CLASS:      Bullsoldier
+CLASS:      BullSoldier
 METABOLISM: Mammalian
 PERCEPTION: Trained Soldier
 SIZE:       12 ft

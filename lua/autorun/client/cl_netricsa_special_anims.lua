@@ -348,6 +348,11 @@ SPECIAL_ANIMATIONS = {
         fallback = "Idle"   
         
     },
+                                                                                                                        ["npc_vj_ss2_jackoverse_witch_meme"] = {
+        sequence = "fire", 
+        fallback = "Idle"   
+        
+    },
                                                                                                             ["npc_vj_ssc_mancubus_daedabus"] = {
         sequence = "Idle", 
         fallback = "Idle"   

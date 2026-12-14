@@ -1,7 +1,7 @@
 DYNJA THE ALCHEMIST OF MAGNOR
 
 
-CLASS:      Dynja the Alchemist
+CLASS:      Dynja The Alchemist
 METABOLISM: Mammal, Former Beauty
 PERCEPTION: Witch
 SIZE:       4,6 ft

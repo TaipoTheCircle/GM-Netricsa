@@ -1256,6 +1256,7 @@ end)
 ["npc_vj_granny_grandma"] = true,
 ["npc_vj_granny_angela_spider"] = true,
 ["npc_vj_ss2_jackoverse_darkmartialarts_master"] = true,
+["npc_vj_ss2_jackoverse_witch_meme"] = true,
     }
 
 local function AnnounceSpecialNPC(ent)

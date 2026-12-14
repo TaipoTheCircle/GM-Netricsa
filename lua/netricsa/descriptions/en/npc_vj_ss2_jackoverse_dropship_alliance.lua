@@ -1,9 +1,9 @@
-RESISTANCE APC 404-818 DROPSHIP
+Alliance APC 404-818 DROPSHIP
 
 
-CLASS:      Resistance APC 404-818 Dropship
+CLASS:      Alliance APC 404-818 Dropship
 METABOLISM: Air Transport Unit, Armored Drop Pod
-PERCEPTION: Landing Transport / Resistance Airborne Armored Personnel Carrier
+PERCEPTION: Landing Transport / Alliance Airborne Armored Personnel Carrier
 SIZE:       19,7 ft
 ENDURANCE:  Very High
 HOSTILITY:  Low
@@ -13,7 +13,7 @@ THREAT:     High
 
 DESCRIPTION:
 
-This is a trophy captured by the Resistance from Mental's army. Externally, it is almost identical to the original, but has now been completely repainted in blue-the signature color of the Rebels. All the intimidating Horde logos have been carefully erased, and in their place are the Resistance "H" markings.
+This is a trophy captured by the Alliance from Mental's army. Externally, it is almost identical to the original, but has now been completely repainted in blue-the signature color of the Rebels. All the intimidating Horde logos have been carefully erased, and in their place are the Alliance "H" markings.
 
 Inside, it's all the same armored comfort that Mental once designed: a jacuzzi, leather chairs, a plasma TV. But now it's occupied not by Mental's armored soldiers, but by Russian rebels. They fly on missions, transport supplies, and sometimes simply cruise around, enjoying a comfort they've never had before.
 
