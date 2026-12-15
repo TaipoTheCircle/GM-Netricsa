@@ -13,7 +13,7 @@ THREAT:       Very High
 
 DESCRIPTION:
 
-A Gonome is a grotesque evolutionary stage of an organism infected by an Earth-originating headcrab. Unlike Xen-native headcrab variants—which fuse with the host's skull and remain attached for the duration of the host's life—Earth-originating headcrabs are capable of utilizing various bodies, acting as a form of parasitic "jockey".
+A Gonome is a grotesque evolutionary stage of an organism infected by an Earth-originating headcrab. Unlike Xen-native headcrab variants-which fuse with the host's skull and remain attached for the duration of the host's life-Earth-originating headcrabs are capable of utilizing various bodies, acting as a form of parasitic "jockey".
 
 Judging by the structure of its legs and the facial features visible beneath the headcrab, this specific variant of a Gonome likely emerged from the fusion of an Earth-originating headcrab with one of the Combine's alien species. The host's body has undergone significant alterations, and its back is covered in distinctive, spore-like growths.
 
