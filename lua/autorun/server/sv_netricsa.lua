@@ -555,6 +555,8 @@ local FRIENDLY_NPCS = {
 ["npc_vj_ss2_sirius_car05_green"] = true,
 ["npc_vj_ss2_sirius_car05_red"] = true,
 ["npc_vj_ss2_jackoverse_kungfumaster"] = true,
+["obj_ss2_train"] = true,
+["obj_ss2_train_old"] = true,
 }
 
 -- 🔹 НОВАЯ ФУНКЦИЯ ДЛЯ ПРОВЕРКИ DRGBASE NPC
@@ -1257,6 +1259,8 @@ end)
 ["npc_vj_granny_angela_spider"] = true,
 ["npc_vj_ss2_jackoverse_darkmartialarts_master"] = true,
 ["npc_vj_ss2_jackoverse_witch_meme"] = true,
+["obj_ss2_train"] = true,
+["obj_ss2_train_old"] = true,
     }
 
 local function AnnounceSpecialNPC(ent)
