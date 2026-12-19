@@ -1,0 +1,25 @@
+IRON GOLEM
+
+
+CLASS:         Iron Golem
+METABOLISM:    Mechanical / magical
+PERCEPTION:    Construct
+SIZE:          ~2.1 m (height)
+ENDURANCE:     Extreme (5000 HP)
+HOSTILITY:     High
+WEAPONS:       Metal fists
+REWARD:        10025
+THREAT:        Extreme
+
+DESCRIPTION:
+
+A heavy mechanical golem with massive metal plates and glowing components, capable of withstanding prolonged fire.
+
+This specimen is recorded among the creatures of the WOW expansion.
+
+It seeks to close to its effective melee range.
+
+TIPS:
+
+- Keep your distance and fire after the enemy completes its attack.
+- A lack of blood does not mean your hits are ineffective.

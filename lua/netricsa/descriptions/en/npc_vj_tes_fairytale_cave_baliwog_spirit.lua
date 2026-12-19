@@ -1,0 +1,29 @@
+CAVE BALIWOG SPIRIT
+
+
+CLASS:         Cave Baliwog (Spirit)
+METABOLISM:    Ethereal
+PERCEPTION:    Spectral entity
+SIZE:          ~0.5 m (height)
+ENDURANCE:     Very low (18 HP)
+HOSTILITY:     High
+WEAPONS:       Jaws
+REWARD:        50 FC
+THREAT:        Low
+
+DESCRIPTION:
+
+A low reptilian creature suited to moving through confined terrain, approaching adversaries rapidly.
+
+The spectral manifestation retains its original form but does not follow ordinary physiology.
+
+This specimen occurs among the inhabitants of the Fairy Tale.
+
+It seeks to close to its effective melee range.
+
+TIPS:
+
+- Keep your distance and fire after the enemy completes its attack.
+- A lack of blood does not mean your hits are ineffective.
+- Highly resistant to frost.
+- Highly resistant to poison.

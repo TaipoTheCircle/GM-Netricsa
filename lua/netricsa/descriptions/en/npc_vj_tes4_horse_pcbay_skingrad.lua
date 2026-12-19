@@ -1,0 +1,23 @@
+MY BAY HORSE FROM NIRN
+
+
+CLASS:         Horse
+METABOLISM:    Animal
+PERCEPTION:    Terrestrial fauna
+SIZE:          ~2 m (height)
+ENDURANCE:     High (250 HP)
+HOSTILITY:     Conditional
+WEAPONS:       Hooves
+REWARD:        525
+THREAT:        Moderate
+
+DESCRIPTION:
+
+A swift riding animal that normally does not initiate combat but can defend itself with its hooves when attacked directly.
+
+It does not always attack first, but may defend itself when threatened.
+
+TIPS:
+
+- Keep a safe distance and avoid provoking it first.
+- Do not approach too closely. Its swing covers a wide area in front of its body.

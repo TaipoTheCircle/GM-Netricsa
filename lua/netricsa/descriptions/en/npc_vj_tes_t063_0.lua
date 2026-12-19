@@ -1,0 +1,27 @@
+WRAITH FROM NIRN
+
+
+CLASS:         Wraith
+METABOLISM:    Ethereal
+PERCEPTION:    Spectral entity
+SIZE:          ~1.9 m (height)
+ENDURANCE:     Very high (400 HP)
+HOSTILITY:     High
+WEAPONS:       Spectral strikes, magic, spectral sword, frost magic, health absorption, silence
+REWARD:        950
+THREAT:        Very high
+
+DESCRIPTION:
+
+A manifested spirit enveloped in drapery that floats above the ground and uses magic or spectral weapons.
+
+The spectral manifestation retains its original form but does not follow ordinary physiology.
+
+It can attack at range and switch to close combat when a target approaches.
+
+TIPS:
+
+- Use cover and change direction when it prepares a ranged attack.
+- Keep your distance and fire after the enemy completes its attack.
+- A lack of blood does not mean your hits are ineffective.
+- Highly resistant to frost.
