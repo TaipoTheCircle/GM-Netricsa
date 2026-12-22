@@ -15,15 +15,13 @@ DESCRIPTION:
 
 Xivilai are tall and powerful Daedra known for their pride and martial nature. During the Oblivion Crisis they served among Mehrunes Dagon's forces. They are capable of wielding weapons and magic.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
-Additional abilities: protective barrier, summoning.
+Its abilities are not limited to the attacks described above. Further recorded powers: protective barrier, summoning.
 
 A tall humanoid Daedra with powerful arms capable of wielding weapons and spells.
 
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

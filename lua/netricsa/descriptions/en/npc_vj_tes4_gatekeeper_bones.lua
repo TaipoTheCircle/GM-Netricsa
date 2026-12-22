@@ -17,5 +17,5 @@ The Skeletal Gatekeeper is the animated remains of the guardian of the Gates of 
 
 TIPS:
 
-- Watch for the attack wind-up and preserve a route of retreat.
-- Absence of blood does not mean injuries are harmless.
+- Watch its movements before it strikes. Make sure there's somewhere to step back.
+- It has no ordinary bleeding wounds, but that doesn't make it invulnerable.

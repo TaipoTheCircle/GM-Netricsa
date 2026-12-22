@@ -17,13 +17,11 @@ A Daedric spirit holding flame in humanoid form, requiring neither blood nor con
 
 A magical being of Axis, found among the world’s elemental creatures and wraiths.
 
-It can attack at range and switch to close combat when a target approaches.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
-- Highly resistant to fire.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- It is highly resistant to fire; don't rely on flames alone.

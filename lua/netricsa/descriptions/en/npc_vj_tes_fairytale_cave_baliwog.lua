@@ -17,10 +17,6 @@ A low reptilian creature suited to moving through confined terrain, approaching 
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Trembling Burrow - Overgrown Marsh, The Valley.
 
-It seeks to close to its effective melee range.
-
-Its body shape and manner of movement may help conserve energy in its native waters.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

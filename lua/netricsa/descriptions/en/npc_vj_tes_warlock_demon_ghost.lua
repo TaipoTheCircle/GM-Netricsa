@@ -17,19 +17,15 @@ A hovering horned skull sustained by magic, capable of spell attacks despite its
 
 During the Warlock storyline, this being is encountered in Demonic Wastes, one of the dangerous places explored in the search for secret magical knowledge.
 
-The spectral manifestation retains its original form but does not follow ordinary physiology.
+The apparition retains the outline of its former body, but the laws of living anatomy no longer apply to it.
 
 The creature is recorded among the Warlock encounters.
 
 Its principal threat comes from ranged attacks.
 
-Several variants exist with differences in appearance or combat characteristics.
-
-A bond with the place of death may anchor the spirit in the mortal world.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Watch the air. Ground obstacles may not stop it.
-- A lack of blood does not mean your hits are ineffective.
-- Highly resistant to fire.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Look above you as well as ahead. Ground obstacles won't necessarily halt a flier.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- It is highly resistant to fire; don't rely on flames alone.

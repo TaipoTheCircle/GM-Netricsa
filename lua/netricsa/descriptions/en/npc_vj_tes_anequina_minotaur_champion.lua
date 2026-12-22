@@ -15,6 +15,8 @@ DESCRIPTION:
 
 A massive horned warrior with ornaments on arms, chest and head.
 
+Magic gives this creature a means of affecting opponents without a physical weapon. Its spell repertoire deserves as much attention as the shape of the body itself.
+
 TIPS:
 
-- Watch for the attack wind-up and preserve a route of retreat.
+- Watch its movements before it strikes. Make sure there's somewhere to step back.

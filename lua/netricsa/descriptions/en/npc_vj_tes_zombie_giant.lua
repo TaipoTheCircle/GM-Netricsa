@@ -17,4 +17,4 @@ This exceptional infected creature displays green-tinted decaying flesh, exposed
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

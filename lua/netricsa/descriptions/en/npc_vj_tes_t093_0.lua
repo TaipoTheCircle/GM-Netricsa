@@ -15,12 +15,10 @@ DESCRIPTION:
 
 Lame Corprus victims suffer from a supernatural disease associated with Dagoth Ur. Corprus alters body and mind, leaving some sufferers in a horrifying condition. In Morrowind, Divayth Fyr studies the disease in his Corprusarium.
 
-It seeks to close to its effective melee range.
+Under Temple law, victims of the divine disease are sent to Divayth Fyr's Corprusarium beneath Tel Fyr. The wizard studies the illness precisely because it can disfigure the body and mind while conferring immunity to other diseases. The progress of Corprus varies enormously between victims.
 
 A creature severely deformed by Corprus disease, whose asymmetry restricts movement but leaves its heavy limbs dangerous.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

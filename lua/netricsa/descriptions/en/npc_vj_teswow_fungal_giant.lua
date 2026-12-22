@@ -15,14 +15,8 @@ DESCRIPTION:
 
 A huge fungal-bodied creature with powerful arms and unusual physiology, dangerous at close range.
 
-This unusually large specimen has increased reach and durability.
-
-This specimen is recorded among the creatures of the WOW expansion.
-
-It seeks to close to its effective melee range.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+Its unusually large frame gives this specimen greater reach and allows it to withstand more damage than smaller relatives.
 
 TIPS:
 
-- Do not approach too closely. Its swing covers a wide area in front of its body.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.

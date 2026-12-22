@@ -15,12 +15,6 @@ DESCRIPTION:
 
 A low reptile with a long tail and body spines, relying on mobility and sudden close-range attacks.
 
-This specimen is recorded among the creatures of the WOW expansion.
-
-It seeks to close to its effective melee range.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

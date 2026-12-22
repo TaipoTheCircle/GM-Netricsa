@@ -15,7 +15,9 @@ DESCRIPTION:
 
 An unnatural creature resembling the animated remains of an aquatic beast. Its name suggests Sload necromancers may have played a part in its creation.
 
+It relies mainly on direct contact with its opponent. The actual reach of its attacks is a more useful guide than its appearance alone.
+
 TIPS:
 
-- Avoid close encounters in deep water.
-- Absence of blood does not mean injuries are harmless.
+- Avoid letting it close on you in deep water.
+- It has no ordinary bleeding wounds, but that doesn't make it invulnerable.

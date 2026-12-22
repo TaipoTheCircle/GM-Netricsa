@@ -17,12 +17,8 @@ A slender hoofed animal adapted for fast running, generally avoiding combat.
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in The Valley.
 
-Under normal circumstances this creature does not initiate combat.
-
-Several variants exist with differences in appearance or combat characteristics.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+It has no interest in starting a fight under ordinary circumstances.
 
 TIPS:
 
-- Do not provoke the creature unnecessarily.
+- Don't pick an unnecessary fight with this animal.

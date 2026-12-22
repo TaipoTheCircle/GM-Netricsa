@@ -19,4 +19,4 @@ Herd animals graze Cyrodiil's plains and mountain pastures. Thick coats, broad b
 
 TIPS:
 
-- Avoid disturbing the animal near its feeding grounds.
+- Leave the animal in peace at its feeding grounds.

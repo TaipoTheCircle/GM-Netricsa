@@ -13,16 +13,12 @@ THREAT:        Low
 
 DESCRIPTION:
 
-A magically reanimated corpse with decaying flesh that continues moving even after losing body parts.
+Death has done little to improve the appearance of this creature. Its flesh is decaying, but the magic imposed upon the corpse still allows it to move after suffering injuries that would cripple a living opponent.
 
-This inhabitant is found among the dangers of the labyrinth of Axis, home to undead, predators and unusual magical beings.
-
-It seeks to close to its effective melee range.
-
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
+In the labyrinth of Axis, encounters are rarely limited to a single species. Undead, strange magical beings and predators wander its passages; this is one of the dangers recorded there.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- Increased vulnerability to fire.
-- Highly resistant to poison.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Fire is especially effective against it.
+- Poison is a poor choice against this specimen.

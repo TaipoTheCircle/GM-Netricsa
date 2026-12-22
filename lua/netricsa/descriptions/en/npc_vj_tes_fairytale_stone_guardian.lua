@@ -17,13 +17,11 @@ A moving stone figure armed to guard passages, its solid shell unaffected by ord
 
 Stone guardians protect important routes through the Valley. Vitar must overcome them while seeking the keys needed to advance.
 
-It does not always attack first, but may defend itself when threatened.
-
-Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
-- Highly resistant to fire.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- It is highly resistant to fire; don't rely on flames alone.

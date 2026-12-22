@@ -15,12 +15,10 @@ DESCRIPTION:
 
 Sheep are domestic livestock of Cyrodiil. Farms and small settlements raise them for wool and meat. Flocks are a familiar part of the province's rural life.
 
-Under normal circumstances this creature does not initiate combat.
+It has no interest in starting a fight under ordinary circumstances.
 
 A domestic hoofed animal protected by thick fleece and normally peaceful.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Do not provoke the creature unnecessarily.
+- Don't pick an unnecessary fight with this animal.

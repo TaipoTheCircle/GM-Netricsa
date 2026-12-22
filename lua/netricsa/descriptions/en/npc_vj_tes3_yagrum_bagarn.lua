@@ -17,8 +17,6 @@ Yagrum Bagarn is the last known living Dwemer. After his people vanished, he fou
 
 The Dwemer’s disease-stricken body rests on a many-legged metal support that allows him to move.
 
-Its appearance and equipment may reveal much about its origin and occupation.
-
 TIPS:
 
-- Do not pursue the peaceful creature.
+- Let the peaceful creature escape.

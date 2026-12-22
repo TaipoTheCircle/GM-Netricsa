@@ -15,10 +15,10 @@ DESCRIPTION:
 
 The Grey Tiger is distinguished by grey colouring.
 
-Cats conceal themselves among Cyrodiil's cliffs, trees and long grass. Flexible spines, strong hindquarters and gripping claws suit short, rapid pursuits. Naturalists believe coat differences reflect hunting grounds and the isolation of particular populations.
+The cliffs, tall grass and woodland of Cyrodiil provide cover for its feline predators. A supple spine, muscular hindquarters and gripping claws allow them to make short, sudden pursuits. Coat differences are thought to reflect the separation of local populations.
 
 Bands in the coat break up the body’s outline among vegetation.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

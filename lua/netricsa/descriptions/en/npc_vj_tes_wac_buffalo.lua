@@ -15,8 +15,8 @@ DESCRIPTION:
 
 Herd animals graze Cyrodiil's plains and mountain pastures. Thick coats, broad bodies and sturdy hooves protect them from bad weather and help them cross rocky slopes. They may stay close to sheltered valleys in colder seasons.
 
-Local records describe individuals known as Buffalo, Female Buffalo.
+Among the recorded varieties are Buffalo, Female Buffalo.
 
 TIPS:
 
-- Avoid disturbing the animal near its feeding grounds.
+- Leave the animal in peace at its feeding grounds.

@@ -13,19 +13,19 @@ THREAT:        Very high
 
 DESCRIPTION:
 
-In Morrowind, goblins inhabit the passages beneath Mournhold. During Tribunal the Nerevarine discovers a goblin army there, organised into bands with officers, commanders and war durzogs.
+In the tunnels beneath Mournhold, goblins have been known to assemble an organised army. The Nerevarine encountered such forces during the events in Tribunal; their ranks included officers, commanders and trained war durzogs.
 
-It can attack at range and switch to close combat when a target approaches.
+Fedris Hler, who investigated the goblin forces in Mournhold, reported a considerable range of body sizes and abilities among them. Reports from Godsreach described their presence in the sewers, and the same forces kept trained durzogs. Their appearance beneath the capital was more serious than an accidental infestation.
 
-Additional abilities: healing.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
-An intelligent cave-dwelling humanoid using simple weapons. Goblins divide roles between warriors, shamans and chiefs, and rival tribes fight each other.
+In addition to its offensive abilities, it can restore its own health by magical means.
 
-Its appearance and equipment may reveal much about its origin and occupation.
+Goblin warriors, shamans and chiefs form distinct ranks in a tribe. Although their weapons are often simple, these creatures possess intelligence and fight for their own kind. The rival clans have no intention of sharing the same underground territory.
 
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
-- Highly resistant to fire.
-- Rival tribes can fight one another. Durzogs defend their own tribe.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- It is highly resistant to fire; don't rely on flames alone.
+- Remember the goblin feuds: a durzog defends its own clan, and enemy tribes can fight each other.

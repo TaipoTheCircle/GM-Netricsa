@@ -15,6 +15,8 @@ DESCRIPTION:
 
 Xiastim is a tall humanoid clad in golden armour. His attire and imposing figure suggest high standing among his kin, although his origins remain mysterious.
 
+Magic gives this creature a means of affecting opponents without a physical weapon. Its spell repertoire deserves as much attention as the shape of the body itself.
+
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

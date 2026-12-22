@@ -17,8 +17,6 @@ Cubs inhabit the werewolf packs of the Jerall Mountains, including the area arou
 
 Individuals of this species vary considerably in size.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
 - Avoid being caught among the adult members of a pack.

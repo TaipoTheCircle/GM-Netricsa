@@ -21,13 +21,7 @@ This possessed variant acts under an unnatural influence.
 
 The creature is recorded among the Warlock encounters.
 
-It seeks to close to its effective melee range.
-
-Several variants exist with differences in appearance or combat characteristics.
-
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.

@@ -15,8 +15,8 @@ DESCRIPTION:
 
 An unusual spectral version of the living cheese found in the labyrinth of Axis. This inhabitant retains the outline of a cheese wheel and evades approaching travellers.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+No active armament is recorded for this specimen. Do not equate that observation with complete harmlessness.
 
 TIPS:
 
-- Do not pursue the peaceful creature.
+- Let the peaceful creature escape.

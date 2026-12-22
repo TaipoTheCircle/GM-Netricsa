@@ -13,18 +13,13 @@ THREAT:        High
 
 DESCRIPTION:
 
-An intelligent cave-dwelling humanoid using simple weapons. Goblins divide roles between warriors, shamans and chiefs, and rival tribes fight each other.
+Baba Yaga inhabits the Rotten Swamp, far from the comfortable dwellings of ordinary folk. She is one of the figures encountered on Vitar's travels through the world of the Fairy Tale.
 
-This named fairy-tale adversary appears here as a humanoid with a distinctive unusual appearance.
+According to the events of Vitar's journey, the witch knows the secret of Koschei's immortality and can direct the hero towards the weapon capable of defeating him. Her willingness to help depends on her relationship with Vitar. This is a rare encounter where listening to one's interlocutor may be far more useful than attacking on sight.
 
-Baba Yaga dwells in the Rotten Swamp and knows the secret of Koschei's immortality. During Vitar's travels she reveals which weapon can defeat Koschei. Her assistance depends on her relationship with the hero.
-
-It does not always attack first, but may defend itself when threatened.
-
-Its appearance and equipment may reveal much about its origin and occupation.
+Do not mistake her conditional hostility for helplessness: her arsenal includes lightning, as well as ordinary weapons.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
+- Don't provoke her unnecessarily; in the Fairy Tale, she can provide valuable information.
+- Use cover if she prepares a lightning attack.

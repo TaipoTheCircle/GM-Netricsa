@@ -15,16 +15,14 @@ DESCRIPTION:
 
 A large spider with widely spread legs, capable of lunging suddenly at nearby targets.
 
-This smaller specimen presents a reduced target profile.
+The smaller body distinguishes this specimen from its larger relatives and makes it a less conspicuous target.
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Arachnid Cave.
 
-It can attack at range and switch to close combat when a target approaches.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Do not approach too closely. Its swing covers a wide area in front of its body.
-- Highly resistant to poison.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.
+- Poison is a poor choice against this specimen.

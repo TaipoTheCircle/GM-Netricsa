@@ -21,11 +21,9 @@ The creature is recorded among the Warlock encounters.
 
 Its principal threat comes from ranged attacks.
 
-A bond with the place of death may anchor the spirit in the mortal world.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Watch the air. Ground obstacles may not stop it.
-- A lack of blood does not mean your hits are ineffective.
-- Highly resistant to fire.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Look above you as well as ahead. Ground obstacles won't necessarily halt a flier.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- It is highly resistant to fire; don't rely on flames alone.

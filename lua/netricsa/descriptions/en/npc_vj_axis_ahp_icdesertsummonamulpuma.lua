@@ -17,10 +17,6 @@ An agile feline predator capable of swift pursuit, attempting to close to clawin
 
 A special summoned form from the desert region of Axis, where other unusual magical entities can also be found.
 
-It seeks to close to its effective melee range.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

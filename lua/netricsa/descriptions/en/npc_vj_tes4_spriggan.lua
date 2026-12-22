@@ -15,15 +15,11 @@ DESCRIPTION:
 
 Spriggans are woodland spirits associated with the natural world of Tamriel. They defend their territory against intruders, and travellers have long recorded their remarkable ability to recover from injury.
 
-It seeks to close to its effective melee range.
-
-Additional abilities: healing, summoning.
+Its abilities are not limited to the attacks described above. Further recorded powers: healing, summoning.
 
 A living woodland being shaped like a woman of bark and branches, defending forests and wielding magic.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- Increased vulnerability to fire.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Fire is especially effective against it.

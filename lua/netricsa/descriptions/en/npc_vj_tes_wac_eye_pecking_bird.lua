@@ -13,8 +13,8 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Cyrodiil's birds occur in forests, meadows and near waterways. Feathers, beaks and light builds distinguish local species. Naturalists suspect that differences in plumage help them recognise their kin and escape predators.
+The wooded areas, meadows and waterways of Cyrodiil are home to a wide variety of birds. Their light build, feathers and beaks distinguish them from terrestrial animals; differences in plumage may help with recognition and concealment.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

@@ -15,6 +15,8 @@ DESCRIPTION:
 
 An armoured elephant with protective headgear, shoulder plates and heavy harness.
 
+Its recorded aggression does not imply a desire to fight every observer. It is wiser to learn its habits than to provoke an encounter without cause.
+
 TIPS:
 
-- Watch for the attack wind-up and preserve a route of retreat.
+- Watch its movements before it strikes. Make sure there's somewhere to step back.

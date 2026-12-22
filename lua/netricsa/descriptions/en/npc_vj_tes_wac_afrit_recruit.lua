@@ -15,8 +15,8 @@ DESCRIPTION:
 
 The Afrit Recruit is a recruit yet to attain high rank.
 
-Tales of djinn and related beings circulate among travellers who study elemental magic. Their unusual proportions and striking faces recall intelligent inhabitants of distant lands. Some scholars associate their properties with the influence of a particular element.
+Travellers who study elemental magic tell stories of djinn and related beings. Their faces and unusual proportions resemble inhabitants of distant lands, though scholars have also associated their nature with the influence of particular elements. Their precise origin remains a matter of conjecture.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

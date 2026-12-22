@@ -13,23 +13,19 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-An animated skeleton held together by magic, fighting without muscles or internal organs and immune to blood loss.
+A skeleton held together and animated by magic has no need for muscles or internal organs. It can fight despite the complete absence of a circulatory system.
 
 During the Warlock storyline, this being is encountered in Demonic Wastes, one of the dangerous places explored in the search for secret magical knowledge.
 
-This variant specializes in direct fighting and advancing on targets.
+Its role is that of a front-line fighter, advancing on the enemy instead of merely supporting others from a distance.
 
-It does not always attack first, but may defend itself when threatened.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
-Additional abilities: summoning.
-
-Several variants exist with differences in appearance or combat characteristics.
-
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
+Its abilities are not limited to the attacks described above. Further recorded powers: summoning.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
-- Highly resistant to poison.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- Poison is a poor choice against this specimen.

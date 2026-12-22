@@ -19,10 +19,8 @@ It does not pursue over long distances, but its attack area remains dangerous.
 
 Mehrunes Dagon is the Daedric Prince of destruction, with four massive arms and immense reach.
 
-Scholars of Daedric cults believe that the manifestation reflects the nature of the power it embodies.
-
 TIPS:
 
-- Do not approach too closely. Its swing covers a wide area in front of its body.
-- Move outside its attack radius and use ranged weapons.
-- Highly resistant to fire.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.
+- Keep just beyond its attack reach and use ranged weapons if possible.
+- It is highly resistant to fire; don't rely on flames alone.

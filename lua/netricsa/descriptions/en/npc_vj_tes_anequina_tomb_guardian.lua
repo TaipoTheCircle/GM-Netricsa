@@ -17,4 +17,4 @@ A large Pahmar associated with guarding a tomb. It may fulfil an old duty to def
 
 TIPS:
 
-- Watch for the attack wind-up and preserve a route of retreat.
+- Watch its movements before it strikes. Make sure there's somewhere to step back.

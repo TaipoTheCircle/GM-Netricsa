@@ -17,10 +17,6 @@ A distorted creature with elongated limbs that closes rapidly and delivers heavy
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Rotten Swamp, Bog Cave - Depths.
 
-It seeks to close to its effective melee range.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

@@ -17,4 +17,4 @@ An Alfiq serving in a guarding role, whose small stature helps it watch passages
 
 TIPS:
 
-- Watch for the attack wind-up and preserve a route of retreat.
+- Watch its movements before it strikes. Make sure there's somewhere to step back.

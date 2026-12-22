@@ -13,10 +13,12 @@ THREAT:        Medium
 
 DESCRIPTION:
 
-Ogres are known as inhabitants of remote country and rocky shelters in Cyrodiil. Heavy shoulders, long arms and massive hands indicate extraordinary physical strength. Tracks near their shelters suggest that some groups defend the dwellings of their kin.
+Ogres inhabit lonely rocky shelters and remote parts of Cyrodiil. Their long arms, enormous hands and broad shoulders are evidence of remarkable strength. Tracks near their lairs suggest that members of some groups guard the homes of their kin.
 
-Local records describe individuals known as Wild Yellow-bellied Ogre, Wild Blue-bellied Ogre.
+Not all encounters with ogres involve attacks on isolated travellers. Near the Faregyl Inn one was found carrying an entire supply of enormous potatoes stolen from S'jirra, who needed them for her famous potato bread. One may reasonably wonder whether the ogre had a taste for baking or simply a very ambitious appetite.
+
+Among the recorded varieties are Wild Yellow-bellied Ogre, Wild Blue-bellied Ogre.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

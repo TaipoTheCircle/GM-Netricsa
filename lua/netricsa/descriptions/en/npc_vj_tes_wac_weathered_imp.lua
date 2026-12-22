@@ -17,8 +17,8 @@ The Weathered Imp is distinguished by a weathered appearance.
 
 Imps occur in remote forests, caves and ruins across Tamriel. Wiry bodies, wings and long limbs give them a distinctive shape. Secluded sites may shelter them between excursions in search of prey.
 
-Local records describe individuals known as Weathered Imp, Snow Weathered Imp.
+Among the recorded varieties are Weathered Imp, Snow Weathered Imp.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

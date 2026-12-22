@@ -13,15 +13,13 @@ THREAT:        High
 
 DESCRIPTION:
 
-Elytra are large insect-like inhabitants of the Shivering Isles. Different varieties are found in Mania and Dementia, the two halves of Sheogorath's realm.
+Elytra are among the large insect-like creatures of Sheogorath's realm. Their different forms are encountered in both Mania and Dementia, the two halves of the Shivering Isles.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
 A large arthropod with segmented armor and sharp forelimbs, varying significantly in size.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Do not approach too closely. Its swing covers a wide area in front of its body.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.

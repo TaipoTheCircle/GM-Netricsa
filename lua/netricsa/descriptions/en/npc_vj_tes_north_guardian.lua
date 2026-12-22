@@ -15,7 +15,7 @@ DESCRIPTION:
 
 A scroll left by Versonus VI directs the seeker towards a hidden sanctuary in the western Jerall Mountains. After traversing ancient catacombs, the hero enters a Daedric realm and confronts the Guardian in an arena. Defeating this enormous brown werewolf grants access to the Guardian Scroll.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
 
 TIPS:
 

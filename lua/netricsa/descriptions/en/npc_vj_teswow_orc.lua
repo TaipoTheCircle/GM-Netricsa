@@ -15,10 +15,6 @@ DESCRIPTION:
 
 A sturdy humanoid with developed musculature whose martial appearance and heavy gear suit direct melee combat.
 
-It seeks to close to its effective melee range.
-
-Its appearance and equipment may reveal much about its origin and occupation.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

@@ -17,15 +17,13 @@ A Daedra with a humanoid torso atop an arachnid body, combining multi-legged mob
 
 During the Warlock storyline, this being is encountered in Treasury, one of the dangerous places explored in the search for secret magical knowledge.
 
-It does not always attack first, but may defend itself when threatened.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
-Additional abilities: healing, summoning.
-
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
+Its abilities are not limited to the attacks described above. Further recorded powers: healing, summoning.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
-- Increased vulnerability to frost.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Frost is one of its weaknesses.

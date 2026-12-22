@@ -13,15 +13,11 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Tamrielic necromancers can animate skeletons and employ them as guardians. Skeletal warriors commonly haunt tombs and old ruins, freed by death from the need for food or rest.
+A necromancer can turn skeletal remains into a guardian without bringing the deceased back to life. The undead warriors that haunt Tamriel's tombs and ruins have no need of food or rest.
 
-It seeks to close to its effective melee range.
-
-An animated skeleton held together by magic, fighting without muscles or internal organs and immune to blood loss.
-
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
+A skeleton held together and animated by magic has no need for muscles or internal organs. It can fight despite the complete absence of a circulatory system.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.

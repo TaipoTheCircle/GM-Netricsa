@@ -15,10 +15,10 @@ DESCRIPTION:
 
 The Juvenile Orb-weaver is distinguished by immature proportions.
 
-Giant spiders dwell in forest thickets, damp caves and forgotten ruins. Numerous jointed legs and a bulky abdomen distinguish them from other predators. Suitable hunting cover is thought to determine where they establish their nests.
+Giant spiders make their nests in forest thickets, damp caves and forgotten ruins. Their jointed legs and oversized abdomens are excellent recognition marks. Such places allow the animals to remain hidden until suitable prey comes into reach.
 
 Long legs allow this spider to move along branches and taut strands.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

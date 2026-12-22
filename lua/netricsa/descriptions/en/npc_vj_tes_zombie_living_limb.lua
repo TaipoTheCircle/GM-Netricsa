@@ -17,4 +17,4 @@ A reanimated limb is a detached hand with part of its forearm. It moves independ
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

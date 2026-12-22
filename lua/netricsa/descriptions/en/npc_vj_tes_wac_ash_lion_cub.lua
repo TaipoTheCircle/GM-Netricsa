@@ -15,10 +15,10 @@ DESCRIPTION:
 
 The Ash Lion Cub is distinguished by ash-coloured markings, small stature and immature proportions.
 
-Cats conceal themselves among Cyrodiil's cliffs, trees and long grass. Flexible spines, strong hindquarters and gripping claws suit short, rapid pursuits. Naturalists believe coat differences reflect hunting grounds and the isolation of particular populations.
+The cliffs, tall grass and woodland of Cyrodiil provide cover for its feline predators. A supple spine, muscular hindquarters and gripping claws allow them to make short, sudden pursuits. Coat differences are thought to reflect the separation of local populations.
 
 The cub has a short muzzle and comparatively large paws; adult lions are markedly larger.
 
 TIPS:
 
-- Avoid disturbing the animal near its feeding grounds.
+- Leave the animal in peace at its feeding grounds.

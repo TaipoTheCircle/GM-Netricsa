@@ -15,17 +15,15 @@ DESCRIPTION:
 
 Flesh atronachs are known on the Shivering Isles, where madness and magic mingle with experiments upon living matter. One of the best-known practitioners is Relmyna Verenim, creator of the Gatekeeper.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
-Additional abilities: healing.
+In addition to its offensive abilities, it can restore its own health by magical means.
 
 An artificial body assembled from pieces of flesh and animated by magic, retaining coordination despite its damaged appearance.
 
-Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Do not approach too closely. Its swing covers a wide area in front of its body.
-- A lack of blood does not mean your hits are ineffective.
-- Increased vulnerability to lightning.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- Lightning is particularly effective.

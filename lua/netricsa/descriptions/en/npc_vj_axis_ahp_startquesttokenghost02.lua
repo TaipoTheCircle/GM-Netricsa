@@ -13,19 +13,17 @@ THREAT:        High
 
 DESCRIPTION:
 
-A manifested spirit enveloped in drapery that floats above the ground and uses magic or spectral weapons.
+A hovering spirit takes the shape of a figure hidden beneath drapery. It has no need for ordinary locomotion, and despite its ethereal appearance it is capable of using spectral weapons and magic.
 
 This spirit is one of the mysterious inhabitants of Axis.
 
-The spectral manifestation retains its original form but does not follow ordinary physiology.
+The apparition retains the outline of its former body, but the laws of living anatomy no longer apply to it.
 
-It does not always attack first, but may defend itself when threatened.
-
-A bond with the place of death may anchor the spirit in the mortal world.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.

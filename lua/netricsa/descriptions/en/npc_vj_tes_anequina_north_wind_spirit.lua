@@ -15,6 +15,8 @@ DESCRIPTION:
 
 A floating north wind spirit associated with cold and frost magic.
 
+Magic gives this creature a means of affecting opponents without a physical weapon. Its spell repertoire deserves as much attention as the shape of the body itself.
+
 TIPS:
 
-- Take cover from directed magic and observe the creature’s movements.
+- Break line of sight against directed magic, and watch what it does next.

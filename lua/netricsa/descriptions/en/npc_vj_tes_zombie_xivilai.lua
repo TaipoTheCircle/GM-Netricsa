@@ -17,4 +17,4 @@ A tall horned Daedra with darkened, injured skin resembles a powerful Xivilai. S
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

@@ -15,6 +15,8 @@ DESCRIPTION:
 
 Silva is a yellow-brown canine whose colouring suits concealment in dry vegetation.
 
+Its recorded aggression does not imply a desire to fight every observer. It is wiser to learn its habits than to provoke an encounter without cause.
+
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

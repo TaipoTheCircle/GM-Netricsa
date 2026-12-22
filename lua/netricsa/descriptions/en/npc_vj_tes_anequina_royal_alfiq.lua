@@ -17,4 +17,4 @@ An Alfiq associated with royal circles. Its graceful small body conceals a Khaji
 
 TIPS:
 
-- Watch for the attack wind-up and preserve a route of retreat.
+- Watch its movements before it strikes. Make sure there's somewhere to step back.

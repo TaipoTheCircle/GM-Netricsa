@@ -17,4 +17,4 @@ Unusual hoofed animals graze forest margins and open meadows in Cyrodiil. Long l
 
 TIPS:
 
-- Avoid disturbing the animal near its feeding grounds.
+- Leave the animal in peace at its feeding grounds.

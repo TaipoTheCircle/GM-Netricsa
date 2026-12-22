@@ -13,18 +13,14 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-An animated skeleton held together by magic, fighting without muscles or internal organs and immune to blood loss.
+A skeleton held together and animated by magic has no need for muscles or internal organs. It can fight despite the complete absence of a circulatory system.
 
 During the Warlock storyline, this being is encountered in Great Hall, one of the dangerous places explored in the search for secret magical knowledge.
 
-It seeks to close to its effective melee range.
-
-Additional abilities: summoning.
-
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
+Its abilities are not limited to the attacks described above. Further recorded powers: summoning.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
-- Highly resistant to poison.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- Poison is a poor choice against this specimen.

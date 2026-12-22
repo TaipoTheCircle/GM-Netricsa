@@ -15,6 +15,8 @@ DESCRIPTION:
 
 A brown durzog with powerful jaws, encountered near settlements where it may be kept for protection.
 
+Its recorded aggression does not imply a desire to fight every observer. It is wiser to learn its habits than to provoke an encounter without cause.
+
 TIPS:
 
-- Watch for the attack wind-up and preserve a route of retreat.
+- Watch its movements before it strikes. Make sure there's somewhere to step back.

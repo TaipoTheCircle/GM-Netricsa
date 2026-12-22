@@ -17,21 +17,15 @@ A heavily armored guardian whose massive shell and powerful limbs make attempts 
 
 During the Warlock storyline, this being is encountered in Corridors of Confession, Demonic Wastes, one of the dangerous places explored in the search for secret magical knowledge.
 
-This unusually large specimen has increased reach and durability.
+Its unusually large frame gives this specimen greater reach and allows it to withstand more damage than smaller relatives.
 
 The creature is recorded among the Warlock encounters.
 
-It seeks to close to its effective melee range.
-
-Additional abilities: healing, poison cure.
-
-Several variants exist with differences in appearance or combat characteristics.
-
-Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
+Its abilities are not limited to the attacks described above. Further recorded powers: healing, poison cure.
 
 TIPS:
 
-- Do not approach too closely. Its swing covers a wide area in front of its body.
-- A lack of blood does not mean your hits are ineffective.
-- Highly resistant to fire.
-- Highly resistant to magic.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- It is highly resistant to fire; don't rely on flames alone.
+- It resists magic particularly well.

@@ -13,19 +13,15 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Wraiths are powerful manifestations of restless spirits. They haunt ancient tombs and cursed dungeons across Tamriel, where necromancy or old tragedies bind the dead to the living world.
+Wraiths are manifestations of restless spirits, often encountered in tombs and cursed dungeons across Tamriel. The circumstances that tie them to the mortal world are not always known; necromancy and ancient tragedies are among the possible explanations.
 
 This spirit has the appearance of a former captain and retains the ability to fight after death.
 
-It seeks to close to its effective melee range.
-
-A manifested spirit enveloped in drapery that floats above the ground and uses magic or spectral weapons.
-
-A bond with the place of death may anchor the spirit in the mortal world.
+A hovering spirit takes the shape of a figure hidden beneath drapery. It has no need for ordinary locomotion, and despite its ethereal appearance it is capable of using spectral weapons and magic.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
-- Highly resistant to frost.
-- Highly resistant to poison.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- Frost is unlikely to inflict much damage.
+- Poison is a poor choice against this specimen.

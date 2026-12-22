@@ -17,4 +17,4 @@ Y'Mli is an Alfiq of Elsweyr with a black coat. Its small feline body conceals a
 
 TIPS:
 
-- Keep a safe distance and avoid unprovoked attacks.
+- There is no need to provoke the creature. Observe it from a safe distance.

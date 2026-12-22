@@ -15,8 +15,8 @@ DESCRIPTION:
 
 The Black Raven is distinguished by dark colouring.
 
-Cyrodiil's birds occur in forests, meadows and near waterways. Feathers, beaks and light builds distinguish local species. Naturalists suspect that differences in plumage help them recognise their kin and escape predators.
+The wooded areas, meadows and waterways of Cyrodiil are home to a wide variety of birds. Their light build, feathers and beaks distinguish them from terrestrial animals; differences in plumage may help with recognition and concealment.
 
 TIPS:
 
-- Avoid disturbing the animal near its feeding grounds.
+- Leave the animal in peace at its feeding grounds.

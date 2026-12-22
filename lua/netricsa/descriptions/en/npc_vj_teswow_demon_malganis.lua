@@ -15,12 +15,6 @@ DESCRIPTION:
 
 Mal'Ganis is a winged humanoid demon with massive armored limbs and considerable striking reach.
 
-This specimen is recorded among the creatures of the WOW expansion.
-
-It seeks to close to its effective melee range.
-
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

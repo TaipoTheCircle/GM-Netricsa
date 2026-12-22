@@ -13,10 +13,10 @@ THREAT:        Very low
 
 DESCRIPTION:
 
-Hoofed animals are valued throughout Tamriel as riding and pack companions. Strong legs, a developed chest and a mane distinguish many local breeds. Breeders believe particular coats and builds persist in isolated herds.
+Across Tamriel, hoofed animals carry travellers and their belongings over long distances. The developed chest, strong legs and often a mane reflect adaptations that breeders value; isolated herds may preserve characteristic coats and builds.
 
-Local records describe individuals known as White Horse, Buckskin Horse, Black Horse, Chestnut Horse, Paint Horse, Dun Horse, Tiger Horse, Bay Horse, Black Horse.
+Among the recorded varieties are White Horse, Buckskin Horse, Black Horse, Chestnut Horse, Paint Horse, Dun Horse, Tiger Horse, Bay Horse, Black Horse.
 
 TIPS:
 
-- Avoid disturbing the animal near its feeding grounds.
+- Leave the animal in peace at its feeding grounds.

@@ -15,14 +15,10 @@ DESCRIPTION:
 
 A powerful stone construct with massive feet and fists that does not bleed from ordinary wounds.
 
-This specimen is recorded among the creatures of the WOW expansion.
-
-It does not always attack first, but may defend itself when threatened.
-
-Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.

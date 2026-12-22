@@ -17,4 +17,4 @@ The infected storm atronach consists of rotating stone fragments, several bearin
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

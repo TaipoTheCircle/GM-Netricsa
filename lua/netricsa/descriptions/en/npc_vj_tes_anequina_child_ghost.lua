@@ -15,7 +15,9 @@ DESCRIPTION:
 
 A small spectral apparition resembling a child's silhouette. What binds this spirit to the mortal world is unknown.
 
+Magic gives this creature a means of affecting opponents without a physical weapon. Its spell repertoire deserves as much attention as the shape of the body itself.
+
 TIPS:
 
-- Take cover from directed magic and observe the creature’s movements.
-- Absence of blood does not mean injuries are harmless.
+- Break line of sight against directed magic, and watch what it does next.
+- It has no ordinary bleeding wounds, but that doesn't make it invulnerable.

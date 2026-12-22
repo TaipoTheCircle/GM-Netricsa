@@ -15,12 +15,8 @@ DESCRIPTION:
 
 Ogrim are enormous Daedra traditionally associated with Malacath. They are known for their bulky bodies and brute strength. Despite their cumbersome appearance, an ogrim is dangerous in close combat.
 
-It seeks to close to its effective melee range.
-
 A huge stocky Daedra with a heavy abdomen and massive arms, relying chiefly on physical strength.
-
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

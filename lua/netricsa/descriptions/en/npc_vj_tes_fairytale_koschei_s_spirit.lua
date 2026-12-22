@@ -13,23 +13,19 @@ THREAT:        High
 
 DESCRIPTION:
 
-A manifested spirit enveloped in drapery that floats above the ground and uses magic or spectral weapons.
+A hovering spirit takes the shape of a figure hidden beneath drapery. It has no need for ordinary locomotion, and despite its ethereal appearance it is capable of using spectral weapons and magic.
 
 Koschei's spectral form features a distinctive appearance and magical nature.
 
 Koschei's spirit is tied to the story of Il-Fair, who became Koschei. The hero must first defeat his spirit in the Dead Forest before Koschei himself can be slain.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
-Additional abilities: summoning.
-
-Several variants exist with differences in appearance or combat characteristics.
-
-A bond with the place of death may anchor the spirit in the mortal world.
+Its abilities are not limited to the attacks described above. Further recorded powers: summoning.
 
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Watch the air. Ground obstacles may not stop it.
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Look above you as well as ahead. Ground obstacles won't necessarily halt a flier.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.

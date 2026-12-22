@@ -17,12 +17,8 @@ A fish encountered among the inhabitants of Axis, with movement distinct from co
 
 An inhabitant of the desert region of Axis, where wildlife and unsettling supernatural beings can both be found.
 
-It seeks to close to its effective melee range.
-
-Its body shape and manner of movement may help conserve energy in its native waters.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- Increased vulnerability to fire.
-- Highly resistant to poison.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Fire is especially effective against it.
+- Poison is a poor choice against this specimen.

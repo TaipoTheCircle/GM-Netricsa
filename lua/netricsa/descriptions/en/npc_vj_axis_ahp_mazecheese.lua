@@ -15,12 +15,10 @@ DESCRIPTION:
 
 An unusual figure resembling a piece of cheese, associated with the peculiar world of Axis.
 
-This inhabitant is found among the dangers of the labyrinth of Axis, home to undead, predators and unusual magical beings.
+In the labyrinth of Axis, encounters are rarely limited to a single species. Undead, strange magical beings and predators wander its passages; this is one of the dangers recorded there.
 
 The creature attempts to flee when a stranger approaches.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Do not pursue the peaceful creature.
+- Let the peaceful creature escape.

@@ -15,6 +15,8 @@ DESCRIPTION:
 
 Rider is a dark horse fitted with protective barding for hazardous travel. The heavy gear suggests an association with armed riders.
 
+This individual is not recorded as an active combatant. For an observer, meeting it is primarily an opportunity to study the local fauna rather than to seek an opponent.
+
 TIPS:
 
-- Avoid disturbing the animal near its feeding grounds.
+- Leave the animal in peace at its feeding grounds.

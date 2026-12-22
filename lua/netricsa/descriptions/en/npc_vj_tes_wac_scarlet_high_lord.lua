@@ -15,8 +15,8 @@ DESCRIPTION:
 
 The Scarlet High Lord is a lord of high rank among its kin. Distinguishing features include scarlet colouring.
 
-Xivilai are powerful humanoid Daedra associated with the realms of Oblivion. Tall figures, sharp features and unusual colouring distinguish them from mortals. Differences in appearance and titles may indicate standing within Daedric hierarchies.
+Xivilai rank among the imposing humanoid Daedra associated with Oblivion. Their towering bodies, angular features and distinctive coloration make them easy to distinguish from mortals. Appearance and titles may indicate different standing in Daedric society.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

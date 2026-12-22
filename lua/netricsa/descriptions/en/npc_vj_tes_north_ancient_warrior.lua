@@ -15,7 +15,7 @@ DESCRIPTION:
 
 Ancient Warriors inhabit the cave in which the Snow King is concealed. Armed guards wearing ancient helmets protect his refuge and treasures, linked to the legend of the exiled Ayleid ruler Versonus VI.
 
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
+It uses manufactured weapons in combat; the space needed for a swing matters more than the mere size of the wielder.
 
 TIPS:
 

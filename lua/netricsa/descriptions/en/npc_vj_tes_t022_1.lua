@@ -15,12 +15,10 @@ DESCRIPTION:
 
 Deer inhabit Cyrodiil's woods and meadows. They provide prey for both wild predators and hunters. Agility and wariness help them survive near human settlements.
 
-Under normal circumstances this creature does not initiate combat.
+It has no interest in starting a fight under ordinary circumstances.
 
 A slender hoofed animal adapted for fast running, generally avoiding combat.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Do not provoke the creature unnecessarily.
+- Don't pick an unnecessary fight with this animal.

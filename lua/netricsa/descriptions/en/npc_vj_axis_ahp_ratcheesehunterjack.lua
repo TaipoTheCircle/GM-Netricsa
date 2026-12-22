@@ -15,6 +15,8 @@ DESCRIPTION:
 
 Jack is a hunter of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
 
+The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

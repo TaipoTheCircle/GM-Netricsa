@@ -17,4 +17,4 @@ The infected dog retains sharp ears, powerful jaws and its familiar four-legged 
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

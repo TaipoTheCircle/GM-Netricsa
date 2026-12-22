@@ -15,6 +15,8 @@ DESCRIPTION:
 
 Storm is a large white-furred troll-like creature. Its hulking figure and pale coat recall inhabitants of cold mountain lands.
 
+Its recorded aggression does not imply a desire to fight every observer. It is wiser to learn its habits than to provoke an encounter without cause.
+
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

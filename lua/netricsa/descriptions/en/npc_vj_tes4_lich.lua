@@ -15,19 +15,19 @@ DESCRIPTION:
 
 A lich is a powerful mage who escaped ordinary death through necromancy. Undeath allows centuries of accumulated knowledge and the protection of ancient secrets. Liches haunt forgotten tombs and ruins across Tamriel.
 
-This variant favors magical attacks, so distance alone does not guarantee safety.
+The story of Celedaen reveals one particular means of becoming a lich. The necromancer transferred his vital essence into a magical hourglass during the transformation and had to keep the object until the process was complete. This was his own method, not a universal weakness shared by every lich.
 
-It can attack at range and switch to close combat when a target approaches.
+Magic forms an important part of this variant's arsenal; remaining out of weapon reach is not enough to avoid its attacks.
 
-Additional abilities: protective barrier, summoning.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
+
+Its abilities are not limited to the attacks described above. Further recorded powers: protective barrier, summoning.
 
 A powerful necromancer whose consciousness persists after bodily death, particularly dangerous because of its magic.
 
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
-- Increased vulnerability to fire.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- Fire is especially effective against it.

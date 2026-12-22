@@ -15,6 +15,8 @@ DESCRIPTION:
 
 Amon is a large tawny cat with a striped coat. Powerful paws and an intent gaze suggest a predator capable of stalking prey.
 
+Its recorded aggression does not imply a desire to fight every observer. It is wiser to learn its habits than to provoke an encounter without cause.
+
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

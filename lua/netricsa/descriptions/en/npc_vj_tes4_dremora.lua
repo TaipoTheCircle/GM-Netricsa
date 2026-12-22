@@ -15,12 +15,10 @@ DESCRIPTION:
 
 Dremora call themselves the Kyn. Their martial society has its own hierarchy and strict order. During the Oblivion Crisis many Dremora served Mehrunes Dagon and commanded the invading forces.
 
-It seeks to close to its effective melee range.
+The Dremora's role in the Oblivion Crisis was not limited to encounters in the Deadlands. During the siege of Kvatch their master sought to establish a foothold in Tamriel, while elsewhere an infernal messenger carried a dispatch directly to Hieronymus Lex in the Imperial City. Their organisation is considerably more sophisticated than a pack of beasts blindly attacking anything in its path.
 
 An intelligent Daedra resembling an armed humanoid, using martial skill, weapons and sometimes magic.
 
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
-
 TIPS:
 
-- Do not approach too closely. Its swing covers a wide area in front of its body.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.

@@ -15,14 +15,10 @@ DESCRIPTION:
 
 A large marine predator with distinctive black-and-white coloration, dangerous in water due to its speed and mass.
 
-This specimen is recorded among the creatures of the WOW expansion.
-
-It does not always attack first, but may defend itself when threatened.
-
-Its body shape and manner of movement may help conserve energy in its native waters.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Leave the water or fight from the shore to limit its mobility.
-- Do not approach too closely. Its swing covers a wide area in front of its body.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- Head for the bank when you can; don't give an aquatic creature the advantage.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.

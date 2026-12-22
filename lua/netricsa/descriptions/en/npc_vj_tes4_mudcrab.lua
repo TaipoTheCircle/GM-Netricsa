@@ -15,12 +15,8 @@ DESCRIPTION:
 
 Mudcrabs are common on Tamriel's shores and shallows. Their meat is used in cooking and alchemy. They usually shelter near water, but defend themselves with claws when approached.
 
-It seeks to close to its effective melee range.
-
 A shoreline arthropod with broad armor and large pincers, well protected from the front.
-
-Its body shape and manner of movement may help conserve energy in its native waters.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

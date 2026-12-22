@@ -17,15 +17,13 @@ A translucent manifestation of the dead that lacks a normal physical body and at
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in The Valley.
 
-The spectral manifestation retains its original form but does not follow ordinary physiology.
+The apparition retains the outline of its former body, but the laws of living anatomy no longer apply to it.
 
-It does not always attack first, but may defend itself when threatened.
-
-A bond with the place of death may anchor the spirit in the mortal world.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Use cover and change direction when it prepares a ranged attack.
-- Watch the air. Ground obstacles may not stop it.
-- A lack of blood does not mean your hits are ineffective.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Look above you as well as ahead. Ground obstacles won't necessarily halt a flier.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.

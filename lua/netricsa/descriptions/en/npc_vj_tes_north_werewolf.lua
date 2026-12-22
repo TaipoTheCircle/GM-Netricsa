@@ -17,8 +17,6 @@ Lycanthropy in northern Cyrodiil prompted an official warning from Bruma’s cou
 
 Individuals of this species vary considerably in size.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
 - Keep your distance and try to separate the pack.

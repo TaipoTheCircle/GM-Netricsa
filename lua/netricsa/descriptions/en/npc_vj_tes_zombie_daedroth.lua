@@ -17,4 +17,4 @@ The Daedroth retains powerful jaws, massive claws and a long tail despite its da
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

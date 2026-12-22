@@ -13,15 +13,13 @@ THREAT:        High
 
 DESCRIPTION:
 
-Hungers are gaunt Daedra known for their aggression. They are associated with several realms of Oblivion, including Boethiah's domain, and are also encountered on the Shivering Isles.
+Hungers are gaunt, aggressive Daedra found in more than one realm of Oblivion. They are associated with Boethiah's domain and also inhabit the Shivering Isles. Their lean appearance should not be mistaken for frailty.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
-A gaunt Daedra with elongated limbs that becomes more dangerous when it forces contact combat.
-
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
+Long limbs and a withered body are typical recognition marks. The closer the creature gets to its opponent, the more dangerous these proportions become.
 
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

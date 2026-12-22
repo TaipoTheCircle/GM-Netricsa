@@ -13,10 +13,10 @@ THREAT:        Medium
 
 DESCRIPTION:
 
-Trolls inhabit Tamriel's remote forests, mountains and caves. Long muscular arms, broad shoulders and coarse skin make them dangerous at close quarters. Differences in build may reflect age, diet and long residence in different regions.
+Trolls make their lairs in remote forests, caves and mountains throughout Tamriel. Wide shoulders and long arms deliver tremendous force at close quarters. Their differences in build may reflect age, food and the isolation of particular populations.
 
-Local records describe individuals known as Female White Troll, Female Brown Troll, Female Green Troll.
+Among the recorded varieties are Female White Troll, Female Brown Troll, Female Green Troll.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

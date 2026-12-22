@@ -15,15 +15,13 @@ DESCRIPTION:
 
 Aurorans are golden Daedric warriors who serve Meridia. They accompanied the return of Umaril the Unfeathered to Cyrodiil and attacks on the chapels of the Eight and One. Their appearance is associated with Knights of the Nine.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
-Additional abilities: protective barrier.
+Its abilities are not limited to the attacks described above. Further recorded powers: protective barrier.
 
 An armed Daedra in golden armor associated with Umaril's army, combining heavy strikes with magic.
 
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

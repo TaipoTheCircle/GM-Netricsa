@@ -15,8 +15,8 @@ DESCRIPTION:
 
 The Mature Spider is distinguished by the developed build of a mature specimen.
 
-Giant spiders dwell in forest thickets, damp caves and forgotten ruins. Numerous jointed legs and a bulky abdomen distinguish them from other predators. Suitable hunting cover is thought to determine where they establish their nests.
+Giant spiders make their nests in forest thickets, damp caves and forgotten ruins. Their jointed legs and oversized abdomens are excellent recognition marks. Such places allow the animals to remain hidden until suitable prey comes into reach.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

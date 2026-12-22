@@ -17,4 +17,4 @@ The infected ogre has a broad chest, massive arms and bloodied wounds across its
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

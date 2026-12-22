@@ -15,13 +15,11 @@ DESCRIPTION:
 
 Daedroths are large reptilian Daedra with powerful jaws. They are associated with Molag Bal among others and were encountered in Cyrodiil during Dagon's invasion. Conjurers can also summon these monsters from Oblivion.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
 A massive bipedal crocodilian Daedra, whose thick scales, long jaws and huge limbs are formidable at close range.
 
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

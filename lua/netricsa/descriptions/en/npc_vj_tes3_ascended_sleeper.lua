@@ -15,13 +15,11 @@ DESCRIPTION:
 
 Ascended Sleepers are servants of the Sixth House profoundly transformed under Dagoth Ur's influence. They inhabit occupied shrines and caverns near Red Mountain, where the Ash Lord's power spreads.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
 A transformed humanoid with a severely altered head and torso, particularly dangerous through its magic.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

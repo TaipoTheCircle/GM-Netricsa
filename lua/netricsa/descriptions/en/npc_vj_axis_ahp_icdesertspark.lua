@@ -17,13 +17,11 @@ A hovering luminous entity possessing magic and leaving small glowing remnants u
 
 An inhabitant of the desert region of Axis, where wildlife and unsettling supernatural beings can both be found.
 
-It does not always attack first, but may defend itself when threatened.
-
-A bond with the place of death may anchor the spirit in the mortal world.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Watch the air. Ground obstacles may not stop it.
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- Look above you as well as ahead. Ground obstacles won't necessarily halt a flier.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.

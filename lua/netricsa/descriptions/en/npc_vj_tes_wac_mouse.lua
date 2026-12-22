@@ -13,10 +13,10 @@ THREAT:        Very low
 
 DESCRIPTION:
 
-Small quadrupeds inhabit burrows, roots, rocks and bankside vegetation throughout Cyrodiil. Agile muzzles, dexterous paws and compact bodies let them forage in tight spaces. A keen sense of smell is thought to be especially useful in finding food and detecting predators.
+Burrows, roots, banks and crevices are the usual shelter of small four-legged animals in Cyrodiil. Their compact bodies allow them to search for food where larger animals cannot reach; a sensitive nose can warn them of approaching predators.
 
-Local records describe individuals known as White Mouse, Blue Mouse, Field Mouse, Grey Mouse.
+Among the recorded varieties are White Mouse, Blue Mouse, Field Mouse, Grey Mouse.
 
 TIPS:
 
-- Avoid disturbing the animal near its feeding grounds.
+- Leave the animal in peace at its feeding grounds.

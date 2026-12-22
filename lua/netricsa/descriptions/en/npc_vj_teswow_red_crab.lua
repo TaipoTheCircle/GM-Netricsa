@@ -15,12 +15,8 @@ DESCRIPTION:
 
 A large crustacean with a strong outer shell and pincers capable of broad sideways strikes.
 
-This unusually large specimen has increased reach and durability.
-
-It seeks to close to its effective melee range.
-
-Its body shape and manner of movement may help conserve energy in its native waters.
+Its unusually large frame gives this specimen greater reach and allows it to withstand more damage than smaller relatives.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

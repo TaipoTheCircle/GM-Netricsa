@@ -17,5 +17,5 @@ The Plague Herald resembles an ancient lich in long robes and a headdress concea
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
-- Take cover from directed magic.
+- Keep out of contact with the afflicted creature.
+- Use cover against directed magic.

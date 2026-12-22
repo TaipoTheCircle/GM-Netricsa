@@ -13,16 +13,10 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-A small flexible rodent with sharp teeth, sheltering behind obstacles and attacking close to the ground.
+This small rodent can fit between obstacles that a larger animal cannot pass. It stays low to the ground and uses sharp teeth at close quarters.
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Fort Nordis - Level 4, Fort Nordis - Level 3.
 
-It seeks to close to its effective melee range.
-
-Several variants exist with differences in appearance or combat characteristics.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

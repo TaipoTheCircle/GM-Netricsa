@@ -15,6 +15,8 @@ DESCRIPTION:
 
 Kitaro is a pale ungulate with brown markings. Its long legs help it move swiftly over rough terrain.
 
+This individual is not recorded as an active combatant. For an observer, meeting it is primarily an opportunity to study the local fauna rather than to seek an opponent.
+
 TIPS:
 
-- Avoid disturbing the animal near its feeding grounds.
+- Leave the animal in peace at its feeding grounds.

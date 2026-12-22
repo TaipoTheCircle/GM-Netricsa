@@ -15,12 +15,8 @@ DESCRIPTION:
 
 A large crustacean with a strong outer shell and pincers capable of broad sideways strikes.
 
-This variant specializes in direct fighting and advancing on targets.
-
-It seeks to close to its effective melee range.
-
-Its body shape and manner of movement may help conserve energy in its native waters.
+Its role is that of a front-line fighter, advancing on the enemy instead of merely supporting others from a distance.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

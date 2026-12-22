@@ -19,14 +19,8 @@ In the Warlock story, possessed creatures inhabit the dark chambers associated w
 
 This possessed variant acts under an unnatural influence.
 
-It seeks to close to its effective melee range.
-
-Several variants exist with differences in appearance or combat characteristics.
-
-Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- Increased vulnerability to lightning.
-- Highly resistant to poison.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Lightning is particularly effective.
+- Poison is a poor choice against this specimen.

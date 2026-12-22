@@ -17,8 +17,6 @@ The giant arthropods of Morrowind provide an important means of transport betwee
 
 The great chitinous body stands high above the ground on long jointed legs. Travellers remark on its protruding proboscis and heavy shell plates.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Do not pursue the peaceful creature.
+- Let the peaceful creature escape.

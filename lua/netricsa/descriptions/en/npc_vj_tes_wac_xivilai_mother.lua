@@ -17,5 +17,5 @@ WAC expands the variety of intelligent Daedric beings and their combat forms. Th
 
 TIPS:
 
-- Keep your distance and account for its attack reach.
-- Use cover against ranged attacks.
+- Pay particular attention to the reach indicated by its body and limbs.
+- Don't stand in the open when it's preparing a ranged strike.

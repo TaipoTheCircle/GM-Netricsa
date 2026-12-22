@@ -15,14 +15,12 @@ DESCRIPTION:
 
 Umaril the Unfeathered was an ancient Ayleid ruler and adversary of Pelinal Whitestrake. Meridia's favour enabled him to survive defeat and return to Cyrodiil millennia later. In 3E 433 he unleashed his vengeance upon the chapels and faced a new Knight of the Nine.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
 Umaril the Unfeathered is an armored warrior associated with the Auroran army. His large blade and magic pose a serious threat.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
-- Highly resistant to lightning.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Its resistance to lightning is high.

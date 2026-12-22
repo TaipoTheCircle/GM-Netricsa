@@ -19,10 +19,8 @@ The mannequin is found in the Warlock complex’s Training Room, among the chamb
 
 The creature is recorded among the Warlock encounters.
 
-Under normal circumstances this creature does not initiate combat.
-
-Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
+It has no interest in starting a fight under ordinary circumstances.
 
 TIPS:
 
-- Do not provoke the creature unnecessarily.
+- Don't pick an unnecessary fight with this animal.

@@ -15,15 +15,13 @@ DESCRIPTION:
 
 Slaughterfish inhabit Tamriel's rivers, lakes and coastal waters. They are a familiar danger to fishers and divers, with unusually large specimens found in flooded dungeons.
 
-This unusually large specimen has increased reach and durability.
+Its unusually large frame gives this specimen greater reach and allows it to withstand more damage than smaller relatives.
 
-It can pursue and close on opponents underwater.
+Water is its element, not a refuge for its enemies. It can close on opponents even when both are submerged.
 
 A predatory fish with sharp teeth, quick underwater and severely disadvantaged on land.
 
-Its body shape and manner of movement may help conserve energy in its native waters.
-
 TIPS:
 
-- Leave the water or fight from the shore to limit its mobility.
-- Do not approach too closely. Its swing covers a wide area in front of its body.
+- Head for the bank when you can; don't give an aquatic creature the advantage.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.

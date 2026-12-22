@@ -15,12 +15,12 @@ DESCRIPTION:
 
 A sturdy bipedal animal with a long tail and broad mouth, usable as a pack animal and capable of self-defense.
 
+In Morrowind the guar occupies much the same practical niche that horses do in the western provinces, but its uses also include meat and hide. Some travellers have been forced to exchange their horses for guars at the border, since the local climate does not favour the former. A domesticated guar is not necessarily defenseless, however.
+
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in The Valley.
 
-Under normal circumstances this creature does not initiate combat.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+It has no interest in starting a fight under ordinary circumstances.
 
 TIPS:
 
-- Do not provoke the creature unnecessarily.
+- Don't pick an unnecessary fight with this animal.

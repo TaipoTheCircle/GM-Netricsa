@@ -15,13 +15,9 @@ DESCRIPTION:
 
 Scamps are lesser Daedra familiar to Tamrielic conjurers and travellers in Oblivion. They can be magically summoned, and despite their small stature they can cast fire spells and attack in groups.
 
-It seeks to close to its effective melee range.
-
 A small humanoid Daedra with thin arms and a long tail, compensating for limited strength with magic and mobility.
-
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- Highly resistant to poison.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Poison is a poor choice against this specimen.

@@ -15,12 +15,12 @@ DESCRIPTION:
 
 The Elk Calf is distinguished by the small stature of a calf.
 
-Many kinds of hoofed animals graze Cyrodiil's forests and open grasslands. Slender legs and sensitive ears help them detect danger and leave feeding grounds quickly. Herds are thought to change their feeding grounds with the seasons.
+Cyrodiil's woodlands and grasslands support a variety of hoofed animals. Their sensitive ears and slender limbs are better suited to detecting danger and escaping than to fighting. Herds may change feeding grounds with the seasons.
 
-Its tall stature and branching antlers distinguish mature elk from smaller deer.
+Mature males of this kind are distinguished by a tall build and branching antlers; antler growth varies by age and sex.
 
-Local records describe individuals known as Scarlet Elk Cub, Golden Elk Cub, Forest Elk Cub.
+Among the recorded varieties are Scarlet Elk Cub, Golden Elk Cub, Forest Elk Cub.
 
 TIPS:
 
-- Avoid disturbing the animal near its feeding grounds.
+- Leave the animal in peace at its feeding grounds.

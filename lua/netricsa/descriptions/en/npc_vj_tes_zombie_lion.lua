@@ -17,4 +17,4 @@ The infected mountain lion is recognisable by its feline form, exposed flesh and
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

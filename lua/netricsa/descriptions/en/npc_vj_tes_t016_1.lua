@@ -15,14 +15,10 @@ DESCRIPTION:
 
 Baliwogs inhabit the marshes of the Shivering Isles, Sheogorath's realm. These amphibians are well adapted to lowlands filled with water and dense vegetation.
 
-This smaller specimen presents a reduced target profile.
-
-It seeks to close to its effective melee range.
+The smaller body distinguishes this specimen from its larger relatives and makes it a less conspicuous target.
 
 A marsh amphibian with a broad mouth and short limbs, capable of fighting near water and on land.
 
-Its body shape and manner of movement may help conserve energy in its native waters.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

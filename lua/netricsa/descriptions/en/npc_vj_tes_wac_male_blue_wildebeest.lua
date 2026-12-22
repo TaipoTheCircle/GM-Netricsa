@@ -15,8 +15,8 @@ DESCRIPTION:
 
 The Male Blue Wildebeest is distinguished by bluish colouring.
 
-Many kinds of hoofed animals graze Cyrodiil's forests and open grasslands. Slender legs and sensitive ears help them detect danger and leave feeding grounds quickly. Herds are thought to change their feeding grounds with the seasons.
+Cyrodiil's woodlands and grasslands support a variety of hoofed animals. Their sensitive ears and slender limbs are better suited to detecting danger and escaping than to fighting. Herds may change feeding grounds with the seasons.
 
 TIPS:
 
-- Avoid disturbing the animal near its feeding grounds.
+- Leave the animal in peace at its feeding grounds.

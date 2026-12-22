@@ -19,11 +19,9 @@ During Vitar’s adventures in the Fairy Tale, this creature can be encountered 
 
 It can attack from the air and bypass obstacles on the ground.
 
-A bond with the place of death may anchor the spirit in the mortal world.
-
 TIPS:
 
-- Watch the air. Ground obstacles may not stop it.
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
-- Increased vulnerability to fire.
+- Look above you as well as ahead. Ground obstacles won't necessarily halt a flier.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- Fire is especially effective against it.

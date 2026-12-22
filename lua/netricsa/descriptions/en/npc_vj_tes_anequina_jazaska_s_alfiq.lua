@@ -17,4 +17,4 @@ An Alfiq associated with Jazaska. Its small figure allows it to conceal itself i
 
 TIPS:
 
-- Watch for the attack wind-up and preserve a route of retreat.
+- Watch its movements before it strikes. Make sure there's somewhere to step back.

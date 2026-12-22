@@ -17,5 +17,5 @@ WAC introduces new winged and Daedric creature varieties. The Black Xivilai Cher
 
 TIPS:
 
-- Keep your distance and account for its attack reach.
-- Use cover against ranged attacks.
+- Pay particular attention to the reach indicated by its body and limbs.
+- Don't stand in the open when it's preparing a ranged strike.

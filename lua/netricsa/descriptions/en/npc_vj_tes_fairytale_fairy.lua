@@ -17,13 +17,11 @@ A small winged being capable of hovering above the ground and using magic despit
 
 The Fairy is encountered during Vitar's adventures in the Valley. Her story is connected with the magical fern that opens the way to the Enchanted Forest and its guardian, Rorvar.
 
-It does not always attack first, but may defend itself when threatened.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Use cover and change direction when it prepares a ranged attack.
-- Watch the air. Ground obstacles may not stop it.
-- Keep your distance and fire after the enemy completes its attack.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Look above you as well as ahead. Ground obstacles won't necessarily halt a flier.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

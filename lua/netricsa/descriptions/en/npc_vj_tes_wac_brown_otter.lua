@@ -15,10 +15,10 @@ DESCRIPTION:
 
 The Brown Otter is distinguished by brown colouring.
 
-Small quadrupeds inhabit burrows, roots, rocks and bankside vegetation throughout Cyrodiil. Agile muzzles, dexterous paws and compact bodies let them forage in tight spaces. A keen sense of smell is thought to be especially useful in finding food and detecting predators.
+Burrows, roots, banks and crevices are the usual shelter of small four-legged animals in Cyrodiil. Their compact bodies allow them to search for food where larger animals cannot reach; a sensitive nose can warn them of approaching predators.
 
 The otter’s elongated figure is suited to foraging in bankside waters.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

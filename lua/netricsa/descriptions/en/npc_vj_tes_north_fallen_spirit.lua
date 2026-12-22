@@ -17,8 +17,6 @@ Spirits of the Fallen inhabit ancient Canosel. During the search for the Guardia
 
 Individuals of this species vary considerably in size.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
 - The spirits attack with frost magic. They do not suffer ordinary blood loss.

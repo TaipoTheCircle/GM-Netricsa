@@ -15,15 +15,9 @@ DESCRIPTION:
 
 A large spectral entity with a cold glow and a weapon, made particularly dangerous by its resilience.
 
-The spectral manifestation retains its original form but does not follow ordinary physiology.
-
-This specimen is recorded among the creatures of the WOW expansion.
-
-It seeks to close to its effective melee range.
-
-A bond with the place of death may anchor the spirit in the mortal world.
+The apparition retains the outline of its former body, but the laws of living anatomy no longer apply to it.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.

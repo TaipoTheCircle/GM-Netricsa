@@ -19,8 +19,6 @@ The rooster is among the apparently ordinary birds of the Valley. In this Fairy 
 
 A small domestic bird with a distinct beak and bipedal gait, normally peaceful.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
 - Keep your distance and avoid its pecks.

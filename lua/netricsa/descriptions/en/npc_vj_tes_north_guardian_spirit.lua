@@ -15,7 +15,7 @@ DESCRIPTION:
 
 The Guardian Scroll allows the victor to summon the immortal spirit of the defeated beast. According to the scroll itself, the fallen guardian becomes a protector of its new master. It retains its bestial form, strength and ability to regenerate.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
 
 TIPS:
 

@@ -15,15 +15,13 @@ DESCRIPTION:
 
 Ash ghouls are among the servants of the Sixth House. Their bodies and faces have been altered by the supernatural spread of Dagoth Ur's power. They inhabit shrines and hideouts associated with Red Mountain.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
-Additional abilities: shock barrier, spell reflection.
+Its abilities are not limited to the attacks described above. Further recorded powers: shock barrier, spell reflection.
 
 A distorted being with a lost human appearance, retaining coordination and the ability to attack.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

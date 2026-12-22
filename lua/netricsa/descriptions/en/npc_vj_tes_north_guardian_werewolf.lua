@@ -15,7 +15,7 @@ DESCRIPTION:
 
 A large brown werewolf inhabits the Jerall Mountains near the area where the hero encounters the white Lycanthropus. Guardians of the mountain route are among the obstacles in the search for the Snow King’s treasures.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
 
 TIPS:
 

@@ -15,15 +15,11 @@ DESCRIPTION:
 
 The Uderfrykte is a monster of Solstheim's stories. During Bloodmoon it attacked the mead hall of Thirsk. Its name became associated with the deaths of the hall's inhabitants and the dangers of the northern wilderness.
 
-It seeks to close to its effective melee range.
-
 A vicious troll-like creature with broad shoulders, heavy arms and considerable reach.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 
-- Do not approach too closely. Its swing covers a wide area in front of its body.
-- Highly resistant to fire.
-- Highly resistant to frost.
-- Highly resistant to lightning.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.
+- It is highly resistant to fire; don't rely on flames alone.
+- Frost is unlikely to inflict much damage.
+- Its resistance to lightning is high.

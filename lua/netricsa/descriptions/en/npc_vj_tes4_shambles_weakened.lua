@@ -13,17 +13,13 @@ THREAT:        High
 
 DESCRIPTION:
 
-Shambles are animated assemblages of bones characteristic of the Shivering Isles. Their bizarre appearance reflects the nature of Sheogorath's realm, where even the remains of the dead assume unusual forms.
+Shambles are fantastic arrangements of animated bones characteristic of the Shivering Isles. In the realm of madness, even a pile of the dead's remains is capable of moving in a most unexpected form.
 
-Disease or weakness distinguishes this specimen from healthy members of its kind.
-
-It seeks to close to its effective melee range.
+Signs of disease or debilitation distinguish this specimen from healthy members of its species.
 
 An animated assembly of joined bones whose mobility can persist after individual parts are damaged.
 
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.

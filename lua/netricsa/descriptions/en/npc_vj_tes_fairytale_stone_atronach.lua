@@ -17,13 +17,7 @@ A large construct of joined boulders moving as a single creature, with massive a
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in The Valley, Dead Forest.
 
-It seeks to close to its effective melee range.
-
-Several variants exist with differences in appearance or combat characteristics.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.

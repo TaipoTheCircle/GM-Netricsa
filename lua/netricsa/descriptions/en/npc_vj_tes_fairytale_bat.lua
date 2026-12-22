@@ -19,9 +19,7 @@ During Vitar’s adventures in the Fairy Tale, this creature can be encountered 
 
 It can attack from the air and bypass obstacles on the ground.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Watch the air. Ground obstacles may not stop it.
-- Keep your distance and fire after the enemy completes its attack.
+- Look above you as well as ahead. Ground obstacles won't necessarily halt a flier.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

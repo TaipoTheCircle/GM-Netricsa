@@ -17,4 +17,4 @@ Gargoyles conceal themselves among ancient masonry, ruins and cliffs in Cyrodiil
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

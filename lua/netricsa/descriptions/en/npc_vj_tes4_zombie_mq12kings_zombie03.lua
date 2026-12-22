@@ -13,16 +13,12 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Zombies arise through necromancy and other supernatural causes. In Cyrodiil they are often found near necromancers or in forgotten burial sites. Even badly decayed flesh can move under the influence of reanimating magic.
+Necromancy can restore movement to a corpse without restoring life itself. The zombies of Cyrodiil are often encountered around practitioners of this art and in forgotten burial places. The extent of decay does not necessarily determine whether the body can still move.
 
-It seeks to close to its effective melee range.
-
-A magically reanimated corpse with decaying flesh that continues moving even after losing body parts.
-
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
+Death has done little to improve the appearance of this creature. Its flesh is decaying, but the magic imposed upon the corpse still allows it to move after suffering injuries that would cripple a living opponent.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- Increased vulnerability to fire.
-- Highly resistant to poison.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Fire is especially effective against it.
+- Poison is a poor choice against this specimen.

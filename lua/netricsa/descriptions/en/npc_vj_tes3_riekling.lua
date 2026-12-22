@@ -15,13 +15,11 @@ DESCRIPTION:
 
 Rieklings are small tribal creatures of northern Solstheim. They inhabit harsh snowy terrain and gather in communities, including those around the castle of the frost giant Karstaag.
 
-It seeks to close to its effective melee range.
+The events at Castle Karstaag illustrate that tribal life is not free of political intrigue. In the master's absence, Krish tried to seize authority from the loyal Dulk by enlisting Grahl. The alliance collapsed when the trolls turned on the rebel's own followers. Even a Riekling can discover that being small is a disadvantage when negotiating with a hungry ice troll.
 
 A diminutive warrior with long limbs. Rieklings fight collectively and defend their own kind.
 
-Its appearance and equipment may reveal much about its origin and occupation.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- Highly resistant to frost.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Frost is unlikely to inflict much damage.

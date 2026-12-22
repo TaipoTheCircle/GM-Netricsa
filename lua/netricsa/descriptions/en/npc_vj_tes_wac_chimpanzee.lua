@@ -19,4 +19,4 @@ Mobile hands and a comparatively light torso allow the chimpanzee to move skilfu
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

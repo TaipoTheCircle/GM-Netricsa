@@ -17,4 +17,4 @@ The infected bear possesses powerful paws, a massive back and a damaged blood-re
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

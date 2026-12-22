@@ -15,8 +15,8 @@ DESCRIPTION:
 
 The Nature Guardian Wizard is a guardian entrusted with protection.
 
-Goblins live in tribes, establishing shelters in Cyrodiil's caves and old fortifications. They have sinewy limbs, prominent ears and sharp facial features. Scholars of the tribes suspect that colouring, adornments and weapons reflect allegiance and standing within the community.
+Goblins have made their homes in Cyrodiil's caves and abandoned fortifications. Long ears, wiry limbs and sharp features distinguish them from most other cave dwellers. The different ornaments and armaments are not merely decoration: they can indicate a clan or standing within its ranks.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

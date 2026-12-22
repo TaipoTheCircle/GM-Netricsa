@@ -13,10 +13,10 @@ THREAT:        Medium
 
 DESCRIPTION:
 
-Wild canids inhabit Cyrodiil's forests and open plains. Elongated muzzles, strong jaws and long legs help them pursue prey. Trackers believe that vocal calls keep members of a group in contact over long distances.
+The forests and open country of Cyrodiil are home to various wild canids. Long legs and powerful jaws make them capable of pursuing prey. Their voices are believed to help separated members of the group maintain contact.
 
-Local records describe individuals known as White Wolf, Forest Wolf.
+Among the recorded varieties are White Wolf, Forest Wolf.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

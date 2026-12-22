@@ -15,17 +15,15 @@ DESCRIPTION:
 
 Some Rieklings tame bristlebacks and ride them into battle. These animals give the inhabitants of northern Solstheim swift and formidable transport across snowy terrain.
 
+The events at Castle Karstaag illustrate that tribal life is not free of political intrigue. In the master's absence, Krish tried to seize authority from the loyal Dulk by enlisting Grahl. The alliance collapsed when the trolls turned on the rebel's own followers. Even a Riekling can discover that being small is a disadvantage when negotiating with a hungry ice troll.
+
 The rider and mount act as a single combat unit.
 
-It seeks to close to its effective melee range.
-
-Additional abilities: healing, spell reflection.
+Its abilities are not limited to the attacks described above. Further recorded powers: healing, spell reflection.
 
 A Riekling mounted on a bristleback, gaining the power and speed of its mount.
 
-Its appearance and equipment may reveal much about its origin and occupation.
-
 TIPS:
 
-- Do not approach too closely. Its swing covers a wide area in front of its body.
-- Highly resistant to frost.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.
+- Frost is unlikely to inflict much damage.

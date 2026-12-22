@@ -15,6 +15,8 @@ DESCRIPTION:
 
 A brownish-skinned troll adapted to dry rocky lands. Its long arms are dangerous at close range.
 
+It relies mainly on direct contact with its opponent. The actual reach of its attacks is a more useful guide than its appearance alone.
+
 TIPS:
 
-- Watch for the attack wind-up and preserve a route of retreat.
+- Watch its movements before it strikes. Make sure there's somewhere to step back.

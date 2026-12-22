@@ -17,4 +17,4 @@ Nirr is an Alfiq of Elsweyr with a grey striped coat. Its small feline body conc
 
 TIPS:
 
-- Keep a safe distance and avoid unprovoked attacks.
+- There is no need to provoke the creature. Observe it from a safe distance.

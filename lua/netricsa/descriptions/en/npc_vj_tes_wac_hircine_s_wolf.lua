@@ -17,4 +17,4 @@ Hircine's Wolf is recognisable by its pale coat and uncanny eyes. Its name assoc
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

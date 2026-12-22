@@ -15,14 +15,12 @@ DESCRIPTION:
 
 A small domestic bird with a distinct beak and bipedal gait, normally peaceful.
 
-This smaller specimen presents a reduced target profile.
+The smaller body distinguishes this specimen from its larger relatives and makes it a less conspicuous target.
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in The Valley.
 
-Under normal circumstances this creature does not initiate combat.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+It has no interest in starting a fight under ordinary circumstances.
 
 TIPS:
 
-- Do not provoke the creature unnecessarily.
+- Don't pick an unnecessary fight with this animal.

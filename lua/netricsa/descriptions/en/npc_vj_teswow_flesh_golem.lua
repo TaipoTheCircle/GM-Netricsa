@@ -15,12 +15,6 @@ DESCRIPTION:
 
 An artificial creature assembled from damaged organic tissues, whose heavy arms are its primary means of attack.
 
-This specimen is recorded among the creatures of the WOW expansion.
-
-It seeks to close to its effective melee range.
-
-Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

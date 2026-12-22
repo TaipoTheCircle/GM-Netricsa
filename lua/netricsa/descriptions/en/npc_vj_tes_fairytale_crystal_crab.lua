@@ -17,13 +17,7 @@ A crab-like creature with crystalline armor and sharp pincers protecting its inn
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Crystal Cave.
 
-It seeks to close to its effective melee range.
-
-Several variants exist with differences in appearance or combat characteristics.
-
-Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- Highly resistant to lightning.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Its resistance to lightning is high.

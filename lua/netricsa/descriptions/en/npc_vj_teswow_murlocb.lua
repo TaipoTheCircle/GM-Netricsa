@@ -15,12 +15,8 @@ DESCRIPTION:
 
 A small amphibious humanoid with large eyes, fins and webbed limbs, responding quickly to threats.
 
-Pale coloration clearly distinguishes this variant from ordinary specimens.
-
-It seeks to close to its effective melee range.
-
-Its body shape and manner of movement may help conserve energy in its native waters.
+The pale coloration distinguishes this variant from ordinary specimens.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

@@ -13,17 +13,17 @@ THREAT:        High
 
 DESCRIPTION:
 
-Grummites are amphibious inhabitants of the Shivering Isles. They establish settlements and armed bands in the marshes of Sheogorath's realm. Their eggs and tadpoles can also be found in local waters.
+The Grummites belong to the amphibious peoples of the Shivering Isles. They establish armed settlements in Sheogorath's marshlands, where their eggs and tadpoles can also be found. A settlement is therefore both a place of habitation and a breeding ground.
 
-It can attack at range and switch to close combat when a target approaches.
+The armourers of the Isles value madness ore, which can be recovered from Grummites as well as from old ruins. Some of their shamans also carry staffs fitted with focusing crystals; three such relics were needed to restore the mechanisms of Xedilian. Their equipment may appear crude, but dismissing these people as creatures entirely ignorant of magic would be a serious mistake.
 
-Additional abilities: healing.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
-An amphibious humanoid with a massive head and strong arms. Grummites use crude weapons and include magi among their warriors.
+In addition to its offensive abilities, it can restore its own health by magical means.
 
-Its appearance and equipment may reveal much about its origin and occupation.
+The unusually broad head and powerful forelimbs give a Grummite a silhouette quite unlike that of a human. Some fight with crude weapons; others have mastered spellcraft.
 
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

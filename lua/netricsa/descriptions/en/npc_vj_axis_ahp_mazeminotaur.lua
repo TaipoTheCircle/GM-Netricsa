@@ -15,12 +15,8 @@ DESCRIPTION:
 
 A large humanoid with a bull's head, horns and powerful torso, favoring heavy single blows.
 
-This inhabitant is found among the dangers of the labyrinth of Axis, home to undead, predators and unusual magical beings.
-
-It seeks to close to its effective melee range.
-
-Its appearance and equipment may reveal much about its origin and occupation.
+In the labyrinth of Axis, encounters are rarely limited to a single species. Undead, strange magical beings and predators wander its passages; this is one of the dangers recorded there.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

@@ -17,4 +17,4 @@ Gnolls resemble upright predators and occur in small communities at the margins 
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

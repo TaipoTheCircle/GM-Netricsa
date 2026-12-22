@@ -15,6 +15,8 @@ DESCRIPTION:
 
 An aquatic being with humanoid and serpentine features. Its long tail enables movement through the depths.
 
+It is accustomed to moving in water. A visitor to its habitat ought to remember that a river or lake is not a neutral battlefield.
+
 TIPS:
 
-- Avoid close encounters in deep water.
+- Avoid letting it close on you in deep water.

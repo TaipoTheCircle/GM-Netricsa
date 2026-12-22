@@ -17,4 +17,4 @@ The infected goblin is recognisable by its dark sinewy body, elongated arms and 
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

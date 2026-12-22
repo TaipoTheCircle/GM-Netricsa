@@ -17,15 +17,13 @@ A hovering magical entity with smoke-like body parts, whose silhouette is sustai
 
 The Djinn possesses knowledge of the Book of the World and can guide Vitar towards the Valley's hidden places. His aid is connected to finding Koschei's lair and reaching the Land of Permafrost.
 
-It does not always attack first, but may defend itself when threatened.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
-Additional abilities: healing.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+In addition to its offensive abilities, it can restore its own health by magical means.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Use cover and change direction when it prepares a ranged attack.
-- Watch the air. Ground obstacles may not stop it.
-- Keep your distance and fire after the enemy completes its attack.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Look above you as well as ahead. Ground obstacles won't necessarily halt a flier.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

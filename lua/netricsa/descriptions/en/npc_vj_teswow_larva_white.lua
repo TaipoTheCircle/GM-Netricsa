@@ -15,13 +15,9 @@ DESCRIPTION:
 
 A long worm-like predator with body protrusions and a broad maw, dangerous within biting range.
 
-It can pursue and close on opponents underwater.
-
-Several variants exist with differences in appearance or combat characteristics.
-
-Its body shape and manner of movement may help conserve energy in its native waters.
+Water is its element, not a refuge for its enemies. It can close on opponents even when both are submerged.
 
 TIPS:
 
-- Leave the water or fight from the shore to limit its mobility.
-- Do not approach too closely. Its swing covers a wide area in front of its body.
+- Head for the bank when you can; don't give an aquatic creature the advantage.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.

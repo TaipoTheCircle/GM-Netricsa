@@ -13,14 +13,10 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Wolves range throughout Tamriel, from Cyrodiil's forests to the cold lands of Solstheim. They hunt in packs and track weakened prey. Hunters and craftspeople make use of their pelts.
+Wolves occur from the woodlands of Cyrodiil to the frozen expanses of Solstheim. In a pack they can track weakened animals over long distances. Hunters prize their pelts, although taking one from a live wolf is another matter entirely.
 
-It seeks to close to its effective melee range.
-
-A pack predator with powerful jaws that closes rapidly and pursues fleeing prey.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+This pack hunter relies on powerful jaws and the ability to pursue retreating prey.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

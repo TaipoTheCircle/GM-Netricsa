@@ -15,6 +15,8 @@ DESCRIPTION:
 
 Whitethigh is a small pale grey, long-eared animal, sensitive to movement. It seeks safety in a swift escape.
 
+It relies mainly on direct contact with its opponent. The actual reach of its attacks is a more useful guide than its appearance alone.
+
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

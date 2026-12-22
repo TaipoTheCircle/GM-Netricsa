@@ -13,16 +13,10 @@ THREAT:        Low
 
 DESCRIPTION:
 
-An intelligent cave-dwelling humanoid using simple weapons. Goblins divide roles between warriors, shamans and chiefs, and rival tribes fight each other.
+Goblin warriors, shamans and chiefs form distinct ranks in a tribe. Although their weapons are often simple, these creatures possess intelligence and fight for their own kind. The rival clans have no intention of sharing the same underground territory.
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in The Valley.
 
-It seeks to close to its effective melee range.
-
-Several variants exist with differences in appearance or combat characteristics.
-
-Its appearance and equipment may reveal much about its origin and occupation.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

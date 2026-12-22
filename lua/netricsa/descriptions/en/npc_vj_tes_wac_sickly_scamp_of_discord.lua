@@ -15,10 +15,10 @@ DESCRIPTION:
 
 The Sickly Scamp of Discord is distinguished by signs of infirmity.
 
-Scamps are lesser Daedra summoned from Oblivion by sorcerers. Pointed ears, claws and hunched figures make them easy to recognise. Differences in colouring and build may reflect their affiliation with different Daedric domains.
+Scamps are lesser Daedra summoned by conjurers from Oblivion. Their pointed ears, claws and hunched posture are immediately recognisable. Variations in colour and build may be connected with the domains from which they are summoned.
 
-Local records describe individuals known as Sickly Scamp of Discord, Sickly Black Scamp of Discord.
+Among the recorded varieties are Sickly Scamp of Discord, Sickly Black Scamp of Discord.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

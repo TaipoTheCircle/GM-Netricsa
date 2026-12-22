@@ -15,15 +15,11 @@ DESCRIPTION:
 
 The Uderfrykte Matron is connected to stories of the monster of northern Solstheim. In Cyrodiil a journal left at Dive Rock describes a fatal encounter involving a family of hunters. Her spectral appearance in this recreation recalls that tragedy.
 
-It seeks to close to its effective melee range.
-
 A spectral Uderfrykte matron whose blue glow conceals a powerful body retaining the reach and strength of a troll-like beast.
-
-A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
-- Increased vulnerability to fire.
-- Highly resistant to frost.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- Fire is especially effective against it.
+- Frost is unlikely to inflict much damage.

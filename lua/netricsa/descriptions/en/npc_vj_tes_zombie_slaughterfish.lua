@@ -17,4 +17,4 @@ This slaughterfish resembles animated skeletal remains with a long tail and prot
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

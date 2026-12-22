@@ -15,7 +15,7 @@ DESCRIPTION:
 
 Bone Warriors guard ancient Vindasel on the path to the Guardian Scroll. Numerous animated skeletons inhabit the halls and oppose armed seekers. They are immune to poison and resistant to frost.
 
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
+It uses manufactured weapons in combat; the space needed for a swing matters more than the mere size of the wielder.
 
 TIPS:
 

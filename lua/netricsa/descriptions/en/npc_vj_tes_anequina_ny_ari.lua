@@ -17,4 +17,4 @@ Ny'Ari is a Pahmar of Elsweyr. A large feline body and golden trappings distingu
 
 TIPS:
 
-- Keep a safe distance and avoid unprovoked attacks.
+- There is no need to provoke the creature. Observe it from a safe distance.

@@ -17,8 +17,6 @@ Grey werewolves inhabit the ancient catacombs leading to the Guardian’s Realm.
 
 Individuals of this species vary considerably in size.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
 - Even a single blow is dangerous. Avoid close combat.

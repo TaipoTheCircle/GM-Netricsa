@@ -19,13 +19,11 @@ A named dragon variant with icy coloration and a pronounced magical nature.
 
 Night Blizzard is a dragoness dwelling in a cave south of the Valley's village. She knows secrets of the Valley, the Book of Souls and the route to the Land of Permafrost. Her knowledge becomes important to Vitar's journey.
 
-It does not always attack first, but may defend itself when threatened.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Use cover and change direction when it prepares a ranged attack.
-- Watch the air. Ground obstacles may not stop it.
-- Do not approach too closely. Its swing covers a wide area in front of its body.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Look above you as well as ahead. Ground obstacles won't necessarily halt a flier.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.

@@ -17,4 +17,4 @@ A diminutive feline Khajiit furstock. Alfiq are intelligent and capable of magic
 
 TIPS:
 
-- Keep a safe distance and avoid unprovoked attacks.
+- There is no need to provoke the creature. Observe it from a safe distance.

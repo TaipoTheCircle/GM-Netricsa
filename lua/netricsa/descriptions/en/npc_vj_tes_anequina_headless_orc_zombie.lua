@@ -15,7 +15,9 @@ DESCRIPTION:
 
 A reanimated, headless Orc corpse whose movements are sustained by necromancy.
 
+It relies mainly on direct contact with its opponent. The actual reach of its attacks is a more useful guide than its appearance alone.
+
 TIPS:
 
-- Watch for the attack wind-up and preserve a route of retreat.
-- Absence of blood does not mean injuries are harmless.
+- Watch its movements before it strikes. Make sure there's somewhere to step back.
+- It has no ordinary bleeding wounds, but that doesn't make it invulnerable.

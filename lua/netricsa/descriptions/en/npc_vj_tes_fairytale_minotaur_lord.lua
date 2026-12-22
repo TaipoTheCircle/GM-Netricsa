@@ -17,12 +17,6 @@ A large humanoid with a bull's head, horns and powerful torso, favoring heavy si
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Minotaur's Lair, Minotaur Cave.
 
-Its rank or combat role distinguishes it from ordinary specimens. Plan encounters carefully.
-
-It seeks to close to its effective melee range.
-
-Its appearance and equipment may reveal much about its origin and occupation.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

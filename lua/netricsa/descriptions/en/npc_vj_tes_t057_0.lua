@@ -15,16 +15,14 @@ DESCRIPTION:
 
 Spider Daedra combine a humanoid upper body with a massive spider-like form. Often associated with Mephala, they also inhabit other realms of Oblivion and appeared among the invading forces in Cyrodiil.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
-Additional abilities: healing, summoning.
+Its abilities are not limited to the attacks described above. Further recorded powers: healing, summoning.
 
 A Daedra with a humanoid torso atop an arachnid body, combining multi-legged mobility and offensive magic.
 
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
-- Increased vulnerability to frost.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Frost is one of its weaknesses.

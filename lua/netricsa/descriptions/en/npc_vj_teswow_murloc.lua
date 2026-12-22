@@ -17,10 +17,6 @@ A small amphibious humanoid with large eyes, fins and webbed limbs, responding q
 
 This variant is distinguished by its coloration.
 
-It seeks to close to its effective melee range.
-
-Its body shape and manner of movement may help conserve energy in its native waters.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

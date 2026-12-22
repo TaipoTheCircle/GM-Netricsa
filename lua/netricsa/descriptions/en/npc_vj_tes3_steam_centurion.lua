@@ -15,15 +15,11 @@ DESCRIPTION:
 
 Steam centurions are heavy Dwarven automatons that still defend their makers' ruins. Their massive mechanisms demonstrate the extraordinary combination of engineering and magical craft employed by the Dwemer.
 
-It seeks to close to its effective melee range.
-
 A heavy Dwemer automaton with massive metal limbs powered by mechanical components.
-
-Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
-- Highly resistant to fire.
-- Highly resistant to frost.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- It is highly resistant to fire; don't rely on flames alone.
+- Frost is unlikely to inflict much damage.

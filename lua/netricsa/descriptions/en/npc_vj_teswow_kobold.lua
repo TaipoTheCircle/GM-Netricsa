@@ -15,12 +15,6 @@ DESCRIPTION:
 
 A small humanoid with a long muzzle, tail and distinctive headgear, capable of putting up resistance despite its size.
 
-This specimen is recorded among the creatures of the WOW expansion.
-
-It seeks to close to its effective melee range.
-
-Its appearance and equipment may reveal much about its origin and occupation.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

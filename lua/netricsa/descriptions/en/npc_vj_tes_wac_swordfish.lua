@@ -19,4 +19,4 @@ Its extended bill and narrow tail give it a distinctive swift silhouette.
 
 TIPS:
 
-- Avoid deep water when these creatures have been sighted nearby.
+- If you've seen these creatures nearby, think twice before diving into deep water.

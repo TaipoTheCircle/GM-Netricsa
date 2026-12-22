@@ -17,4 +17,4 @@ Many kinds of fish inhabit Nirn's deep rivers, lakes and coastal waters. Streaml
 
 TIPS:
 
-- Avoid deep water when these creatures have been sighted nearby.
+- If you've seen these creatures nearby, think twice before diving into deep water.

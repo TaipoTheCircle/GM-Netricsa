@@ -13,14 +13,12 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Created by Relmyna Verenim, the Gatekeeper guards the passage from the Fringe into Sheogorath's realm proper. The giant of stitched flesh bars unwanted visitors from entering through the Gates of Madness.
+Relmyna Verenim created the Gatekeeper from stitched flesh to guard the Gates of Madness. The creature serves as the living barrier between the Fringe and Sheogorath's realm proper: to proceed past it, visitors must first deal with the guardian.
 
-It seeks to close to its effective melee range.
+The guardian is not an ordinary giant born in the wilderness. When it had to be rebuilt, Relmyna sent a servant into the Gardens of Flesh and Bone to obtain a blood solution, bone marrow, a skin membrane and an extract of breath. The unusual list gives some idea of how literally its creator approached the construction of life.
 
 A gigantic constructed guardian designed to bar passage, whose size makes frontal assault extremely risky.
 
-Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
-
 TIPS:
 
-- Do not approach too closely. Its swing covers a wide area in front of its body.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.

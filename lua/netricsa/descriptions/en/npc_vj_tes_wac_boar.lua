@@ -13,10 +13,10 @@ THREAT:        High
 
 DESCRIPTION:
 
-Cyrodiil's boar-like beasts root through soil for food. Their sturdy bodies, short powerful legs and projecting teeth serve them well in defence. Adults may favour dense cover where rivals cannot easily find them.
+The boars of Cyrodiil spend much of their time rooting through the soil for food. Their stocky bodies, short powerful legs and projecting teeth are well suited to self-defence. Dense vegetation can hide the animal until a traveller is practically beside it.
 
-Local records describe individuals known as Boar, Scarlet Boar, Swamp Boar, Grey Boar.
+Among the recorded varieties are Boar, Scarlet Boar, Swamp Boar, Grey Boar.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

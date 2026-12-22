@@ -15,7 +15,7 @@ DESCRIPTION:
 
 Captain Burd’s warning mentions reports of a large werewolf near Bruma. The Blades observed an unusually large specimen from Cloud Ruler Temple. This variant is considerably stronger than most beasts of the northern packs.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
 
 TIPS:
 

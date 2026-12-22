@@ -15,6 +15,8 @@ DESCRIPTION:
 
 A young minotaur with modest horns and an immature build.
 
+Magic gives this creature a means of affecting opponents without a physical weapon. Its spell repertoire deserves as much attention as the shape of the body itself.
+
 TIPS:
 
-- Keep a safe distance and avoid unprovoked attacks.
+- There is no need to provoke the creature. Observe it from a safe distance.

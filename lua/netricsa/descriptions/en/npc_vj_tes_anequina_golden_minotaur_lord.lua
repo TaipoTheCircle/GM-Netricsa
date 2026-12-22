@@ -15,6 +15,8 @@ DESCRIPTION:
 
 An especially sturdy golden-hided minotaur of high rank, with a massive head and shoulders.
 
+Magic gives this creature a means of affecting opponents without a physical weapon. Its spell repertoire deserves as much attention as the shape of the body itself.
+
 TIPS:
 
-- Watch for the attack wind-up and preserve a route of retreat.
+- Watch its movements before it strikes. Make sure there's somewhere to step back.

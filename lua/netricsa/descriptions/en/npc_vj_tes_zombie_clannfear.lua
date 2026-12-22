@@ -17,4 +17,4 @@ This Clannfear retains a high horned crest, long tail and powerful hindquarters,
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

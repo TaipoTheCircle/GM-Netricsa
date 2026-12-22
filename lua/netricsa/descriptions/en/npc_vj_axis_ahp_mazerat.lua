@@ -13,15 +13,13 @@ THREAT:        Low
 
 DESCRIPTION:
 
-A small flexible rodent with sharp teeth, sheltering behind obstacles and attacking close to the ground.
+This small rodent can fit between obstacles that a larger animal cannot pass. It stays low to the ground and uses sharp teeth at close quarters.
 
-This inhabitant is found among the dangers of the labyrinth of Axis, home to undead, predators and unusual magical beings.
+In the labyrinth of Axis, encounters are rarely limited to a single species. Undead, strange magical beings and predators wander its passages; this is one of the dangers recorded there.
 
-It does not always attack first, but may defend itself when threatened.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Keep your distance and fire after the enemy completes its attack.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

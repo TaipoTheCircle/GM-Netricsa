@@ -15,14 +15,10 @@ DESCRIPTION:
 
 Dremora call themselves the Kyn. Their martial society has its own hierarchy and strict order. During the Oblivion Crisis many Dremora served Mehrunes Dagon and commanded the invading forces.
 
-This variant specializes in direct fighting and advancing on targets.
-
-It seeks to close to its effective melee range.
+Its role is that of a front-line fighter, advancing on the enemy instead of merely supporting others from a distance.
 
 An intelligent Daedra resembling an armed humanoid, using martial skill, weapons and sometimes magic.
 
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
-
 TIPS:
 
-- Do not approach too closely. Its swing covers a wide area in front of its body.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.

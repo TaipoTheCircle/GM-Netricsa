@@ -19,4 +19,4 @@ Dark bands along its flanks give this shark a resemblance to a predatory cat.
 
 TIPS:
 
-- Avoid deep water when these creatures have been sighted nearby.
+- If you've seen these creatures nearby, think twice before diving into deep water.

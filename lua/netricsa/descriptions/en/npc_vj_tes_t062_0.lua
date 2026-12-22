@@ -19,11 +19,9 @@ It can attack from the air and bypass obstacles on the ground.
 
 A hovering luminous entity possessing magic and leaving small glowing remnants upon death.
 
-A bond with the place of death may anchor the spirit in the mortal world.
-
 TIPS:
 
-- Watch the air. Ground obstacles may not stop it.
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
-- Highly resistant to poison.
+- Look above you as well as ahead. Ground obstacles won't necessarily halt a flier.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.
+- Poison is a poor choice against this specimen.

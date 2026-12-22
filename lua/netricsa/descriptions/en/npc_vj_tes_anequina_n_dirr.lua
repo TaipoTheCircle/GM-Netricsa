@@ -17,4 +17,4 @@ N'Dirr is an Alfiq of Elsweyr with a sandy coat. Its small feline body conceals 
 
 TIPS:
 
-- Keep a safe distance and avoid unprovoked attacks.
+- There is no need to provoke the creature. Observe it from a safe distance.

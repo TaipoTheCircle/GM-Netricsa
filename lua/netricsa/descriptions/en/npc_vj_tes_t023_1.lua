@@ -15,14 +15,10 @@ DESCRIPTION:
 
 Skinned hounds are a form of undead encountered on the Shivering Isles. Their disfigured appearance is fitting for the grim dungeons of Sheogorath's realm.
 
-It seeks to close to its effective melee range.
-
 A reanimated hound without skin, capable of swift pursuit and biting despite its damaged tissues.
-
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- Increased vulnerability to fire.
-- Highly resistant to poison.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Fire is especially effective against it.
+- Poison is a poor choice against this specimen.

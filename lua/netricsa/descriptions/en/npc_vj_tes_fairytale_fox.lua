@@ -21,8 +21,6 @@ The creature attempts to flee when a stranger approaches.
 
 A small canine predator with a bushy tail and agile movements, capable of rapid sprints.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Do not attack the friendly animal.
+- The animal is friendly. Leave it alone.

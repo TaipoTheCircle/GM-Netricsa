@@ -15,13 +15,11 @@ DESCRIPTION:
 
 Scribs are a juvenile stage of the kwama life cycle. They inhabit Vvardenfell, and scrib jelly is familiar to Morrowind's alchemists. These small creatures form part of the province's economically important colonies.
 
-It does not always attack first, but may defend itself when threatened.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
 A small segmented form of kwama, capable of defending itself despite its modest size.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Keep your distance and fire after the enemy completes its attack.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

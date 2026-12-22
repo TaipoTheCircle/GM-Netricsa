@@ -15,8 +15,8 @@ DESCRIPTION:
 
 Giant mantises occur in the wilds of Cyrodiil. Jointed limbs, hard chitin and grasping forelegs allow them to ambush prey. Colour differences may offer camouflage amid sand, forest litter or marsh plants.
 
-Local records describe individuals known as White Mantis, Swamp Mantis, Green Mantis, Forest Mantis, Sand Mantis, Black Mantis.
+Among the recorded varieties are White Mantis, Swamp Mantis, Green Mantis, Forest Mantis, Sand Mantis, Black Mantis.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.

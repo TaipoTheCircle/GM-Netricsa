@@ -17,4 +17,4 @@ Shaza is an Alfiq of Elsweyr with a brown striped coat. Its small feline body co
 
 TIPS:
 
-- Keep a safe distance and avoid unprovoked attacks.
+- There is no need to provoke the creature. Observe it from a safe distance.

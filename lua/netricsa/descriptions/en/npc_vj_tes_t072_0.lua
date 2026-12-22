@@ -15,12 +15,10 @@ DESCRIPTION:
 
 Golden Saints call themselves Aureals. They serve Sheogorath and guard Mania, sharing duties with the Dark Seducers who protect Dementia. Beyond the Isles, Aureals are known as summonable Daedra.
 
-It seeks to close to its effective melee range.
+Membership in Sheogorath's army does not prevent conflict with other servants of the same prince. At the shrine of Agnon in the ruins of Cylarne, the Golden Saints and Dark Seducers repeatedly fought over control of the sacred flame. Their common master warned visitors about this rivalry himself.
 
 A Daedra appearing as a tall warrior in golden armor, combining disciplined attacks with magic.
 
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

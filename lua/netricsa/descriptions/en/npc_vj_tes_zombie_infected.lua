@@ -17,4 +17,4 @@ The infected are victims of a devastating affliction that struck inhabitants of 
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

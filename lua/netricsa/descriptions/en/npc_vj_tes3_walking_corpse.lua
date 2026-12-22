@@ -15,15 +15,13 @@ DESCRIPTION:
 
 Walking corpses are reanimated remains encountered among Morrowind's undead. Necromancy and other supernatural forces can sustain movement even after extensive deterioration of the body.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
 A reanimated emaciated cadaver that pursues opponents independently of ordinary circulation.
 
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
-- Increased vulnerability to fire.
-- Highly resistant to poison.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Fire is especially effective against it.
+- Poison is a poor choice against this specimen.

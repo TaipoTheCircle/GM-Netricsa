@@ -15,14 +15,10 @@ DESCRIPTION:
 
 Snow bears have adapted to the harsh winters of Solstheim. Their pale coats blend with the snow and their thick fur insulates them against the cold. Northern hunters know their strength well.
 
-Pale coloration clearly distinguishes this variant from ordinary specimens.
-
-It seeks to close to its effective melee range.
+The pale coloration distinguishes this variant from ordinary specimens.
 
 A northern bear with thick pale fur. Despite its heavy build, it can close distances rapidly.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

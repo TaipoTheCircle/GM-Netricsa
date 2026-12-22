@@ -15,12 +15,10 @@ DESCRIPTION:
 
 Kwama foragers explore the terrain around their colony in search of food. Kwama have particular economic importance in Morrowind, where entire mines are devoted to gathering their eggs.
 
-It seeks to close to its effective melee range.
+The miners of Vvardenfell have learned to coexist with the colonies: familiar scent allows them to pass the foragers and warriors without provoking an attack. A stranger entering the same mine should not expect an equally warm reception.
 
 A nimble form of kwama adapted to foraging and moving through narrow passages.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

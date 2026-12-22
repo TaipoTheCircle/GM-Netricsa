@@ -15,6 +15,8 @@ DESCRIPTION:
 
 A short rat-faced humanoid encountered around Elsweyr settlements, resembling the Ragasha.
 
+Magic gives this creature a means of affecting opponents without a physical weapon. Its spell repertoire deserves as much attention as the shape of the body itself.
+
 TIPS:
 
-- Take cover from directed magic and observe the creature’s movements.
+- Break line of sight against directed magic, and watch what it does next.

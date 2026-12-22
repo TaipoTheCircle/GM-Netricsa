@@ -17,12 +17,10 @@ A sturdy bipedal animal with a long tail and broad mouth, usable as a pack anima
 
 This inhabitant of the mysterious Valley belongs to the world of the Fairy Tale explored by Vitar.
 
-The spectral manifestation retains its original form but does not follow ordinary physiology.
+The apparition retains the outline of its former body, but the laws of living anatomy no longer apply to it.
 
-Under normal circumstances this creature does not initiate combat.
-
-A bond with the place of death may anchor the spirit in the mortal world.
+It has no interest in starting a fight under ordinary circumstances.
 
 TIPS:
 
-- Do not provoke the creature unnecessarily.
+- Don't pick an unnecessary fight with this animal.

@@ -17,14 +17,12 @@ The Aspect of Guile is one of Hircine's embodiments of the qualities of a hunter
 
 Hircine’s three aspects act as allies and do not fight each other.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
 Hircine's embodiment of guile, appearing as a stag-headed hunter carrying a long spear and exploiting its reach.
 
-Scholars of Daedric cults believe that the manifestation reflects the nature of the power it embodies.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Do not approach too closely. Its swing covers a wide area in front of its body.
-- Highly resistant to frost.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.
+- Frost is unlikely to inflict much damage.

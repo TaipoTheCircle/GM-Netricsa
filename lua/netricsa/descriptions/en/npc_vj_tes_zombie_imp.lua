@@ -17,5 +17,5 @@ The infected imp retains wings and clawed limbs, though little remains of its bo
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
-- Take cover from directed magic.
+- Keep out of contact with the afflicted creature.
+- Use cover against directed magic.

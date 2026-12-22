@@ -17,11 +17,7 @@ A large shaggy creature with long arms and powerful claws, dangerous in prolonge
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Root Burrow - Passages, Trembling Burrow.
 
-It seeks to close to its effective melee range.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- Increased vulnerability to fire.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Fire is especially effective against it.

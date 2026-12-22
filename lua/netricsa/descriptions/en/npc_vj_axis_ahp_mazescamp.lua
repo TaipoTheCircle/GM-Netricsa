@@ -15,15 +15,13 @@ DESCRIPTION:
 
 A small humanoid Daedra with thin arms and a long tail, compensating for limited strength with magic and mobility.
 
-This inhabitant is found among the dangers of the labyrinth of Axis, home to undead, predators and unusual magical beings.
+In the labyrinth of Axis, encounters are rarely limited to a single species. Undead, strange magical beings and predators wander its passages; this is one of the dangers recorded there.
 
-It can attack at range and switch to close combat when a target approaches.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
-Additional abilities: spell reflection.
-
-Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
+Its abilities are not limited to the attacks described above. Further recorded powers: spell reflection.
 
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

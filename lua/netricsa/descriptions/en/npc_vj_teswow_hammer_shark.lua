@@ -15,13 +15,9 @@ DESCRIPTION:
 
 A large predatory fish with a distinctive broad head, capable of swiftly catching and biting swimmers.
 
-This specimen is recorded among the creatures of the WOW expansion.
-
-It can pursue and close on opponents underwater.
-
-Its body shape and manner of movement may help conserve energy in its native waters.
+Water is its element, not a refuge for its enemies. It can close on opponents even when both are submerged.
 
 TIPS:
 
-- Leave the water or fight from the shore to limit its mobility.
-- Do not approach too closely. Its swing covers a wide area in front of its body.
+- Head for the bank when you can; don't give an aquatic creature the advantage.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.

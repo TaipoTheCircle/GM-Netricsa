@@ -15,15 +15,15 @@ DESCRIPTION:
 
 Kwama warriors defend their colony and queen against intrusion. In Morrowind's egg mines they become a threat when the hive is disturbed. Their powerful bodies differ markedly from worker castes.
 
-This variant specializes in direct fighting and advancing on targets.
+Egg miners distinguish between the harmless workers needed to sustain the eggs and the warriors that guard the colony. The latter recognise the miners by scent but regard unfamiliar visitors as trespassers. Hence an ordinary working mine may become a very unfriendly place for an outsider.
 
-It can attack at range and switch to close combat when a target approaches.
+Its role is that of a front-line fighter, advancing on the enemy instead of merely supporting others from a distance.
+
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
 The combat form of kwama, adapted to defend its kin and nest with powerful appendages.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

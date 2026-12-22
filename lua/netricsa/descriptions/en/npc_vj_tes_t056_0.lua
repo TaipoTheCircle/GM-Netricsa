@@ -15,15 +15,11 @@ DESCRIPTION:
 
 Dwarven centurions are ancient mechanical creations of the vanished Dwemer. Millennia after their disappearance, these automatons continue to guard forgotten structures and attack uninvited visitors.
 
-It seeks to close to its effective melee range.
-
-Additional abilities: shock barrier.
+Its abilities are not limited to the attacks described above. Further recorded powers: shock barrier.
 
 A Dwemer automaton that folds its locomotor mechanism into a sphere and unfolds its combat body, with metal replacing soft tissue.
 
-Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.

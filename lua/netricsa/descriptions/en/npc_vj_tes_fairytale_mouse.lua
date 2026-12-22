@@ -17,10 +17,8 @@ A small rodent with a flexible body and sensitive snout, posing minimal danger t
 
 This inhabitant of the mysterious Valley belongs to the world of the Fairy Tale explored by Vitar.
 
-Under normal circumstances this creature does not initiate combat.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+It has no interest in starting a fight under ordinary circumstances.
 
 TIPS:
 
-- Do not provoke the creature unnecessarily.
+- Don't pick an unnecessary fight with this animal.

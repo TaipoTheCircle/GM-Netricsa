@@ -13,15 +13,13 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Horses are a principal means of travel along Cyrodiil's roads. Stables outside city walls provide mounts for travellers, supporting trade and communication between settlements.
+Without horses, travel between the scattered towns and villages of Cyrodiil would be a much slower affair. Stables outside the city walls supply mounts for travellers and merchants, making the horse an important part of everyday life in the province.
 
-It does not always attack first, but may defend itself when threatened.
+It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
 
-A swift riding animal that normally does not initiate combat but can defend itself with its hooves when attacked directly.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+A mount built for swift travel rather than battle. It usually leaves other creatures alone, but a direct attack may earn the aggressor a blow from its hooves.
 
 TIPS:
 
-- Keep a safe distance and avoid provoking it first.
-- Do not approach too closely. Its swing covers a wide area in front of its body.
+- Don't start a fight you can avoid. Keep a little distance and let it go about its business.
+- Its frontal swing is wider than it might appear. Keep outside the arc of the blow.

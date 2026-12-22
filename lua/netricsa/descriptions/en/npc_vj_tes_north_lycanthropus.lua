@@ -15,7 +15,7 @@ DESCRIPTION:
 
 Ayleid legends call the Lycanthropus the Hound of Oblivion. According to the tale, a dark mage serving the Snow King created it to guard his refuge. The treasure seeker following the Norvallo family’s trail encounters this gigantic white werewolf in the Jerall Mountains. The key it carries opens the path to the king.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+Lightning is a noteworthy part of its arsenal; standing exposed when it prepares a spell gives the creature exactly the opportunity it needs.
 
 TIPS:
 

@@ -15,13 +15,9 @@ DESCRIPTION:
 
 Centurion spiders are small Dwemer automatons found in ruined cities and subterranean complexes of Morrowind. Their many-legged design suits movement through the ancient structures they continue to guard.
 
-It seeks to close to its effective melee range.
-
 A compact Dwemer automaton on articulated mechanical legs, moving low to the ground.
-
-Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
 
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- A lack of blood does not mean your hits are ineffective.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- Don't judge your success by blood. A creature that doesn't bleed can still be damaged.

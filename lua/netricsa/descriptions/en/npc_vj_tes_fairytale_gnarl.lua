@@ -17,11 +17,9 @@ A mobile plant creature with branching limbs whose bark provides natural armor.
 
 During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Rotten Swamp.
 
-It can attack at range and switch to close combat when a target approaches.
-
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
 
 TIPS:
 
-- Use cover and change direction when it prepares a ranged attack.
-- Keep your distance and fire after the enemy completes its attack.
+- When you see it prepare an attack at range, change direction and use solid cover.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

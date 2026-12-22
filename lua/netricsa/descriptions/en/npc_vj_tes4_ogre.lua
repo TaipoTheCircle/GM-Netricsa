@@ -15,13 +15,11 @@ DESCRIPTION:
 
 Ogres are large humanoid creatures of Tamriel's wilderness. In Cyrodiil they inhabit rocky terrain and caves far from cities. Their size makes close combat especially perilous.
 
-It seeks to close to its effective melee range.
+Not all encounters with ogres involve attacks on isolated travellers. Near the Faregyl Inn one was found carrying an entire supply of enormous potatoes stolen from S'jirra, who needed them for her famous potato bread. One may reasonably wonder whether the ogre had a taste for baking or simply a very ambitious appetite.
 
 A tall, massive humanoid with disproportionately powerful arms. Even its simple strikes carry tremendous force.
 
-Its appearance and equipment may reveal much about its origin and occupation.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
-- Increased vulnerability to poison.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.
+- It is especially vulnerable to poison.

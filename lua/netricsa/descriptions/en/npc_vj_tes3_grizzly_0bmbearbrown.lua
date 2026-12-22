@@ -13,18 +13,14 @@ THREAT:        High
 
 DESCRIPTION:
 
-Bears inhabit Tamriel's forests and mountains. Cyrodilic hunters prize their pelts, although disturbing one is dangerous even for armed travellers. Their powerful paws make them formidable defenders of their territory.
+Bears inhabit the forests and mountains of Tamriel, where their pelts are prized by hunters. Getting close to an animal to obtain one, however, is a rather risky business. Even an armed traveller has good reason to respect a bear's territory.
 
-Disease or weakness distinguishes this specimen from healthy members of its kind.
+Signs of disease or debilitation distinguish this specimen from healthy members of its species.
 
-It seeks to close to its effective melee range.
-
-Additional abilities: magic.
+Its abilities are not limited to the attacks described above. Further recorded powers: magic.
 
 A massive woodland beast whose thick fur and powerful forelegs let it withstand wounds and overwhelm prey.
 
-Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
-
 TIPS:
 
-- Keep your distance and fire after the enemy completes its attack.
+- Don't let it dictate the distance. Wait for its attack to finish, then strike while moving away.

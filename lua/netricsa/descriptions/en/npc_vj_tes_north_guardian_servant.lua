@@ -15,7 +15,7 @@ DESCRIPTION:
 
 The Guardian Servant guards the route deep within ancient Vindasel. The hero defeats this huge armed undead warrior before seeking the catacombs and the entrance to the Guardian’s Realm. Its strength far exceeds that of ordinary Bone Warriors.
 
-Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
+It uses manufactured weapons in combat; the space needed for a swing matters more than the mere size of the wielder.
 
 TIPS:
 

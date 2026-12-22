@@ -17,4 +17,4 @@ Little remains of the infected crab besides a strange skeletal creature with a s
 
 TIPS:
 
-- Keep your distance and avoid direct contact with the afflicted creature.
+- Keep out of contact with the afflicted creature.

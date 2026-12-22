@@ -15,10 +15,10 @@ DESCRIPTION:
 
 The Black Crayfish is distinguished by dark colouring.
 
-Crustaceans inhabit rivers, lakes and shores of Nirn. A hard shell protects the body, while pincers gather food and repel enemies. Shell size and colour may depend upon age and local sediment.
+Crustaceans are widespread along Nirn's rivers, lakes and shores. Their shell protects a soft interior, while pincers serve both for feeding and defence. The size and coloration of the shell can differ depending on age and local sediments.
 
 A crayfish has a segmented abdomen behind its enlarged claws.
 
 TIPS:
 
-- Stay out of the reach of its blows and keep a route of retreat open.
+- Leave yourself room to retreat; a close-range opponent is much easier to deal with in the open.
