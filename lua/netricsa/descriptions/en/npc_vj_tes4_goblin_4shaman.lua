@@ -8,18 +8,24 @@ SIZE:          ~1.6 m (height)
 ENDURANCE:     Very low (11 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, staff, frost magic, lightning, paralysis
-REWARD:        100
+REWARD:        100 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
-An intelligent cave-dwelling humanoid using simple weapons. Goblins divide roles between warriors, shamans and chiefs, and rival tribes fight each other.
+The  is a shaman whose role involves magic and ritual.
+
+Cyrodiil's goblins are divided into tribes that defend their caverns, sacred totems and shamans. Tribal rivalries can erupt into open warfare, as demonstrated by the stolen totem near the settlement of Cropsford.
 
 This variant favors magical attacks, so distance alone does not guarantee safety.
 
 It can attack at range and switch to close combat when a target approaches.
 
 Additional abilities: healing, fire barrier, summoning.
+
+An intelligent cave-dwelling humanoid using simple weapons. Goblins divide roles between warriors, shamans and chiefs, and rival tribes fight each other.
+
+Its appearance and equipment may reveal much about its origin and occupation.
 
 TIPS:
 

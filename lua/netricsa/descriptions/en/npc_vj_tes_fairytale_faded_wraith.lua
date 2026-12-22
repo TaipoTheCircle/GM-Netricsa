@@ -1,4 +1,4 @@
-FADED WRAITH FROM NIRN
+FADED WRAITH FROM THE FAIRY TALE
 
 
 CLASS:         Wraith
@@ -8,16 +8,20 @@ SIZE:          ~1.4 m (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Spectral strikes, magic, frost magic, silence
-REWARD:        200
+REWARD:        200 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
 A manifested spirit enveloped in drapery that floats above the ground and uses magic or spectral weapons.
 
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Dead Forest.
+
 The spectral manifestation retains its original form but does not follow ordinary physiology.
 
 It can attack at range and switch to close combat when a target approaches.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

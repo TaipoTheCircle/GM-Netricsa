@@ -1,4 +1,4 @@
-DURZOG SPIRIT FROM NIRN
+DURZOG SPIRIT FROM THE FAIRY TALE
 
 
 CLASS:         Durzog (Spirit)
@@ -8,16 +8,20 @@ SIZE:          ~1.2 m (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws
-REWARD:        50
+REWARD:        50 FC
 THREAT:        Low
 
 DESCRIPTION:
 
 A stocky quadrupedal predator that hunts independently or serves as a goblin war beast.
 
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Gloomy Cave, Trembling Burrow - Overgrown Marsh.
+
 The spectral manifestation retains its original form but does not follow ordinary physiology.
 
 It seeks to close to its effective melee range.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

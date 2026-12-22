@@ -15,9 +15,13 @@ DESCRIPTION:
 
 A manifested spirit enveloped in drapery that floats above the ground and uses magic or spectral weapons.
 
+An inhabitant of the desert region of Axis, where wildlife and unsettling supernatural beings can both be found.
+
 The spectral manifestation retains its original form but does not follow ordinary physiology.
 
 It can attack at range and switch to close combat when a target approaches.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

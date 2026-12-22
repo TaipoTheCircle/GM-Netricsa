@@ -1,0 +1,22 @@
+SNOW KING FROM NIRN
+
+
+CLASS:         Lich
+METABOLISM:    Necromantic / magical
+PERCEPTION:    Reanimated undead
+SIZE:          ~5.1 m (height)
+ENDURANCE:     Extreme (2000 HP)
+HOSTILITY:     High
+WEAPONS:       Snow King's staff, lightning, dispelling and shields
+REWARD:        4100 FC
+THREAT:        Extreme
+
+DESCRIPTION:
+
+The Snow King, Versonus VI, once ruled the Ayleid city of Ierán. According to legend, the ruler’s cruelty caused his exile and he took refuge in the Jerall Mountains. He remains a powerful lich in his ancient sanctuary. Defeating him yields a scroll indicating the route to the Guardian Scroll.
+
+Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
+
+TIPS:
+
+- Use cover against lightning. Fire is especially effective, while the king is immune to frost.

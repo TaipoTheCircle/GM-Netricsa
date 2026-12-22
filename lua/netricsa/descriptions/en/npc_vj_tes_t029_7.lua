@@ -8,14 +8,18 @@ SIZE:          ~3 m (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     High
 WEAPONS:       Heavy strikes
-REWARD:        175
+REWARD:        175 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
-A gigantic constructed guardian designed to bar passage, whose size makes frontal assault extremely risky.
+Created by Relmyna Verenim, the Gatekeeper guards the passage from the Fringe into Sheogorath's realm proper. The giant of stitched flesh bars unwanted visitors from entering through the Gates of Madness.
 
 It seeks to close to its effective melee range.
+
+A gigantic constructed guardian designed to bar passage, whose size makes frontal assault extremely risky.
+
+Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
 
 TIPS:
 

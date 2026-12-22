@@ -8,7 +8,7 @@ SIZE:          ~1.3 m (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Claws
-REWARD:        450
+REWARD:        450 FC
 THREAT:        High
 
 DESCRIPTION:
@@ -18,6 +18,8 @@ A small amphibious humanoid with large eyes, fins and webbed limbs, responding q
 Pale coloration clearly distinguishes this variant from ordinary specimens.
 
 It seeks to close to its effective melee range.
+
+Its body shape and manner of movement may help conserve energy in its native waters.
 
 TIPS:
 

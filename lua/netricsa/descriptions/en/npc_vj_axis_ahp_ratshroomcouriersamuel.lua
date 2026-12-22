@@ -13,11 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-A small flexible rodent with sharp teeth, sheltering behind obstacles and attacking close to the ground.
-
-Samuel serves as a courier among the rats of Axis.
-
-It does not always attack first, but may defend itself when threatened.
+Samuel is a courier of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
 
 TIPS:
 

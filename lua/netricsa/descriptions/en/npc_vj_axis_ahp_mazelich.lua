@@ -15,11 +15,15 @@ DESCRIPTION:
 
 A powerful necromancer whose consciousness persists after bodily death, particularly dangerous because of its magic.
 
+This inhabitant is found among the dangers of the labyrinth of Axis, home to undead, predators and unusual magical beings.
+
 This variant favors magical attacks, so distance alone does not guarantee safety.
 
 It can attack at range and switch to close combat when a target approaches.
 
 Additional abilities: protective barrier, summoning.
+
+Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
 
 TIPS:
 

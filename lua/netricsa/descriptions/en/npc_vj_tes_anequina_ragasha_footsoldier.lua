@@ -1,0 +1,20 @@
+RAGASHA FOOTSOLDIER FROM ELSWEYR
+
+
+CLASS:         Ragasha
+METABOLISM:    Biological
+PERCEPTION:    Sapient being
+SIZE:          ~1.6 m (height)
+ENDURANCE:     Medium (75 HP)
+HOSTILITY:     High
+WEAPONS:       Melee attacks
+REWARD:        150 FC
+THREAT:        Medium
+
+DESCRIPTION:
+
+A rank-and-file Ragasha warrior in protective garb for short-range encounters.
+
+TIPS:
+
+- Watch for the attack wind-up and preserve a route of retreat.

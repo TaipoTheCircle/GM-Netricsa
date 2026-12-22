@@ -8,7 +8,7 @@ SIZE:          ~0.8 m (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     High
 WEAPONS:       Jaws
-REWARD:        275
+REWARD:        275 FC
 THREAT:        Moderate
 
 DESCRIPTION:
@@ -18,6 +18,8 @@ A large predatory fish with a distinctive broad head, capable of swiftly catchin
 This specimen is recorded among the creatures of the WOW expansion.
 
 It can pursue and close on opponents underwater.
+
+Its body shape and manner of movement may help conserve energy in its native waters.
 
 TIPS:
 

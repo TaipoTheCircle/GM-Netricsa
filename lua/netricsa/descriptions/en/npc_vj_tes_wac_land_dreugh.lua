@@ -1,0 +1,20 @@
+LAND DREUGH FROM NIRN
+
+
+CLASS:         Land Dreugh
+METABOLISM:    Organic
+PERCEPTION:    Terrestrial fauna
+SIZE:          ~2.4 m (height)
+ENDURANCE:     High (340 HP)
+HOSTILITY:     High
+WEAPONS:       Close-range attacks
+REWARD:        725 FC
+THREAT:        High
+
+DESCRIPTION:
+
+Land dreugh are associated with a mysterious transformative period in the life of their aquatic kin. Hard shell plates, several jointed legs and heavy grasping limbs distinguish them from ordinary beasts. Scholars suspect that maturation entails a temporary life on land.
+
+TIPS:
+
+- Stay out of the reach of its blows and keep a route of retreat open.

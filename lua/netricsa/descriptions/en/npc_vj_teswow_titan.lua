@@ -8,7 +8,7 @@ SIZE:          ~3.5 m (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Heavy strikes
-REWARD:        675
+REWARD:        675 FC
 THREAT:        High
 
 DESCRIPTION:
@@ -18,6 +18,8 @@ A huge humanoid figure in a massive protective shell whose body mass enables hea
 This specimen is recorded among the creatures of the WOW expansion.
 
 It seeks to close to its effective melee range.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

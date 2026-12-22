@@ -1,4 +1,4 @@
-HOMUNCULUS SPIRIT
+HOMUNCULUS SPIRIT FROM THE FAIRY TALE
 
 
 CLASS:         Homunculus (Spirit)
@@ -8,7 +8,7 @@ SIZE:          ~2.4 m (height)
 ENDURANCE:     Very low (17 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, magic, destruction magic, silence, weakening magic
-REWARD:        125
+REWARD:        125 FC
 THREAT:        Moderate
 
 DESCRIPTION:
@@ -17,9 +17,11 @@ A small winged magical being active in flight, able to attack from above and use
 
 The spectral manifestation retains its original form but does not follow ordinary physiology.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+This inhabitant of the mysterious Valley belongs to the world of the Fairy Tale explored by Vitar.
 
 It can attack at range and switch to close combat when a target approaches.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

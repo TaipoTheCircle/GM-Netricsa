@@ -15,7 +15,11 @@ DESCRIPTION:
 
 A Daedric entity whose electrical energy holds stone fragments in humanoid form. Its body breaks apart on death.
 
+A magical being of Axis, found among the world’s elemental creatures and wraiths.
+
 It can attack at range and switch to close combat when a target approaches.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

@@ -8,7 +8,7 @@ SIZE:          ~2 m (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attack
-REWARD:        650
+REWARD:        650 FC
 THREAT:        High
 
 DESCRIPTION:
@@ -16,6 +16,8 @@ DESCRIPTION:
 A sturdy humanoid with developed musculature whose martial appearance and heavy gear suit direct melee combat.
 
 It seeks to close to its effective melee range.
+
+Its appearance and equipment may reveal much about its origin and occupation.
 
 TIPS:
 

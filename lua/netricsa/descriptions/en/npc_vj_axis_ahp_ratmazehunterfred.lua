@@ -13,11 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-A small flexible rodent with sharp teeth, sheltering behind obstacles and attacking close to the ground.
-
-Fred is an Axis rat hunter specializing in seeking and pursuing targets.
-
-It does not always attack first, but may defend itself when threatened.
+Fred is a hunter of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
 
 TIPS:
 

@@ -8,7 +8,7 @@ SIZE:          ~4.1 m (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Heavy strikes
-REWARD:        2125
+REWARD:        2125 FC
 THREAT:        High
 
 DESCRIPTION:
@@ -20,6 +20,8 @@ This unusually large specimen has increased reach and durability.
 This specimen is recorded among the creatures of the WOW expansion.
 
 It does not always attack first, but may defend itself when threatened.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

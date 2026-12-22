@@ -15,9 +15,13 @@ DESCRIPTION:
 
 A manifested spirit enveloped in drapery that floats above the ground and uses magic or spectral weapons.
 
+This spirit is one of the mysterious inhabitants of Axis.
+
 The spectral manifestation retains its original form but does not follow ordinary physiology.
 
 It does not always attack first, but may defend itself when threatened.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

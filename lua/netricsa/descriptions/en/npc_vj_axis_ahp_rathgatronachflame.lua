@@ -15,7 +15,11 @@ DESCRIPTION:
 
 A Daedric spirit holding flame in humanoid form, requiring neither blood nor conventional respiration.
 
+A magical being of Axis, found among the world’s elemental creatures and wraiths.
+
 It can attack at range and switch to close combat when a target approaches.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

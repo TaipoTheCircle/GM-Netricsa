@@ -1,4 +1,4 @@
-YETI SPIRIT
+YETI SPIRIT FROM THE FAIRY TALE
 
 
 CLASS:         Yeti (Spirit)
@@ -8,7 +8,7 @@ SIZE:          ~1.7 m (height)
 ENDURANCE:     Very low (22 HP)
 HOSTILITY:     High
 WEAPONS:       Forelimbs, claws
-REWARD:        75
+REWARD:        75 FC
 THREAT:        Low
 
 DESCRIPTION:
@@ -17,9 +17,11 @@ A large humanoid beast with thick fur and broad shoulders, using huge forelimbs 
 
 The spectral manifestation retains its original form but does not follow ordinary physiology.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Land of Permafrost, Frost Cave.
 
 It seeks to close to its effective melee range.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

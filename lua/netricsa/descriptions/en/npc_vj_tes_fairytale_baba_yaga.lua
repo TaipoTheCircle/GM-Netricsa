@@ -1,4 +1,4 @@
-BABA YAGA
+BABA YAGA FROM THE FAIRY TALE
 
 
 CLASS:         Goblin
@@ -17,9 +17,11 @@ An intelligent cave-dwelling humanoid using simple weapons. Goblins divide roles
 
 This named fairy-tale adversary appears here as a humanoid with a distinctive unusual appearance.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+Baba Yaga dwells in the Rotten Swamp and knows the secret of Koschei's immortality. During Vitar's travels she reveals which weapon can defeat Koschei. Her assistance depends on her relationship with the hero.
 
 It does not always attack first, but may defend itself when threatened.
+
+Its appearance and equipment may reveal much about its origin and occupation.
 
 TIPS:
 

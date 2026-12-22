@@ -8,7 +8,7 @@ SIZE:       ~16,7 ft
 ENDURANCE:  Absolute
 HOSTILITY:  Absolute
 WEAPONAGO:  Hypercharged Minigun
-REWARD:     0 (the helicopter's paycheck was burned)
+REWARD:     0 FC (the helicopter's paycheck was burned)
 THREAT:     Absolute
 
 DESCRIPTION:

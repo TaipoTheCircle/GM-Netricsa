@@ -8,16 +8,20 @@ SIZE:          ~1.9 m (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Hands, magic
-REWARD:        500
+REWARD:        500 FC
 THREAT:        High
 
 DESCRIPTION:
 
-A reanimated emaciated cadaver that pursues opponents independently of ordinary circulation.
+Walking corpses are reanimated remains encountered among Morrowind's undead. Necromancy and other supernatural forces can sustain movement even after extensive deterioration of the body.
 
 This unusually large specimen has increased reach and durability.
 
 It seeks to close to its effective melee range.
+
+A reanimated emaciated cadaver that pursues opponents independently of ordinary circulation.
+
+Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
 
 TIPS:
 

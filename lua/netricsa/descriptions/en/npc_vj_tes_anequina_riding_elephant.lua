@@ -1,0 +1,20 @@
+RIDING ELEPHANT FROM ELSWEYR
+
+
+CLASS:         Elephant
+METABOLISM:    Biological
+PERCEPTION:    Terrestrial fauna
+SIZE:          ~3.7 m (height)
+ENDURANCE:     Very high (500–600 HP)
+HOSTILITY:     Low
+WEAPONS:       No active armament
+REWARD:        1200 FC
+THREAT:        Very low
+
+DESCRIPTION:
+
+A domesticated elephant with riding equipment suitable for lengthy journeys.
+
+TIPS:
+
+- Keep a safe distance and avoid unprovoked attacks.

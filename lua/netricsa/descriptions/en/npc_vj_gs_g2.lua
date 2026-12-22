@@ -8,7 +8,7 @@ SIZE:       ~3 ft
 ENDURANCE:  High
 HOSTILITY:  High
 WEAPONS:    Strikes
-REWARD:     1200
+REWARD:     1200 FC
 THREAT:     High
 
 DESCRIPTION:

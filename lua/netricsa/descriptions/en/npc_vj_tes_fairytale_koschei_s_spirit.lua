@@ -1,4 +1,4 @@
-KOSCHEI'S SPIRIT
+KOSCHEI'S SPIRIT FROM THE FAIRY TALE
 
 
 CLASS:         Wraith
@@ -8,7 +8,7 @@ SIZE:          ~2.2 m (height)
 ENDURANCE:     Moderate (85–150 HP)
 HOSTILITY:     Variable
 WEAPONS:       Spectral strikes, magic, fire magic, destruction magic, paralysis, silence, magic weakening
-REWARD:        475
+REWARD:        475 FC
 THREAT:        High
 
 DESCRIPTION:
@@ -17,13 +17,15 @@ A manifested spirit enveloped in drapery that floats above the ground and uses m
 
 Koschei's spectral form features a distinctive appearance and magical nature.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+Koschei's spirit is tied to the story of Il-Fair, who became Koschei. The hero must first defeat his spirit in the Dead Forest before Koschei himself can be slain.
 
 It can attack at range and switch to close combat when a target approaches.
 
 Additional abilities: summoning.
 
 Several variants exist with differences in appearance or combat characteristics.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

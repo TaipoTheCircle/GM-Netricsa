@@ -8,14 +8,18 @@ SIZE:          ~2.9 m (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers
-REWARD:        150
+REWARD:        150 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
-A many-limbed aquatic creature with a carapace and grasping appendages, particularly effective underwater.
+Dreughs are unusual armoured inhabitants of Tamriel's waters. Their wax is a well-known alchemical ingredient in Morrowind. During their life cycle, dreughs can assume a land-dwelling form.
 
 It can pursue and close on opponents underwater.
+
+A many-limbed aquatic creature with a carapace and grasping appendages, particularly effective underwater.
+
+Its body shape and manner of movement may help conserve energy in its native waters.
 
 TIPS:
 

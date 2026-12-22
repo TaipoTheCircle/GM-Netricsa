@@ -15,9 +15,13 @@ DESCRIPTION:
 
 A Daedric entity enclosed in ice crystals, using its armored body and heavy arms in close combat.
 
+A magical being of Axis, found among the world’s elemental creatures and wraiths.
+
 It can attack at range and switch to close combat when a target approaches.
 
 Additional abilities: healing.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

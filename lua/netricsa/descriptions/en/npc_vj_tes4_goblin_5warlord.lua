@@ -8,16 +8,22 @@ SIZE:          ~1.9 m (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, axe, sword
-REWARD:        100
+REWARD:        100 FC
 THREAT:        Low
 
 DESCRIPTION:
 
-An intelligent cave-dwelling humanoid using simple weapons. Goblins divide roles between warriors, shamans and chiefs, and rival tribes fight each other.
+The  is a lord of high rank among its kin.
+
+Cyrodiil's goblins are divided into tribes that defend their caverns, sacred totems and shamans. Tribal rivalries can erupt into open warfare, as demonstrated by the stolen totem near the settlement of Cropsford.
 
 Its rank or combat role distinguishes it from ordinary specimens. Plan encounters carefully.
 
 It seeks to close to its effective melee range.
+
+An intelligent cave-dwelling humanoid using simple weapons. Goblins divide roles between warriors, shamans and chiefs, and rival tribes fight each other.
+
+Its appearance and equipment may reveal much about its origin and occupation.
 
 TIPS:
 

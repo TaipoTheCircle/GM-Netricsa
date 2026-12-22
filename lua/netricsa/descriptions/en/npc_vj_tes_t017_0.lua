@@ -8,14 +8,18 @@ SIZE:          ~1.2 m (height)
 ENDURANCE:     High (330 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs
-REWARD:        800
+REWARD:        800 FC
 THREAT:        Very high
 
 DESCRIPTION:
 
-A massive woodland beast whose thick fur and powerful forelegs let it withstand wounds and overwhelm prey.
+Bears inhabit Tamriel's forests and mountains. Cyrodilic hunters prize their pelts, although disturbing one is dangerous even for armed travellers. Their powerful paws make them formidable defenders of their territory.
 
 It seeks to close to its effective melee range.
+
+A massive woodland beast whose thick fur and powerful forelegs let it withstand wounds and overwhelm prey.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

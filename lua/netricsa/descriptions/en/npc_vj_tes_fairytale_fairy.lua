@@ -1,4 +1,4 @@
-FAIRY
+FAIRY FROM THE FAIRY TALE
 
 
 CLASS:         Fairy
@@ -8,16 +8,18 @@ SIZE:          ~2.5 m (height)
 ENDURANCE:     Very high (450 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Magic, destruction magic, paralysis, silence, magic weakening
-REWARD:        1050
+REWARD:        1050 FC
 THREAT:        High
 
 DESCRIPTION:
 
 A small winged being capable of hovering above the ground and using magic despite its miniature silhouette.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+The Fairy is encountered during Vitar's adventures in the Valley. Her story is connected with the magical fern that opens the way to the Enchanted Forest and its guardian, Rorvar.
 
 It does not always attack first, but may defend itself when threatened.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

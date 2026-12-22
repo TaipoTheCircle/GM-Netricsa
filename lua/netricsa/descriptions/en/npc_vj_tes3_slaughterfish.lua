@@ -8,14 +8,18 @@ SIZE:          ~0.4 m (height)
 ENDURANCE:     Very low (13 HP)
 HOSTILITY:     High
 WEAPONS:       Jaws
-REWARD:        75
+REWARD:        75 FC
 THREAT:        Low
 
 DESCRIPTION:
 
-A predatory fish with sharp teeth, quick underwater and severely disadvantaged on land.
+Slaughterfish inhabit Tamriel's rivers, lakes and coastal waters. They are a familiar danger to fishers and divers, with unusually large specimens found in flooded dungeons.
 
 It can pursue and close on opponents underwater.
+
+A predatory fish with sharp teeth, quick underwater and severely disadvantaged on land.
+
+Its body shape and manner of movement may help conserve energy in its native waters.
 
 TIPS:
 

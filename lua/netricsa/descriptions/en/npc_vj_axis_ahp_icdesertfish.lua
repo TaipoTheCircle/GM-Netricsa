@@ -15,7 +15,11 @@ DESCRIPTION:
 
 A fish encountered among the inhabitants of Axis, with movement distinct from conventional ground wildlife.
 
+An inhabitant of the desert region of Axis, where wildlife and unsettling supernatural beings can both be found.
+
 It seeks to close to its effective melee range.
+
+Its body shape and manner of movement may help conserve energy in its native waters.
 
 TIPS:
 

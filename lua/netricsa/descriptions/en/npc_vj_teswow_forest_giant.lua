@@ -8,7 +8,7 @@ SIZE:          ~3 m (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Stone fists
-REWARD:        2150
+REWARD:        2150 FC
 THREAT:        High
 
 DESCRIPTION:
@@ -18,6 +18,8 @@ A powerful stone construct with massive feet and fists that does not bleed from 
 This specimen is recorded among the creatures of the WOW expansion.
 
 It does not always attack first, but may defend itself when threatened.
+
+Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
 
 TIPS:
 

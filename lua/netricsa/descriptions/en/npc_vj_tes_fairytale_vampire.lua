@@ -1,4 +1,4 @@
-VAMPIRE
+VAMPIRE FROM THE FAIRY TALE
 
 
 CLASS:         Ghoul
@@ -8,16 +8,18 @@ SIZE:          ~1.7 m (height)
 ENDURANCE:     Low (34 HP)
 HOSTILITY:     High
 WEAPONS:       Claws
-REWARD:        125
+REWARD:        125 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
 A gaunt beast-like entity with heavy claws that seeks close combat.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Dead Cave, Black Cave.
 
 It seeks to close to its effective melee range.
+
+Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
 
 TIPS:
 

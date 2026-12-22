@@ -8,14 +8,18 @@ SIZE:          ~2.7 m (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     High
 WEAPONS:       Horns, fists, warhammer
-REWARD:        125
+REWARD:        125 FC
 THREAT:        Low
 
 DESCRIPTION:
 
-A large humanoid with a bull's head, horns and powerful torso, favoring heavy single blows.
+Minotaurs inhabit the wilds of Cyrodiil. Ancient Imperial traditions associate their ancestry with Morihaus and Saint Alessia, with Belharza the Bull Emperor holding a special place in these stories.
 
 It seeks to close to its effective melee range.
+
+A large humanoid with a bull's head, horns and powerful torso, favoring heavy single blows.
+
+Its appearance and equipment may reveal much about its origin and occupation.
 
 TIPS:
 

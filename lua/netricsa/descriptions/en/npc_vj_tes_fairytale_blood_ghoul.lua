@@ -1,4 +1,4 @@
-BLOOD GHOUL
+BLOOD GHOUL FROM THE FAIRY TALE
 
 
 CLASS:         Ghoul
@@ -15,9 +15,11 @@ DESCRIPTION:
 
 A gaunt beast-like entity with heavy claws that seeks close combat.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Dead Cave, Bog Cave - Rift.
 
 It seeks to close to its effective melee range.
+
+Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
 
 TIPS:
 

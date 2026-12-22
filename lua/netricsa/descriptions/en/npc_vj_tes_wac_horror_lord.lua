@@ -1,0 +1,22 @@
+HORROR LORD FROM NIRN
+
+
+CLASS:         Horror Lord
+METABOLISM:    Organic
+PERCEPTION:    Terrestrial fauna
+SIZE:          ~4.9 m (height)
+ENDURANCE:     Very high (800 HP)
+HOSTILITY:     Conditional
+WEAPONS:       Close-range attacks
+REWARD:        1825 FC
+THREAT:        Very high
+
+DESCRIPTION:
+
+The Horror Lord is a lord of high rank among its kin.
+
+Travellers in Cyrodiil tell of formidable bipedal monsters resembling reptiles. Horny projections, powerful jaws and unusual proportions are distinguishing traits. Differences in horns may reflect the origins of distinct lineages.
+
+TIPS:
+
+- Stay out of the reach of its blows and keep a route of retreat open.

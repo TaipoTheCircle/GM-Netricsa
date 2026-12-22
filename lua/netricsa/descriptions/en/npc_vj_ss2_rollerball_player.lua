@@ -8,7 +8,7 @@ SIZE:       6,5 ft
 ENDURANCE:  Average
 HOSTILITY:  Dependent on driver
 WEAPONS:    Ram, spikes, mass
-REWARD:     500
+REWARD:     500 FC
 THREAT:     Average
 
 DESCRIPTION:

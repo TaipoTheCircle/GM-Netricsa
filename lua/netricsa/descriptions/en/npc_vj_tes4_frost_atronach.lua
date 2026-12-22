@@ -8,16 +8,20 @@ SIZE:          ~2.7 m (height)
 ENDURANCE:     High (280 HP)
 HOSTILITY:     High
 WEAPONS:       Icy fists, frost magic
-REWARD:        750
+REWARD:        750 FC
 THREAT:        Very high
 
 DESCRIPTION:
 
-A Daedric entity enclosed in ice crystals, using its armored body and heavy arms in close combat.
+A frost atronach is an elemental Daedra with a body of ice. Tamrielic mages can summon it from Oblivion. Its heavy form and freezing power make it a formidable guardian for its summoner.
 
 It can attack at range and switch to close combat when a target approaches.
 
 Additional abilities: healing.
+
+A Daedric entity enclosed in ice crystals, using its armored body and heavy arms in close combat.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

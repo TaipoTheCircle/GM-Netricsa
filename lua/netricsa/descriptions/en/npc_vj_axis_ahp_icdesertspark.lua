@@ -15,7 +15,11 @@ DESCRIPTION:
 
 A hovering luminous entity possessing magic and leaving small glowing remnants upon death.
 
+An inhabitant of the desert region of Axis, where wildlife and unsettling supernatural beings can both be found.
+
 It does not always attack first, but may defend itself when threatened.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

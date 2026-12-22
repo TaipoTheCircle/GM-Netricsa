@@ -8,7 +8,7 @@ SIZE:          ~8 m (height)
 ENDURANCE:     Extreme (2000 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Stone fists
-REWARD:        4150
+REWARD:        4150 FC
 THREAT:        Very high
 
 DESCRIPTION:
@@ -18,6 +18,8 @@ A towering construct appearing to be made of stone, earth and plants, capable of
 This specimen is recorded among the creatures of the WOW expansion.
 
 It does not always attack first, but may defend itself when threatened.
+
+Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
 
 TIPS:
 

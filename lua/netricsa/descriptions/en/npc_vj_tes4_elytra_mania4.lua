@@ -8,14 +8,18 @@ SIZE:          ~2.3 m (height)
 ENDURANCE:     High (275 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers, destruction magic, fatigue drain
-REWARD:        675
+REWARD:        675 FC
 THREAT:        High
 
 DESCRIPTION:
 
-A large arthropod with segmented armor and sharp forelimbs, varying significantly in size.
+Elytra are large insect-like inhabitants of the Shivering Isles. Different varieties are found in Mania and Dementia, the two halves of Sheogorath's realm.
 
 It can attack at range and switch to close combat when a target approaches.
+
+A large arthropod with segmented armor and sharp forelimbs, varying significantly in size.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

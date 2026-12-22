@@ -1,4 +1,4 @@
-SWAMP STRIGA
+SWAMP STRIGA FROM THE FAIRY TALE
 
 
 CLASS:         Striga
@@ -8,16 +8,18 @@ SIZE:          ~1.7 m (height)
 ENDURANCE:     Low (38 HP)
 HOSTILITY:     High
 WEAPONS:       Claws
-REWARD:        175
+REWARD:        175 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
 A distorted creature with elongated limbs that closes rapidly and delivers heavy strikes.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Rotten Swamp, Bog Cave - Depths.
 
 It seeks to close to its effective melee range.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

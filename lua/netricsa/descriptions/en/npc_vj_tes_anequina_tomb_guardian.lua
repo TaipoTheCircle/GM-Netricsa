@@ -1,0 +1,20 @@
+TOMB GUARDIAN FROM ELSWEYR
+
+
+CLASS:         Pahmar
+METABOLISM:    Biological
+PERCEPTION:    Sapient being
+SIZE:          ~1.7 m (height)
+ENDURANCE:     Very low (14 HP)
+HOSTILITY:     High
+WEAPONS:       Melee attacks
+REWARD:        75 FC
+THREAT:        Low
+
+DESCRIPTION:
+
+A large Pahmar associated with guarding a tomb. It may fulfil an old duty to defend the burial place. Khajiit associate the differences in their forms with the phases of the two moons at birth.
+
+TIPS:
+
+- Watch for the attack wind-up and preserve a route of retreat.

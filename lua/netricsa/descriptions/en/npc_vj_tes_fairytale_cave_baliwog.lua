@@ -1,4 +1,4 @@
-CAVE BALIWOG
+CAVE BALIWOG FROM THE FAIRY TALE
 
 
 CLASS:         Cave Baliwog
@@ -15,9 +15,11 @@ DESCRIPTION:
 
 A low reptilian creature suited to moving through confined terrain, approaching adversaries rapidly.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Trembling Burrow - Overgrown Marsh, The Valley.
 
 It seeks to close to its effective melee range.
+
+Its body shape and manner of movement may help conserve energy in its native waters.
 
 TIPS:
 

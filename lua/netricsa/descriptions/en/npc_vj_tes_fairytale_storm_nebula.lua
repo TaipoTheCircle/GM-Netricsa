@@ -1,4 +1,4 @@
-STORM NEBULA
+STORM NEBULA FROM THE FAIRY TALE
 
 
 CLASS:         Magical Wisp
@@ -8,16 +8,18 @@ SIZE:          ~1.3 m (height)
 ENDURANCE:     Low (35 HP)
 HOSTILITY:     High
 WEAPONS:       Magic, lightning
-REWARD:        75
+REWARD:        75 FC
 THREAT:        Low
 
 DESCRIPTION:
 
 A hovering mass of glowing energy. Its glow distinguishes variants, and small stones remain after destruction.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Gloomy Cave.
 
 It can attack from the air and bypass obstacles on the ground.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

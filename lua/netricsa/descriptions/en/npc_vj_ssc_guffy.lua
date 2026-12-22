@@ -8,7 +8,7 @@ SIZE:       10 ft
 ENDURANCE:  medium
 HOSTILITY:  medium
 WEAPONS:    twin hand plasma launchers
-REWARD:     3000
+REWARD:     3000 FC
 THREAT:     medium
 
 DESCRIPTION:

@@ -8,14 +8,18 @@ SIZE:          ~11 m (height)
 ENDURANCE:     Moderate (145 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Tendrils, destruction magic
-REWARD:        400
+REWARD:        400 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
-A large hovering netch with a broad body and long tendrils, capable of withstanding considerable damage.
+Bull netches are large male members of Morrowind's floating fauna. Dunmer herd netches for their leather, while wild individuals inhabit Vvardenfell's plains and coasts. Their bulky bodies and tentacles are visible from afar.
 
 It does not always attack first, but may defend itself when threatened.
+
+A large hovering netch with a broad body and long tendrils, capable of withstanding considerable damage.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

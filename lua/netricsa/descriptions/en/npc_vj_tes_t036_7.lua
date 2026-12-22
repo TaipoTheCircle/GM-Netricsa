@@ -8,14 +8,18 @@ SIZE:          ~2 m (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Hooves
-REWARD:        625
+REWARD:        625 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
-A swift riding animal that normally does not initiate combat but can defend itself with its hooves when attacked directly.
+Horses are a principal means of travel along Cyrodiil's roads. Stables outside city walls provide mounts for travellers, supporting trade and communication between settlements.
 
 It does not always attack first, but may defend itself when threatened.
+
+A swift riding animal that normally does not initiate combat but can defend itself with its hooves when attacked directly.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

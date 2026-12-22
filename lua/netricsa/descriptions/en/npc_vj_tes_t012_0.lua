@@ -8,14 +8,18 @@ SIZE:          ~2.3 m (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, heavy strikes
-REWARD:        2075
+REWARD:        2075 FC
 THREAT:        Very high
 
 DESCRIPTION:
 
-A vicious troll-like creature with broad shoulders, heavy arms and considerable reach.
+The Uderfrykte is a monster of Solstheim's stories. During Bloodmoon it attacked the mead hall of Thirsk. Its name became associated with the deaths of the hall's inhabitants and the dangers of the northern wilderness.
 
 It seeks to close to its effective melee range.
+
+A vicious troll-like creature with broad shoulders, heavy arms and considerable reach.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

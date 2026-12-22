@@ -8,14 +8,18 @@ SIZE:          ~1.8 m (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Wooden claws
-REWARD:        525
+REWARD:        525 FC
 THREAT:        High
 
 DESCRIPTION:
 
-A living woodland being shaped like a woman of bark and branches, defending forests and wielding magic.
+Spriggans are woodland spirits associated with the natural world of Tamriel. They defend their territory against intruders, and travellers have long recorded their remarkable ability to recover from injury.
 
 It seeks to close to its effective melee range.
+
+A living woodland being shaped like a woman of bark and branches, defending forests and wielding magic.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

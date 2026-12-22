@@ -8,16 +8,20 @@ SIZE:          ~2.8 m (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     High
 WEAPONS:       Fists, fire magic, destruction magic
-REWARD:        175
+REWARD:        175 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
-An artificial body assembled from pieces of flesh and animated by magic, retaining coordination despite its damaged appearance.
+Flesh atronachs are known on the Shivering Isles, where madness and magic mingle with experiments upon living matter. One of the best-known practitioners is Relmyna Verenim, creator of the Gatekeeper.
 
 It can attack at range and switch to close combat when a target approaches.
 
 Additional abilities: healing.
+
+An artificial body assembled from pieces of flesh and animated by magic, retaining coordination despite its damaged appearance.
+
+Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
 
 TIPS:
 

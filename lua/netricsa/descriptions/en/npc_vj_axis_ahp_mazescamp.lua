@@ -15,9 +15,13 @@ DESCRIPTION:
 
 A small humanoid Daedra with thin arms and a long tail, compensating for limited strength with magic and mobility.
 
+This inhabitant is found among the dangers of the labyrinth of Axis, home to undead, predators and unusual magical beings.
+
 It can attack at range and switch to close combat when a target approaches.
 
 Additional abilities: spell reflection.
+
+Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
 
 TIPS:
 

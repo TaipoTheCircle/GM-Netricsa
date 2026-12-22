@@ -1,4 +1,4 @@
-STONE GUARDIAN
+STONE GUARDIAN FROM THE FAIRY TALE
 
 
 CLASS:         Stone Guardian
@@ -8,16 +8,18 @@ SIZE:          ~3 m (height)
 ENDURANCE:     Low (55 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Stone strikes, weapon
-REWARD:        175
+REWARD:        175 FC
 THREAT:        Low
 
 DESCRIPTION:
 
 A moving stone figure armed to guard passages, its solid shell unaffected by ordinary bleeding.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+Stone guardians protect important routes through the Valley. Vitar must overcome them while seeking the keys needed to advance.
 
 It does not always attack first, but may defend itself when threatened.
+
+Scholars believe its movements are sustained by magical or mechanical forces housed within its body.
 
 TIPS:
 

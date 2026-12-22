@@ -1,4 +1,4 @@
-SWAMP HOMUNCULUS
+SWAMP HOMUNCULUS FROM THE FAIRY TALE
 
 
 CLASS:         Homunculus
@@ -8,16 +8,18 @@ SIZE:          ~2.4 m (height)
 ENDURANCE:     Low (32 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, magic, destruction magic, silence, weakening magic
-REWARD:        175
+REWARD:        175 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
 A small winged magical being active in flight, able to attack from above and use unusual abilities.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Rotten Swamp, The Valley.
 
 It can attack at range and switch to close combat when a target approaches.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

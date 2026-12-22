@@ -8,14 +8,18 @@ SIZE:          ~1 m (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     High
 WEAPONS:       Tusks, charge
-REWARD:        275
+REWARD:        275 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
-A stocky beast with a strong neck and projecting tusks, relying on a short powerful charge.
+Boars inhabit the wilds of Tamriel. Solstheim's northern bristlebacks are especially notable for their use as mounts by Rieklings.
 
 It seeks to close to its effective melee range.
+
+A stocky beast with a strong neck and projecting tusks, relying on a short powerful charge.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

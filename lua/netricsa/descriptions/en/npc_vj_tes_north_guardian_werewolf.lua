@@ -1,0 +1,22 @@
+GUARDIAN WEREWOLF FROM NIRN
+
+
+CLASS:         Werewolf
+METABOLISM:    Bestial
+PERCEPTION:    Terrestrial creature
+SIZE:          ~2.3 m (height)
+ENDURANCE:     Extreme (1000 HP)
+HOSTILITY:     High
+WEAPONS:       Claws, fangs
+REWARD:        2200 FC
+THREAT:        Very high
+
+DESCRIPTION:
+
+A large brown werewolf inhabits the Jerall Mountains near the area where the hero encounters the white Lycanthropus. Guardians of the mountain route are among the obstacles in the search for the Snow King’s treasures.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+
+TIPS:
+
+- Avoid engaging the guardian and the Lycanthropus simultaneously.

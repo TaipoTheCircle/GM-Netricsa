@@ -8,7 +8,7 @@ SIZE:       5,3 ft
 ENDURANCE:  High
 HOSTILITY:  Absolute
 WEAPONS:    Physical strength, speed, animal instincts
-REWARD:     300
+REWARD:     300 FC
 THREAT:     High
 
 DESCRIPTION:

@@ -8,7 +8,7 @@ SIZE:          ~2.6 m (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Bite
-REWARD:        275
+REWARD:        275 FC
 THREAT:        Moderate
 
 DESCRIPTION:
@@ -20,6 +20,8 @@ Pale coloration clearly distinguishes this variant from ordinary specimens.
 This specimen is recorded among the creatures of the WOW expansion.
 
 It does not always attack first, but may defend itself when threatened.
+
+Its body shape and manner of movement may help conserve energy in its native waters.
 
 TIPS:
 

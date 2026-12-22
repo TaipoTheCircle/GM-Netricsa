@@ -13,11 +13,7 @@ THREAT:        High
 
 DESCRIPTION:
 
-A small flexible rodent with sharp teeth, sheltering behind obstacles and attacking close to the ground.
-
-Jake is an Axis rat hunter specializing in seeking and pursuing targets.
-
-It seeks to close to its effective melee range.
+Jake is a hunter of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
 
 TIPS:
 

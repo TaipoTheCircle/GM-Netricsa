@@ -1,0 +1,20 @@
+SPOREBLOOM SPAWN FROM ELSWEYR
+
+
+CLASS:         Feline
+METABOLISM:    Biological
+PERCEPTION:    Terrestrial fauna
+SIZE:          ~0.7–1.5 m (height)
+ENDURANCE:     High (13–160 HP)
+HOSTILITY:     High
+WEAPONS:       Melee attacks
+REWARD:        425 FC
+THREAT:        High
+
+DESCRIPTION:
+
+A catlike creature showing signs of sporebloom infection, possibly caused by mycelium or magical spores.
+
+TIPS:
+
+- Watch for the attack wind-up and preserve a route of retreat.

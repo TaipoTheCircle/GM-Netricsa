@@ -15,9 +15,13 @@ DESCRIPTION:
 
 A Daedra with a humanoid torso atop an arachnid body, combining multi-legged mobility and offensive magic.
 
+This inhabitant is found among the dangers of the labyrinth of Axis, home to undead, predators and unusual magical beings.
+
 It can attack at range and switch to close combat when a target approaches.
 
 Additional abilities: healing, summoning.
+
+Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
 
 TIPS:
 

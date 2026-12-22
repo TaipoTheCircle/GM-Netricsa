@@ -8,14 +8,18 @@ SIZE:          ~1.8 m (height)
 ENDURANCE:     Low (28 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal hands, sword
-REWARD:        75
+REWARD:        75 FC
 THREAT:        Low
 
 DESCRIPTION:
 
-An animated skeleton held together by magic, fighting without muscles or internal organs and immune to blood loss.
+Tamrielic necromancers can animate skeletons and employ them as guardians. Skeletal warriors commonly haunt tombs and old ruins, freed by death from the need for food or rest.
 
 It seeks to close to its effective melee range.
+
+An animated skeleton held together by magic, fighting without muscles or internal organs and immune to blood loss.
+
+Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
 
 TIPS:
 

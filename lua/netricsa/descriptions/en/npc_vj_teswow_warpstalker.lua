@@ -8,7 +8,7 @@ SIZE:          ~1.7 m (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, jaws
-REWARD:        1050
+REWARD:        1050 FC
 THREAT:        Very high
 
 DESCRIPTION:
@@ -18,6 +18,8 @@ A low reptile with a long tail and body spines, relying on mobility and sudden c
 This specimen is recorded among the creatures of the WOW expansion.
 
 It seeks to close to its effective melee range.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

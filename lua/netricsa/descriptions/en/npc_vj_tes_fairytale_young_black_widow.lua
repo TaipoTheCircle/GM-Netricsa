@@ -1,4 +1,4 @@
-YOUNG BLACK WIDOW
+YOUNG BLACK WIDOW FROM THE FAIRY TALE
 
 
 CLASS:         Spider
@@ -8,7 +8,7 @@ SIZE:          ~1.1 m (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Chelicerae, fire magic, destruction magic, silence, weakening magic, magic weakening
-REWARD:        150
+REWARD:        150 FC
 THREAT:        Moderate
 
 DESCRIPTION:
@@ -17,9 +17,11 @@ A large arachnid with long legs and a protected body, difficult to target precis
 
 This smaller specimen presents a reduced target profile.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Arachnid's Lair.
 
 It can attack at range and switch to close combat when a target approaches.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

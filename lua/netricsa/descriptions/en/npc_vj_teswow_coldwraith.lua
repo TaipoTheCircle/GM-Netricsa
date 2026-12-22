@@ -8,7 +8,7 @@ SIZE:          ~2.7 m (height)
 ENDURANCE:     Extreme (2000 HP)
 HOSTILITY:     High
 WEAPONS:       Spectral weapon
-REWARD:        4100
+REWARD:        4100 FC
 THREAT:        Extreme
 
 DESCRIPTION:
@@ -20,6 +20,8 @@ The spectral manifestation retains its original form but does not follow ordinar
 This specimen is recorded among the creatures of the WOW expansion.
 
 It seeks to close to its effective melee range.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

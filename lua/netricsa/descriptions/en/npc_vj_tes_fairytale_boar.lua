@@ -1,4 +1,4 @@
-BOAR FROM NIRN
+BOAR FROM THE FAIRY TALE
 
 
 CLASS:         Boar
@@ -15,7 +15,11 @@ DESCRIPTION:
 
 A stocky beast with a strong neck and projecting tusks, relying on a short powerful charge.
 
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in The Valley.
+
 It does not always attack first, but may defend itself when threatened.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

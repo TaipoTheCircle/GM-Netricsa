@@ -8,7 +8,7 @@ SIZE:          ~3.6 m (height)
 ENDURANCE:     Extreme (3000 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, strikes
-REWARD:        6250
+REWARD:        6250 FC
 THREAT:        Extreme
 
 DESCRIPTION:
@@ -20,6 +20,8 @@ Its rank or combat role distinguishes it from ordinary specimens. Plan encounter
 This specimen is recorded among the creatures of the WOW expansion.
 
 It seeks to close to its effective melee range.
+
+Mages suspect that its appearance reflects the nature of the realm of Oblivion from which it originates.
 
 TIPS:
 

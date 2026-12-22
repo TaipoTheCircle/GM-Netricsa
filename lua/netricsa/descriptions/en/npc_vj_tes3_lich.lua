@@ -8,16 +8,12 @@ SIZE:          ~1.7 m (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     High
 WEAPONS:       Staff, spells, destruction magic, slowing magic
-REWARD:        1175
+REWARD:        1175 FC
 THREAT:        Very high
 
 DESCRIPTION:
 
-A powerful necromancer whose consciousness persists after bodily death, particularly dangerous because of its magic.
-
-Barilzar is a named lich with a pronounced magical specialization.
-
-It can attack at range and switch to close combat when a target approaches.
+Barilzar is a necromancer who continued his existence as a lich. His name is associated with the Mazed Band, a rare artefact permitting travel between important locations in Morrowind. In the depths of Mournhold he is protected by ancient spells and magical weaponry. An exposed skull and skeletal limbs emerge from his dark hood, his consciousness having survived the death of his body.
 
 TIPS:
 

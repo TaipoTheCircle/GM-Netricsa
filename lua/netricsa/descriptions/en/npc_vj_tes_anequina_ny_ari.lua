@@ -1,0 +1,20 @@
+NY'ARI FROM ELSWEYR
+
+
+CLASS:         Pahmar
+METABOLISM:    Biological
+PERCEPTION:    Sapient being
+SIZE:          ~1.0 m (height)
+ENDURANCE:     Very low (12 HP)
+HOSTILITY:     Low
+WEAPONS:       No active armament
+REWARD:        50 FC
+THREAT:        Very low
+
+DESCRIPTION:
+
+Ny'Ari is a Pahmar of Elsweyr. A large feline body and golden trappings distinguish this Khajiit. The details of this individual’s history remain little known. Khajiit associate the differences in their forms with the phases of the two moons at birth.
+
+TIPS:
+
+- Keep a safe distance and avoid unprovoked attacks.

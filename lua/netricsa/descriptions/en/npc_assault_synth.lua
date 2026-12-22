@@ -8,7 +8,7 @@ SIZE:       ~5 ft
 ENDURANCE:  Medium 
 HOSTILITY:  High 
 WEAPONS:    Integrated synth cannon
-REWARD:     300
+REWARD:     300 FC
 THREAT:     Medium
 
 DESCRIPTION:

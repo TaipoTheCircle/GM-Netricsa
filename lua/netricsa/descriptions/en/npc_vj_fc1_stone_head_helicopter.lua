@@ -8,7 +8,7 @@ SIZE:        ~16,7 ft
 ENDURANCE:   High
 HOSTILITY:   High
 WEAPONATORY: Onboard minigun controlled by a gunner
-REWARD:      1000 (helicopter has a payroll)
+REWARD:      1000 FC (helicopter has a payroll)
 THREAT:      High
 
 DESCRIPTION:

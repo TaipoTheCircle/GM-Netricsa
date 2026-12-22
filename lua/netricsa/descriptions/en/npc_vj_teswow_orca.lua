@@ -8,7 +8,7 @@ SIZE:          ~2 m (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Jaws
-REWARD:        275
+REWARD:        275 FC
 THREAT:        Low
 
 DESCRIPTION:
@@ -18,6 +18,8 @@ A large marine predator with distinctive black-and-white coloration, dangerous i
 This specimen is recorded among the creatures of the WOW expansion.
 
 It does not always attack first, but may defend itself when threatened.
+
+Its body shape and manner of movement may help conserve energy in its native waters.
 
 TIPS:
 

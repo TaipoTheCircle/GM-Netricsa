@@ -1,4 +1,4 @@
-BAT SPIRIT
+BAT SPIRIT FROM THE FAIRY TALE
 
 
 CLASS:         Bat (Spirit)
@@ -17,9 +17,11 @@ A winged mammal with broad membranous wings whose small silhouette and altitude 
 
 The spectral manifestation retains its original form but does not follow ordinary physiology.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Root Burrow, Root Burrow - Passages.
 
 It can attack from the air and bypass obstacles on the ground.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

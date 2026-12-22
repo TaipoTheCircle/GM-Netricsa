@@ -13,11 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-A small flexible rodent with sharp teeth, sheltering behind obstacles and attacking close to the ground.
-
-This rat guard protects passages in Axis.
-
-It does not always attack first, but may defend itself when threatened.
+Rat Guard is a guard of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
 
 TIPS:
 

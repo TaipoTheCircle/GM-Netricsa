@@ -8,7 +8,7 @@ SIZE:       30 ft
 ENDURANCE:  extreme
 HOSTILITY:  high
 WEAPONS:    plasma cannons, biopods, high energy laser
-REWARD:     750000
+REWARD:     750000 FC
 THREAT:     high
 
 DESCRIPTION:

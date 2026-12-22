@@ -1,4 +1,4 @@
-GHOST FROM NIRN
+GHOST FROM THE FAIRY TALE
 
 
 CLASS:         Ghost
@@ -8,16 +8,20 @@ SIZE:          ~0.8 m (height)
 ENDURANCE:     Low (35 HP)
 HOSTILITY:     Conditional
 WEAPONS:       frost magic, weakening magic
-REWARD:        150
+REWARD:        150 FC
 THREAT:        Low
 
 DESCRIPTION:
 
 A translucent manifestation of the dead that lacks a normal physical body and attacks through magic.
 
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in The Valley.
+
 The spectral manifestation retains its original form but does not follow ordinary physiology.
 
 It does not always attack first, but may defend itself when threatened.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

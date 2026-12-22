@@ -1,4 +1,4 @@
-KIKIMORA
+KIKIMORA FROM THE FAIRY TALE
 
 
 CLASS:         Kikimora
@@ -8,16 +8,18 @@ SIZE:          ~3.2 m (height)
 ENDURANCE:     Low (42 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers, fire magic, destruction magic, paralysis, silence, weakening magic, magic weakening
-REWARD:        250
+REWARD:        250 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
 A large arthropod with long legs and pointed protrusions, whose low stance and wide reach make approaching difficult.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+Kikimora lurks in the Rotten Swamp. At Oseme's request, Vitar must obtain her heart within a day to prove himself worthy of the wolf's power.
 
 It can attack at range and switch to close combat when a target approaches.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

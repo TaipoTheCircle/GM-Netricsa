@@ -8,14 +8,18 @@ SIZE:          ~2.5 m (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Stone strikes, lightning, lightning
-REWARD:        550
+REWARD:        550 FC
 THREAT:        High
 
 DESCRIPTION:
 
-A Daedric entity whose electrical energy holds stone fragments in humanoid form. Its body breaks apart on death.
+A storm atronach is an elemental Daedra whose bodily fragments are held together by magical energy. Conjurers employ these beings as embodiments of lightning. Their appearance can vary across lands and realms of Oblivion.
 
 It can attack at range and switch to close combat when a target approaches.
+
+A Daedric entity whose electrical energy holds stone fragments in humanoid form. Its body breaks apart on death.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

@@ -1,4 +1,4 @@
-HADES
+HADES FROM THE FAIRY TALE
 
 
 CLASS:         Lich
@@ -8,7 +8,7 @@ SIZE:          ~2.7 m (height)
 ENDURANCE:     Extreme (4800 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Staff, spells, lightning
-REWARD:        10275
+REWARD:        10275 FC
 THREAT:        Very high
 
 DESCRIPTION:
@@ -17,9 +17,11 @@ A powerful necromancer whose consciousness persists after bodily death, particul
 
 This named Fairy Tale antagonist appears in the form of a powerful lich.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+Hades rules the realm of the dead. Vitar travels into his domain through a mysterious passage to try to bring Alicia back. Access to Hell is connected to a nocturnal nebula near a mountain lake.
 
 It does not always attack first, but may defend itself when threatened.
+
+Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
 
 TIPS:
 

@@ -15,7 +15,11 @@ DESCRIPTION:
 
 An animated skeleton held together by magic, fighting without muscles or internal organs and immune to blood loss.
 
+This inhabitant is found among the dangers of the labyrinth of Axis, home to undead, predators and unusual magical beings.
+
 It seeks to close to its effective melee range.
+
+Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
 
 TIPS:
 

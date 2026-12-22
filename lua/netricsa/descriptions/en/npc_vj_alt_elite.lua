@@ -8,7 +8,7 @@ SIZE:       5,9 ft
 ENDURANCE:  Very High
 HOSTILITY:  Extreme
 WEAPONS:    AR2 Pulse Rifle, Energy Balls
-REWARD:     900
+REWARD:     900 FC
 THREAT:     Very High
 
 DESCRIPTION:

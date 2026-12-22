@@ -8,14 +8,18 @@ SIZE:          ~2.1 m (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs
-REWARD:        200
+REWARD:        200 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
-A bipedal animal with broad jaws and projecting tusks, relying on its sturdy body and bite.
+The kagouti is a large bipedal beast of Morrowind with imposing tusks. It inhabits Vvardenfell, and its hide is used by alchemists. At a distance it may resemble an alit until its distinctive tusks become apparent.
 
 It seeks to close to its effective melee range.
+
+A bipedal animal with broad jaws and projecting tusks, relying on its sturdy body and bite.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

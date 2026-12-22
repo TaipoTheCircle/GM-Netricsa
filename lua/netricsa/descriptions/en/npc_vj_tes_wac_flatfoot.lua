@@ -1,0 +1,20 @@
+FLATFOOT FROM NIRN
+
+
+CLASS:         Horse
+METABOLISM:    Organic
+PERCEPTION:    Terrestrial fauna
+SIZE:          ~1.5 m (height)
+ENDURANCE:     Very high (650 HP)
+HOSTILITY:     Passive
+WEAPONS:       None employed
+REWARD:        25 FC
+THREAT:        Very low
+
+DESCRIPTION:
+
+Flatfoot is a pack donkey with bags secured to its sides. Broad hooves help maintain balance on uneven roads.
+
+TIPS:
+
+- Avoid disturbing the animal near its feeding grounds.

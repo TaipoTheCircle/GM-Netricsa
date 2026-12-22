@@ -8,16 +8,20 @@ SIZE:          ~1.9 m (height)
 ENDURANCE:     Moderate (120 HP)
 HOSTILITY:     High
 WEAPONS:       Spectral strikes, magic, frost magic, health absorption, silence, slowing magic
-REWARD:        475
+REWARD:        475 FC
 THREAT:        High
 
 DESCRIPTION:
 
-A manifested spirit enveloped in drapery that floats above the ground and uses magic or spectral weapons.
+Wraiths are powerful manifestations of restless spirits. They haunt ancient tombs and cursed dungeons across Tamriel, where necromancy or old tragedies bind the dead to the living world.
 
 Dark Mezalf is a named wraith with a magical combat specialization.
 
 It can attack at range and switch to close combat when a target approaches.
+
+A manifested spirit enveloped in drapery that floats above the ground and uses magic or spectral weapons.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

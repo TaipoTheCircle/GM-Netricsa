@@ -8,7 +8,7 @@ SIZE:       5 ft
 ENDURANCE:  Average (stronger than standard students)
 HOSTILITY:  Low (only attacks in defense)
 WEAPONS:    Sharp claws (4 pointed fingers), physical strength
-REWARD:     2
+REWARD:     2 FC
 THREAT:     Average
 
 DESCRIPTION:

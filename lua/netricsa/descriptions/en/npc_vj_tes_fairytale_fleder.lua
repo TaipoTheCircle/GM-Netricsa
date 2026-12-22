@@ -1,4 +1,4 @@
-FLEDER
+FLEDER FROM THE FAIRY TALE
 
 
 CLASS:         Fleder
@@ -8,16 +8,18 @@ SIZE:          ~1.6 m (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Claws
-REWARD:        100
+REWARD:        100 FC
 THREAT:        Low
 
 DESCRIPTION:
 
 A beast-like adversary with an unusual body and sharp limbs, dangerous at close range.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Dead Cave, Bog Cave - Grotto.
 
 It seeks to close to its effective melee range.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

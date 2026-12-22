@@ -1,4 +1,4 @@
-DROWNER
+DROWNER FROM THE FAIRY TALE
 
 
 CLASS:         Drowner
@@ -8,16 +8,18 @@ SIZE:          ~1.5 m (height)
 ENDURANCE:     Low (28 HP)
 HOSTILITY:     High
 WEAPONS:       Claws
-REWARD:        100
+REWARD:        100 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
 A humanoid with pale bluish skin and long arms, dangerous in direct contact.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in The Valley, Rotten Swamp.
 
 It seeks to close to its effective melee range.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

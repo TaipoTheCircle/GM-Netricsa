@@ -8,14 +8,18 @@ SIZE:          ~2.2 m (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Bone strikes, frost magic
-REWARD:        675
+REWARD:        675 FC
 THREAT:        High
 
 DESCRIPTION:
 
-An animated assembly of joined bones whose mobility can persist after individual parts are damaged.
+Shambles are animated assemblages of bones characteristic of the Shivering Isles. Their bizarre appearance reflects the nature of Sheogorath's realm, where even the remains of the dead assume unusual forms.
 
 It seeks to close to its effective melee range.
+
+An animated assembly of joined bones whose mobility can persist after individual parts are damaged.
+
+Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
 
 TIPS:
 

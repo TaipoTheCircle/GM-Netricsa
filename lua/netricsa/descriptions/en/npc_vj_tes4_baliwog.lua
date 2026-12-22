@@ -8,14 +8,18 @@ SIZE:          ~0.9 m (height)
 ENDURANCE:     Moderate (130 HP)
 HOSTILITY:     High
 WEAPONS:       Bite, limb strikes
-REWARD:        300
+REWARD:        300 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
-A marsh amphibian with a broad mouth and short limbs, capable of fighting near water and on land.
+Baliwogs inhabit the marshes of the Shivering Isles, Sheogorath's realm. These amphibians are well adapted to lowlands filled with water and dense vegetation.
 
 It seeks to close to its effective melee range.
+
+A marsh amphibian with a broad mouth and short limbs, capable of fighting near water and on land.
+
+Its body shape and manner of movement may help conserve energy in its native waters.
 
 TIPS:
 

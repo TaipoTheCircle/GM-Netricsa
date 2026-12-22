@@ -1,0 +1,22 @@
+LYCANTHROPUS FROM NIRN
+
+
+CLASS:         Lycanthropus
+METABOLISM:    Bestial / magical
+PERCEPTION:    Terrestrial creature
+SIZE:          ~8.1 m (height)
+ENDURANCE:     Extreme (2500 HP)
+HOSTILITY:     High
+WEAPONS:       Claws, fangs, fire, frost, lightning
+REWARD:        5375 FC
+THREAT:        Extreme
+
+DESCRIPTION:
+
+Ayleid legends call the Lycanthropus the Hound of Oblivion. According to the tale, a dark mage serving the Snow King created it to guard his refuge. The treasure seeker following the Norvallo family’s trail encounters this gigantic white werewolf in the Jerall Mountains. The key it carries opens the path to the king.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
+
+TIPS:
+
+- Take cover from elemental spells and stay beyond its enormous sweeping reach.

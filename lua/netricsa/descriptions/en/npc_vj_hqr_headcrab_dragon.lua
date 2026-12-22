@@ -8,7 +8,7 @@ SIZE:       ~2 ft
 ENDURANCE:  Medium
 HOSTILITY:  High
 WEAPONS:    Bite, permanent attachment
-REWARD:     200
+REWARD:     200 FC
 THREAT:     Medium
 
 DESCRIPTION:

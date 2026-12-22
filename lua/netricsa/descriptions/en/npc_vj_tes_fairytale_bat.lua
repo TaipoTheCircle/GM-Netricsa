@@ -1,4 +1,4 @@
-BAT
+BAT FROM THE FAIRY TALE
 
 
 CLASS:         Bat
@@ -15,9 +15,11 @@ DESCRIPTION:
 
 A winged mammal with broad membranous wings whose small silhouette and altitude changes complicate aiming.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Root Burrow, Root Burrow - Passages.
 
 It can attack from the air and bypass obstacles on the ground.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

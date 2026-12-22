@@ -8,7 +8,7 @@ SIZE:       ~14,7 ft
 ENDURANCE:  Extremely High
 HOSTILITY:  Extreme (due to unpaid wages)
 WEAPONS:    2 giant modified M4s, crushing head stomps
-REWARD:     0 (no wages)
+REWARD:     0 FC (no wages)
 THREAT:     Very High
 
 DESCRIPTION:

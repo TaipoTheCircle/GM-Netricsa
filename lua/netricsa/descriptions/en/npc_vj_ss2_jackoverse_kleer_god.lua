@@ -8,7 +8,7 @@ SIZE:         Gigantic
 ENDURANCE:    Extreme
 HOSTILITY:    Absolute
 WEAPONS:      Summoning Waves of Minions (Not the "Despicable Me" kind), Spectral Chain-Balls, Shield Wall, Earth-Shattering Ground Slams
-REWARD:       1000000 (Approx) FC
+REWARD:       1000000 FC (Approx)
 THREAT:       Absolute
 
 DESCRIPTION:

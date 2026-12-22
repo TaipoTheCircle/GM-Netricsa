@@ -1,4 +1,4 @@
-BLACK WIDOW
+BLACK WIDOW FROM THE FAIRY TALE
 
 
 CLASS:         Spider
@@ -17,9 +17,11 @@ A large arachnid with long legs and a protected body, difficult to target precis
 
 Dark coloration makes this specimen harder to detect in dim surroundings.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+During Vitar’s adventures in the Fairy Tale, this creature can be encountered in Arachnid's Lair.
 
 It can attack at range and switch to close combat when a target approaches.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

@@ -1,0 +1,22 @@
+YOUNG GREYLING FROM NIRN
+
+
+CLASS:         Young Greyling
+METABOLISM:    Organic
+PERCEPTION:    Intelligent humanoid
+SIZE:          ~1.3 m (height)
+ENDURANCE:     Very low (10 HP)
+HOSTILITY:     High
+WEAPONS:       Melee attacks, ranged magic
+REWARD:        100 FC
+THREAT:        Medium
+
+DESCRIPTION:
+
+The Young Greyling is distinguished by grey colouring, small stature.
+
+Goblins live in tribes, establishing shelters in Cyrodiil's caves and old fortifications. They have sinewy limbs, prominent ears and sharp facial features. Scholars of the tribes suspect that colouring, adornments and weapons reflect allegiance and standing within the community.
+
+TIPS:
+
+- Stay out of the reach of its blows and keep a route of retreat open.

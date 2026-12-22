@@ -8,14 +8,18 @@ SIZE:          ~0.5 m (height)
 ENDURANCE:     Very low (23 HP)
 HOSTILITY:     High
 WEAPONS:       Incisors
-REWARD:        50
+REWARD:        50 FC
 THREAT:        Low
 
 DESCRIPTION:
 
-A small flexible rodent with sharp teeth, sheltering behind obstacles and attacking close to the ground.
+Rats inhabit city cellars, mines and caves across almost all of Tamriel. Some can be tamed, and Morrowind even has rats employed to carry small loads.
 
 It seeks to close to its effective melee range.
+
+A small flexible rodent with sharp teeth, sheltering behind obstacles and attacking close to the ground.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

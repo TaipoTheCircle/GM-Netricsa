@@ -8,7 +8,7 @@ SIZE:          ~2.1–2.6 m (height)
 ENDURANCE:     Low (20–50 HP)
 HOSTILITY:     High
 WEAPONS:       Jaws
-REWARD:        250
+REWARD:        250 FC
 THREAT:        High
 
 DESCRIPTION:
@@ -18,6 +18,8 @@ A long worm-like predator with body protrusions and a broad maw, dangerous withi
 It can pursue and close on opponents underwater.
 
 Several variants exist with differences in appearance or combat characteristics.
+
+Its body shape and manner of movement may help conserve energy in its native waters.
 
 TIPS:
 

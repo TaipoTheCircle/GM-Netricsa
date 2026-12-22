@@ -8,7 +8,7 @@ SIZE:          ~0.9 m (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Mouthparts
-REWARD:        450
+REWARD:        450 FC
 THREAT:        Moderate
 
 DESCRIPTION:
@@ -18,6 +18,8 @@ An elongated segmented creature with a soft body, moving low and easily conceale
 This specimen is recorded among the creatures of the WOW expansion.
 
 It does not always attack first, but may defend itself when threatened.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

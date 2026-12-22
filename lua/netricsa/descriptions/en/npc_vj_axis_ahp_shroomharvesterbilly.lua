@@ -13,11 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-A small flexible rodent with sharp teeth, sheltering behind obstacles and attacking close to the ground.
-
-Billy belongs to the Axis rat gatherers who collect supplies.
-
-It does not always attack first, but may defend itself when threatened.
+Billy is a provision gatherer of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
 
 TIPS:
 

@@ -15,9 +15,13 @@ DESCRIPTION:
 
 A translucent manifestation of the dead that lacks a normal physical body and attacks through magic.
 
+This inhabitant is found among the dangers of the labyrinth of Axis, home to undead, predators and unusual magical beings.
+
 The spectral manifestation retains its original form but does not follow ordinary physiology.
 
 It can attack at range and switch to close combat when a target approaches.
+
+A bond with the place of death may anchor the spirit in the mortal world.
 
 TIPS:
 

@@ -8,14 +8,18 @@ SIZE:          ~4.8 m (height)
 ENDURANCE:     Moderate (115 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Tendrils, destruction magic
-REWARD:        400
+REWARD:        400 FC
 THREAT:        Moderate
 
 DESCRIPTION:
 
-A floating organism with a soft sac-like body and dangling tendrils, able to bypass ground obstacles.
+Betty netches drift above Morrowind's plains. The locals herd netches as livestock, especially for their valuable leather. Females differ in body shape from the larger bull netches.
 
 It does not always attack first, but may defend itself when threatened.
+
+A floating organism with a soft sac-like body and dangling tendrils, able to bypass ground obstacles.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

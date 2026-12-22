@@ -8,7 +8,7 @@ SIZE:          ~2 m (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Beak, legs
-REWARD:        475
+REWARD:        475 FC
 THREAT:        High
 
 DESCRIPTION:
@@ -16,6 +16,8 @@ DESCRIPTION:
 A tall flightless bird with long legs and a sturdy beak, capable of fast running and strikes from above.
 
 It seeks to close to its effective melee range.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 

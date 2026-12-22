@@ -15,7 +15,11 @@ DESCRIPTION:
 
 An animated skeleton held together by magic, fighting without muscles or internal organs and immune to blood loss.
 
+A special summoned form from the desert region of Axis, where other unusual magical entities can also be found.
+
 It seeks to close to its effective melee range.
+
+Necromancers suspect that a magical bond surviving death sustains the motion of the remains.
 
 TIPS:
 

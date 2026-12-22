@@ -1,4 +1,4 @@
-NIGHT BLIZZARD
+NIGHT BLIZZARD FROM THE FAIRY TALE
 
 
 CLASS:         Dragon
@@ -8,7 +8,7 @@ SIZE:          ~4.9 m (height)
 ENDURANCE:     Moderate (150 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Fangs, magic, frost magic
-REWARD:        450
+REWARD:        450 FC
 THREAT:        Moderate
 
 DESCRIPTION:
@@ -17,9 +17,11 @@ A towering winged reptile with a long tail and icy appearance, capable of aerial
 
 A named dragon variant with icy coloration and a pronounced magical nature.
 
-This specimen occurs among the inhabitants of the Fairy Tale.
+Night Blizzard is a dragoness dwelling in a cave south of the Valley's village. She knows secrets of the Valley, the Book of Souls and the route to the Land of Permafrost. Her knowledge becomes important to Vitar's journey.
 
 It does not always attack first, but may defend itself when threatened.
+
+Trackers suspect that this beast’s natural features were shaped by its habitat and means of finding food.
 
 TIPS:
 
