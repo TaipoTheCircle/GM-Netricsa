@@ -1,10 +1,10 @@
 ELEPHANT COW FROM ELSWEYR
 
 
-CLASS:         Elephant
+CLASS:         Elephant Cow
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.9 m (height)
+SIZE:          ~9.5 ft (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

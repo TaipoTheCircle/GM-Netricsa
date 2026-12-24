@@ -4,7 +4,7 @@ POSSESSED SKELETON
 CLASS:         Possessed Skeleton
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~0.4 m (height)
+SIZE:          ~1.3 ft (height)
 ENDURANCE:     Very low (10–24 HP)
 HOSTILITY:     Variable
 WEAPONS:       Skeletal jaws

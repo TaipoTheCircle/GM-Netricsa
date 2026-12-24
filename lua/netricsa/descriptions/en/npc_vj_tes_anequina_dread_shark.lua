@@ -1,10 +1,10 @@
 DREAD SHARK FROM ELSWEYR
 
 
-CLASS:         Shark
+CLASS:         Dread Shark
 METABOLISM:    Biological
 PERCEPTION:    Aquatic fauna
-SIZE:          ~2.6 m (height)
+SIZE:          ~8.5 ft (height)
 ENDURANCE:     Very high (580 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

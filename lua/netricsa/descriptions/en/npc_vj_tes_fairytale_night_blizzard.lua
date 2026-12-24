@@ -1,10 +1,10 @@
 NIGHT BLIZZARD FROM THE FAIRY TALE
 
 
-CLASS:         Dragon
+CLASS:         Night Blizzard
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna, aerial movement
-SIZE:          ~4.9 m (height)
+SIZE:          ~16.1 ft (height)
 ENDURANCE:     Moderate (150 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Fangs, magic, frost magic

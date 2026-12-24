@@ -14,7 +14,7 @@ The shotgun boasts high firepower, allowing for rapid follow-up shots without th
 
 NOTES:
 
-- The effective firing range is 2 meters.
+- The effective firing range is 6.6 ft.
 - It deals area-of-effect damage, striking multiple targets with a single shot.
 - Each attack consumes 2 shotgun shells.
 - The weapon has a durability of 25 shots.

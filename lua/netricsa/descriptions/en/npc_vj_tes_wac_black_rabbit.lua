@@ -4,7 +4,7 @@ BLACK RABBIT FROM NIRN
 CLASS:         Black Rabbit
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -4,7 +4,7 @@ YAKOUL FROM NIRN
 CLASS:         Yakoul
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

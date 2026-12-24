@@ -4,7 +4,7 @@ DALMATIAN FROM NIRN
 CLASS:         Dalmatian
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Medium (80 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

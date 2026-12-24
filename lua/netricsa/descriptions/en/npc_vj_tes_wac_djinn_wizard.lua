@@ -4,7 +4,7 @@ DJINN WIZARD FROM OBLIVION
 CLASS:         Djinn Wizard
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~3.0 m (height)
+SIZE:          ~9.8 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

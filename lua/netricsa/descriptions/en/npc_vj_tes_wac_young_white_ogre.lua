@@ -4,7 +4,7 @@ YOUNG WHITE OGRE FROM NIRN
 CLASS:         Young White Ogre
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Very low (9 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

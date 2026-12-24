@@ -1,10 +1,10 @@
 YOUNG GRUMMITE FROM THE SHIVERING ISLES
 
 
-CLASS:         Grummite
+CLASS:         Young Grummite
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Maces, blades, mace, cleaver, dagger

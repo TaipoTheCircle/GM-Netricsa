@@ -4,7 +4,7 @@ GOB
 CLASS:         Gob
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     High
 WEAPONS:       Fists

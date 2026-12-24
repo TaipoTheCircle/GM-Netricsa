@@ -1,10 +1,10 @@
 RED DURZOG FROM ELSWEYR
 
 
-CLASS:         Durzog
+CLASS:         Red Durzog
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2–1.3 m (height)
+SIZE:          ~3.9–4.3 ft (height)
 ENDURANCE:     Medium (20–130 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

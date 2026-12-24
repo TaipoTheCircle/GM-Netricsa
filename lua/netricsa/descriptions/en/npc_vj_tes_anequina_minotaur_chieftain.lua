@@ -1,10 +1,10 @@
 MINOTAUR CHIEFTAIN FROM ELSWEYR
 
 
-CLASS:         Minotaur
+CLASS:         Minotaur Chieftain
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~3.0 m (height)
+SIZE:          ~9.8 ft (height)
 ENDURANCE:     Very low (22 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, Touch magic

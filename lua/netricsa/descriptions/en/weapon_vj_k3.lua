@@ -12,7 +12,7 @@ Armenian bullpup assault rifle developed in the 1990s based on the AK-74 design.
 NOTES:
 
 - Fire modes semi-automatic and fully automatic.
-- Effective range up to 500 meters.
+- Effective range up to 1640 ft.
 - Gas-operated mechanism with rotating bolt and long-stroke piston.
 - Equipped with iron sights; optical scope (PSO-1) can be mounted.
 - Can launch rifle grenades using the 3K-3 adapter.

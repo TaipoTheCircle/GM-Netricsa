@@ -1,10 +1,10 @@
 HIRCINE FROM OBLIVION
 
 
-CLASS:    Daedric Prince
+CLASS:    Hircine
 METABOLISM:    Divine energy
 PERCEPTION:    Powerful manifestation
-SIZE:          ~3.2 m (height)
+SIZE:          ~10.5 ft (height)
 ENDURANCE:     Low (32 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

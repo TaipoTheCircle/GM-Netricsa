@@ -4,7 +4,7 @@ SHALK FROM NIRN
 CLASS:         Shalk
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~1 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Low (38 HP)
 HOSTILITY:     High
 WEAPONS:       Mandibles, fire magic

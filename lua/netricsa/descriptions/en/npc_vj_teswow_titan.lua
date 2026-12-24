@@ -4,7 +4,7 @@ TITAN
 CLASS:         Titan
 METABOLISM:    Magical
 PERCEPTION:    Unusual magical creature
-SIZE:          ~3.5 m (height)
+SIZE:          ~11.5 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Heavy strikes

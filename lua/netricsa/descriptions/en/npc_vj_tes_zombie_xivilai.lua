@@ -4,7 +4,7 @@ INFECTED XIVILAI FROM OBLIVION
 CLASS:         Infected Xivilai
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     Very low (12 HP
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

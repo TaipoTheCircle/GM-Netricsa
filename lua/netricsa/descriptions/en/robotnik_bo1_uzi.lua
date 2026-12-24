@@ -11,5 +11,5 @@ A compact self-loading/automatic submachine gun with a telescopic bolt and a sim
 
 NOTES:
 
-- Compactness and high cyclic rate of fire are offset by relatively low accuracy at ranges over 50-100 m.
+- Compactness and high cyclic rate of fire are offset by relatively low accuracy at ranges over 164-328 ft.
 - Simple to manufacture and maintain, popular in the 20th century; civilian and export versions with fire mode restrictions exist.

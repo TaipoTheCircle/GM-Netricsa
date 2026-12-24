@@ -1,10 +1,10 @@
 BOB FROM NIRN
 
 
-CLASS:         Horse
+CLASS:         Bob
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -4,7 +4,7 @@ CLIFF RACER FROM NIRN
 CLASS:         Cliff Racer
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna, aerial movement
-SIZE:          ~2.7 m (height)
+SIZE:          ~8.9 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     High
 WEAPONS:       Beak, claws

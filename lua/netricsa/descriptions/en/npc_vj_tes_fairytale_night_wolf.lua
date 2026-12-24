@@ -1,10 +1,10 @@
 NIGHT WOLF FROM THE FAIRY TALE
 
 
-CLASS:         Wolf
+CLASS:         Night Wolf
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs

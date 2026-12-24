@@ -4,7 +4,7 @@ DEEP EARTH GARGOYLE FROM NIRN
 CLASS:         Deep Earth Gargoyle
 METABOLISM:    Magical / stone
 PERCEPTION:    Animated construct
-SIZE:          ~3.0 m (height)
+SIZE:          ~9.8 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

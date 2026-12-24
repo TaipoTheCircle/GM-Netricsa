@@ -4,7 +4,7 @@ THUNDER LIZARD FROM AZEROTH
 CLASS:         Thunder Lizard
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.5–2.7 m (height)
+SIZE:          ~4.9–8.9 ft (height)
 ENDURANCE:     Very high (200–500 HP)
 HOSTILITY:     Variable
 WEAPONS:       Spikes, jaws

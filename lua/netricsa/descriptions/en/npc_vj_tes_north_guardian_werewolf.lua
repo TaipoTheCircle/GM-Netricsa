@@ -1,10 +1,10 @@
 GUARDIAN WEREWOLF FROM NIRN
 
 
-CLASS:         Werewolf
+CLASS:         Guardian Werewolf
 METABOLISM:    Bestial
 PERCEPTION:    Terrestrial creature
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs

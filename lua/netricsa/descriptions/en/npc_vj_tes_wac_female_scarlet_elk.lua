@@ -4,7 +4,7 @@ FEMALE SCARLET ELK FROM NIRN
 CLASS:         Female Scarlet Elk
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

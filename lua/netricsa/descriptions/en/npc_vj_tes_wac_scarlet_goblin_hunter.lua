@@ -1,10 +1,10 @@
 SCARLET GOBLIN HUNTER FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Scarlet Goblin Hunter
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Medium (75 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

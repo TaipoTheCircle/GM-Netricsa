@@ -10,7 +10,7 @@ DESCRIPTION:
 
 This American World War II-era semi-automatic carbine, based on the M1 Carbine, was designed specifically for paratroopers and soldiers who needed a compact and lightweight weapon. The M1A1's main distinguishing feature was its folding metal stock, which significantly reduced its size for transportation.
 
-The carbine uses a gas-operated action and the .30 Carbine cartridge. Its light weight, compact size, and soft recoil make the M1A1 particularly suitable for close- and medium-range combat, as well as for rapid movement. Its effective range is approximately 275 meters.
+The carbine uses a gas-operated action and the .30 Carbine cartridge. Its light weight, compact size, and soft recoil make the M1A1 particularly suitable for close- and medium-range combat, as well as for rapid movement. Its effective range is approximately 902 ft.
 
 Unlike the later M2, the standard M1A1 fires only in single bursts. The fully automatic version of the M2 was introduced later and gained the ability to fire in bursts.
 

@@ -4,7 +4,7 @@ MONSTROUS BIRD FROM NIRN
 CLASS:         Monstrous Bird
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.3 m (height)
+SIZE:          ~10.8 ft (height)
 ENDURANCE:     Low (65 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

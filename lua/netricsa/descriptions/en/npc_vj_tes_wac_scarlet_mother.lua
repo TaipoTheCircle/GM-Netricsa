@@ -4,7 +4,7 @@ SCARLET MOTHER FROM NIRN
 CLASS:         Scarlet Mother
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.9 m (height)
+SIZE:          ~9.5 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

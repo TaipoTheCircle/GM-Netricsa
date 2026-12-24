@@ -1,10 +1,10 @@
 FLATFOOT FROM NIRN
 
 
-CLASS:         Horse
+CLASS:         Flatfoot
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Very high (650 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

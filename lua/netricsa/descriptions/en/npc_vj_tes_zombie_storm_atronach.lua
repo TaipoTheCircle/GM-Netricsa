@@ -4,7 +4,7 @@ INFECTED STORM ATRONACH FROM OBLIVION
 CLASS:         Infected Storm Atronach
 METABOLISM:    Magical / stone
 PERCEPTION:    Animated undead
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     Very low (10 HP
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

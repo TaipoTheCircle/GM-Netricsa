@@ -15,6 +15,6 @@ NOTES:
 
 - Effective against personnel at medium to long ranges.
 - Magazine capacity is 30 rounds.
-- The effective firing range is approximately 550 meters against point targets.
+- The effective firing range is approximately 1804 ft against point targets.
 - Can be equipped with optical sights, bipods, and various tactical accessories.
 - Developed based on the Heckler & Koch HK416.

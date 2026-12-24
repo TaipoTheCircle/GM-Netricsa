@@ -4,7 +4,7 @@ ASCENDED SLEEPER FROM NIRN
 CLASS:         Ascended Sleeper
 METABOLISM:    Corprus-altered
 PERCEPTION:    Disease-altered organism
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Magic, strikes, fire magic, frost magic, lightning, paralysis

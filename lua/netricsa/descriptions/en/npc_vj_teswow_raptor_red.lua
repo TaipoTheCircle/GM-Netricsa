@@ -1,10 +1,10 @@
 RED RAPTOR FROM AZEROTH
 
 
-CLASS:         Raptor
+CLASS:         Red Raptor
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.6 m (height)
+SIZE:          ~8.5 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws

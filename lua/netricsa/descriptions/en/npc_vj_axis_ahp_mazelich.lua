@@ -4,7 +4,7 @@ LICH FROM AXIS
 CLASS:         Lich
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Very high (400 HP)
 HOSTILITY:     High
 WEAPONS:       Staff, spells, fire magic, frost magic, lightning, destruction magic, health absorption, health drain

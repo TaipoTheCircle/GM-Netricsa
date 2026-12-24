@@ -1,10 +1,10 @@
 UDAKHU LEGION HORSE FROM ELSWEYR
 
 
-CLASS:         Horse
+CLASS:         Udakhu Legion Horse
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

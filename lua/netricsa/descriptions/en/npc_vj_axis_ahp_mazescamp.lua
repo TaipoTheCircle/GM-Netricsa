@@ -1,10 +1,10 @@
 WANDERING SCAMP FROM AXIS
 
 
-CLASS:         Scamp
+CLASS:         Wandering Scamp
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Very low (6 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, magic, fire magic

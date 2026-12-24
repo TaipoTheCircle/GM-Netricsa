@@ -4,7 +4,7 @@ CHEETAH CUB FROM NIRN
 CLASS:         Cheetah Cub
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

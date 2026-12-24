@@ -4,7 +4,7 @@ DJINN FROM THE FAIRY TALE
 CLASS:         Djinn
 METABOLISM:    Elemental energy
 PERCEPTION:    Elemental entity, aerial movement
-SIZE:          ~2.9 m (height)
+SIZE:          ~9.5 ft (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Magical strikes, destruction magic, paralysis, silence, magic weakening

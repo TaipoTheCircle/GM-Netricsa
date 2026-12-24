@@ -1,10 +1,10 @@
 FADED WRAITH FROM AXIS
 
 
-CLASS:         Wraith
+CLASS:         Faded Wraith
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (280 HP)
 HOSTILITY:     High
 WEAPONS:       Spectral strikes, magic, frost magic, health absorption, silence

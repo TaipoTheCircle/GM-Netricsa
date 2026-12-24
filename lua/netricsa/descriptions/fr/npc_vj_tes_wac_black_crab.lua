@@ -1,0 +1,22 @@
+CRABE NOIR DE NIRN
+
+
+CLASSE:         Crabe noir
+METABOLISME:    Organique
+PERCEPTION:     Faune terrestre
+TAILLE:         ~0.7 pi (hauteur)
+ENDURANCE:      Très faible (10 PV)
+HOSTILITE:      Conditionnelle
+ARMES:          Attaques à courte portée
+RECOMPENSE:     50 FC
+MENACE:         Faible
+
+DESCRIPTION:
+
+Le crabe noir se distingue par une coloration foncée.
+
+Les crustacés sont répandus le long des rivières, des lacs et des rives de Nirn. Leur coquille protège un intérieur doux, tandis que les pincers servent à la fois pour l'alimentation et la défense. La taille et la coloration de la coquille peuvent varier selon l'âge et les sédiments locaux.
+
+CONSEILS:
+
+- Garde de la place pour battre en retraite : un adversaire de mêlée est bien plus facile à combattre à découvert.

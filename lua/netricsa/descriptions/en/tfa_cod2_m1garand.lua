@@ -12,7 +12,7 @@ This American self-loading rifle was developed by John Garand during World War I
 
 The rifle is gas-operated and uses a rotating bolt. It is fed from a special 8-round magazine, which is mounted on top. After all the cartridges have been expended, the empty magazine is automatically ejected with a distinctive metallic sound.
 
-The M1 Garand boasts good accuracy, power, and an effective range of approximately 550 meters. Its semiautomatic system allows for significantly faster fire than conventional bolt-action rifles.
+The M1 Garand boasts good accuracy, power, and an effective range of approximately 1804 ft. Its semiautomatic system allows for significantly faster fire than conventional bolt-action rifles.
 
 NOTES:
 

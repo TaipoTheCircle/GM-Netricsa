@@ -4,7 +4,7 @@ YOUNG WHITE GIANTESS FROM NIRN
 CLASS:         Young White Giantess
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

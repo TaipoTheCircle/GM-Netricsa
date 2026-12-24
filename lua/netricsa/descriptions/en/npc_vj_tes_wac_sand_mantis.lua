@@ -4,7 +4,7 @@ SAND MANTIS FROM NIRN
 CLASS:         Sand Mantis
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     High (160 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

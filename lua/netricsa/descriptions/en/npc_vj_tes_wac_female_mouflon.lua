@@ -4,7 +4,7 @@ FEMALE MOUFLON FROM NIRN
 CLASS:         Female Mouflon
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

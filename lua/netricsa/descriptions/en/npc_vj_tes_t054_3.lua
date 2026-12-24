@@ -1,10 +1,10 @@
 BELDOH THE UNDYING FROM NIRN
 
 
-CLASS:         Skeleton
+CLASS:         Beldoh the Undying
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal hands, sword

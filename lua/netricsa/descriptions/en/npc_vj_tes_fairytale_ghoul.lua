@@ -4,7 +4,7 @@ GHOUL FROM THE FAIRY TALE
 CLASS:         Ghoul
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Low (32 HP)
 HOSTILITY:     High
 WEAPONS:       Claws

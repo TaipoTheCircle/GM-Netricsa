@@ -4,7 +4,7 @@ SPRIGGAN FROM NIRN
 CLASS:         Spriggan
 METABOLISM:    Plant-based
 PERCEPTION:    Mobile vegetation
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (175 HP)
 HOSTILITY:     High
 WEAPONS:       Wooden claws, destruction magic

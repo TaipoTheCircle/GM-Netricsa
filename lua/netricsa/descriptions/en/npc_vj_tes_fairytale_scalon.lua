@@ -4,7 +4,7 @@ SCALON FROM THE FAIRY TALE
 CLASS:         Scalon
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Low (32 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws

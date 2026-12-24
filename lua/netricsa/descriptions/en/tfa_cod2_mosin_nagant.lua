@@ -16,4 +16,4 @@ NOTES:
 - Uses 7.62x54mm R ammunition.
 - The magazine holds 5 rounds.
 - Unlike the Model 1944, it does not come with a standard-issue bayonet.
-- The sights are calibrated for ranges up to 1,000 meters.
+- The sights are calibrated for ranges up to 3.281 ft.

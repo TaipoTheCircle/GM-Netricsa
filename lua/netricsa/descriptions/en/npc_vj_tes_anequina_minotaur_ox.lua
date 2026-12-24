@@ -1,10 +1,10 @@
 MINOTAUR OX FROM ELSWEYR
 
 
-CLASS:         Minotaur
+CLASS:         Minotaur Ox
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~2.3–3.1 m (height)
+SIZE:          ~7.5–10.2 ft (height)
 ENDURANCE:     High (22–200 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, Touch magic

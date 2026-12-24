@@ -1,10 +1,10 @@
 RABID RAT FROM AXIS
 
 
-CLASS:         Rat
+CLASS:         Rabid Rat
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Moderate (125 HP)
 HOSTILITY:     High
 WEAPONS:       Incisors

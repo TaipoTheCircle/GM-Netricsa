@@ -4,7 +4,7 @@ AURORAN FROM OBLIVION
 CLASS:         Auroran
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Very low (21 HP)
 HOSTILITY:     High
 WEAPONS:       Battle axe, magic, battle axe, lightning

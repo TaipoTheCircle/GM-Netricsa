@@ -4,7 +4,7 @@ SWAMP MANTIS FROM NIRN
 CLASS:         Swamp Mantis
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

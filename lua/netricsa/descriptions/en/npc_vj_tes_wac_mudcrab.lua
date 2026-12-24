@@ -4,7 +4,7 @@ MUDCRAB FROM NIRN
 CLASS:         Mudcrab
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.0 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

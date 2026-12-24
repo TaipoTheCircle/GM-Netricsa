@@ -4,7 +4,7 @@ CHEESE FROM AXIS
 CLASS:         Cheese
 METABOLISM:    Magical
 PERCEPTION:    Unusual magical creature
-SIZE:          ~0.2 m (height)
+SIZE:          ~0.7 ft (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:  Passive
 WEAPONS:       None employed

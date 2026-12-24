@@ -4,7 +4,7 @@ SCARLET SISTER FROM NIRN
 CLASS:         Scarlet Sister
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.6 m (height)
+SIZE:          ~8.5 ft (height)
 ENDURANCE:     Very low (14 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

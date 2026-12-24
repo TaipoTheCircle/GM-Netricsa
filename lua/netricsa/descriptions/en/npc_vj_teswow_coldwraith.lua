@@ -1,10 +1,10 @@
 COLD WRAITH (BOSS)
 
 
-CLASS:         Cold Wraith
+CLASS:         Cold Wraith (Boss)
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~2.7 m (height)
+SIZE:          ~8.9 ft (height)
 ENDURANCE:     Extreme (2000 HP)
 HOSTILITY:     High
 WEAPONS:       Spectral weapon

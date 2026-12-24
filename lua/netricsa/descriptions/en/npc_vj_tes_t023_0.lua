@@ -4,7 +4,7 @@ DOG FROM NIRN
 CLASS:         Dog
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Fangs

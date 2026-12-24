@@ -1,10 +1,10 @@
 GRUMMITE MAGUS EXECUTIONER FROM THE SHIVERING ISLES
 
 
-CLASS:         Grummite
+CLASS:         Grummite Magus Executioner
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     High (220 HP)
 HOSTILITY:     High
 WEAPONS:       Maces, blades, staff, fire magic, frost magic, lightning, destruction magic, health absorption, health drain, silence, slowing magic

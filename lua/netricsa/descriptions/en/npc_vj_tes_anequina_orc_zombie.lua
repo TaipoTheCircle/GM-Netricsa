@@ -4,7 +4,7 @@ ORC ZOMBIE FROM ELSWEYR
 CLASS:         Orc Zombie
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     High (175 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

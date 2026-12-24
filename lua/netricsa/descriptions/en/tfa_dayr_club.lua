@@ -14,6 +14,6 @@ The nails add extra trauma to each strike and can cause jagged, tearing wounds. 
 NOTES:
 
 - Becomes available to craft at level 12.
-- Deals 20-30 damage.
+- Inflicts blunt-force injuries.
 - Has a 50% chance to cause bleeding.
 - Crafted using a wooden stick and metal nails.

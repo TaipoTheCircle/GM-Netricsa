@@ -4,7 +4,7 @@ ADULT TROLL FROM NIRN
 CLASS:         Adult Troll
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1–2.4 m (height)
+SIZE:          ~6.9–7.9 ft (height)
 ENDURANCE:     Very high (380 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

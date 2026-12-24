@@ -4,7 +4,7 @@ SCARLET BOAR FROM NIRN
 CLASS:         Scarlet Boar
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

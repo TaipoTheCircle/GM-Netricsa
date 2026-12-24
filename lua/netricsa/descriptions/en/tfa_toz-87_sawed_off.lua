@@ -14,7 +14,7 @@ Despite its reduced dimensions, the sawed-off version retains the original shotg
 
 NOTES:
 
-- The effective range is 1 meter.
+- The effective range is 3.3 ft.
 - Deals area-of-effect damage, capable of hitting multiple targets in a single shot.
 - Consumes 1 shotgun shell per attack.
 - Durability is sufficient for 35 shots.

@@ -1,10 +1,10 @@
 MAL'GANIS
 
 
-CLASS:         Demon
+CLASS:         Mal'Ganis
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.8 m (height)
+SIZE:          ~9.2 ft (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, strikes

@@ -4,7 +4,7 @@ BASALT GARGOYLE FROM NIRN
 CLASS:         Basalt Gargoyle
 METABOLISM:    Magical / stone
 PERCEPTION:    Animated construct
-SIZE:          ~3.2 m (height)
+SIZE:          ~10.5 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

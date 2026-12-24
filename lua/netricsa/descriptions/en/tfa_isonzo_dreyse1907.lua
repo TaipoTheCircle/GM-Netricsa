@@ -15,4 +15,4 @@ NOTES:
 
 - Designed by Louis Schmeisser, father of the renowned firearms designer Hugo Schmeisser.
 - The weight of the pistol (unloaded) is approximately 710 g.
-- The sights are calibrated for engagement at distances of up to approximately 25 meters.
+- The sights are calibrated for engagement at distances of up to approximately 82 ft.

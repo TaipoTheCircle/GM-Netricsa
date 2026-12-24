@@ -4,7 +4,7 @@ INFECTED IMP FROM NIRN
 CLASS:         Infected Imp
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Very low (2 HP
 HOSTILITY:     High
 WEAPONS:       Strikes, spells

@@ -4,7 +4,7 @@ FAIRY FROM THE FAIRY TALE
 CLASS:         Fairy
 METABOLISM:    Magical
 PERCEPTION:    Unusual magical creature, aerial movement
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     Very high (450 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Magic, destruction magic, paralysis, silence, magic weakening

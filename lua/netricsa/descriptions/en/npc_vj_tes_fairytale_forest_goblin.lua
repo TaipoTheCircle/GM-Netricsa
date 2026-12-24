@@ -1,10 +1,10 @@
 FOREST GOBLIN FROM THE FAIRY TALE
 
 
-CLASS:         Goblin
+CLASS:         Forest Goblin
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1–1.3 m (height)
+SIZE:          ~3.3–4.3 ft (height)
 ENDURANCE:     Low (24–30 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons

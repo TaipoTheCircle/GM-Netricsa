@@ -1,10 +1,10 @@
 ASPECT OF GUILE (HIRCINE) FROM OBLIVION
 
 
-CLASS:         Aspect of Hircine
+CLASS:         Aspect of Guile (Hircine)
 METABOLISM:    Divine energy
 PERCEPTION:    Powerful manifestation
-SIZE:          ~2.7 m (height)
+SIZE:          ~8.9 ft (height)
 ENDURANCE:     Extreme (1600 HP)
 HOSTILITY:     High
 WEAPONS:       Spear, magic, lightning

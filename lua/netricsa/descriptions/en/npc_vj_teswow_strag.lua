@@ -4,7 +4,7 @@ STRAG
 CLASS:         Strag
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     High
 WEAPONS:       Claws

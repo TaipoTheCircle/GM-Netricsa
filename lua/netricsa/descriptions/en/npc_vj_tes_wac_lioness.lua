@@ -4,7 +4,7 @@ LIONESS FROM NIRN
 CLASS:         Lioness
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Medium (80 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

@@ -1,10 +1,10 @@
 LUNATIC ZOMBIE FROM AXIS
 
 
-CLASS:         Zombie
+CLASS:         Lunatic Zombie
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Hands, bites

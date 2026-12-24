@@ -1,10 +1,10 @@
 HEN FROM THE FAIRY TALE
 
 
-CLASS:         Chicken
+CLASS:         Hen
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -4,7 +4,7 @@ DROWNER FROM THE FAIRY TALE
 CLASS:         Drowner
 METABOLISM:    Magical
 PERCEPTION:    Unusual magical creature
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Low (28 HP)
 HOSTILITY:     High
 WEAPONS:       Claws

@@ -4,7 +4,7 @@ GOAT FROM ELSWEYR
 CLASS:         Goat
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Very low (13 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

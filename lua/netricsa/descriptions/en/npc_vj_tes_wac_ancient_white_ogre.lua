@@ -4,7 +4,7 @@ ANCIENT WHITE OGRE FROM NIRN
 CLASS:         Ancient White Ogre
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Low (26 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

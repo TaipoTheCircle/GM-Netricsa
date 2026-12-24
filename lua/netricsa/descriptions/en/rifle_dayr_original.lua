@@ -14,7 +14,7 @@ Compared to factory-made models, this rifle has lower firepower and a shorter ef
 
 NOTES:
 
-- Effective range is 3 meters.
+- Effective range is 9.8 ft.
 - Consumes 3 rounds per attack.
 - Lacks armor-piercing properties.
 - Crafting recipe unlocks at level 58.

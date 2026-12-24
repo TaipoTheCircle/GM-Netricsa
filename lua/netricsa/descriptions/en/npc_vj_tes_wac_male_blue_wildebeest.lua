@@ -4,7 +4,7 @@ MALE BLUE WILDEBEEST FROM NIRN
 CLASS:         Male Blue Wildebeest
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

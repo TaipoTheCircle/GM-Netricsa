@@ -17,4 +17,4 @@ NOTES:
 - The 4.6x30 mm cartridge was optimized to penetrate soft armor at typical engagement ranges.
 - Compact form factor suits vehicle crews, special forces and VIP protection roles.
 - Supports a wide range of accessories and suppressors 
-- Effective engagement range is roughly up to ~200 m; beyond that, performance falls behind full-size rifles.
+- Effective engagement range is roughly up to ~656 ft; beyond that, performance falls behind full-size rifles.

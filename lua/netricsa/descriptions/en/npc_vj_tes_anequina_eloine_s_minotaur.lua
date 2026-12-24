@@ -1,10 +1,10 @@
 ELOINE'S MINOTAUR FROM ELSWEYR
 
 
-CLASS:         Minotaur
+CLASS:         Eloine'S Minotaur
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~2.6 m (height)
+SIZE:          ~8.5 ft (height)
 ENDURANCE:     Very high (400 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, Touch magic

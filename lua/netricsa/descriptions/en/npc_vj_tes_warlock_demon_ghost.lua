@@ -1,10 +1,10 @@
 DEMON (GHOST)
 
 
-CLASS:         Spectral Demon
+CLASS:         Demon (Ghost)
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity, aerial movement
-SIZE:          ~0.4 m (height)
+SIZE:          ~1.3 ft (height)
 ENDURANCE:     Low (18–25 HP)
 HOSTILITY:     Variable
 WEAPONS:       frost magic, weakening magic

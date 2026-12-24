@@ -4,7 +4,7 @@ YOUNG ORB-WEAVER FROM NIRN
 CLASS:         Young Orb-weaver
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

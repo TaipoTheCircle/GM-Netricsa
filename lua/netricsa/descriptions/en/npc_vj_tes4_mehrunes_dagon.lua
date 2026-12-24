@@ -1,10 +1,10 @@
 MEHRUNES DAGON FROM OBLIVION
 
 
-CLASS:         Daedric Prince
+CLASS:         Mehrunes Dagon
 METABOLISM:    Divine energy
 PERCEPTION:    Powerful manifestation
-SIZE:          ~17.4 m (height)
+SIZE:          ~57.1 ft (height)
 ENDURANCE:     Extreme (1850 HP)
 HOSTILITY:     High
 WEAPONS:       Multi-armed strikes, weapons, magic

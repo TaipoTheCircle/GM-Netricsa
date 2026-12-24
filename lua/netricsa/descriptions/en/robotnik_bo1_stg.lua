@@ -12,7 +12,7 @@ The StG 44, or Sturmgewehr 44, was a German assault rifle developed during World
 
 The StG 44's main innovation was its intermediate 7.92x33mm Kurz cartridge. While weaker than the standard 7.92x57mm rifle cartridge, it made the weapon more suitable for automatic fire and retained its effectiveness at medium ranges. The rifle uses a gas-operated system and is capable of both single-shot and automatic fire.
 
-The StG 44 had an effective range of approximately 600 meters in single-shot mode, while burst fire was most effective up to approximately 300 meters. It was this combination of high firepower, compact size, and an intermediate cartridge that formed the basis of the modern assault rifle concept.
+The StG 44 had an effective range of approximately 1969 ft in single-shot mode, while burst fire was most effective up to approximately 984 ft. It was this combination of high firepower, compact size, and an intermediate cartridge that formed the basis of the modern assault rifle concept.
 
 NOTES:
 

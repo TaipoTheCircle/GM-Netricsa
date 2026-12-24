@@ -4,7 +4,7 @@ SCARLET FATHER FROM NIRN
 CLASS:         Scarlet Father
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.1 m (height)
+SIZE:          ~10.2 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

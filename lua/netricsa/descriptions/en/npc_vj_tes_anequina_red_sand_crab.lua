@@ -1,10 +1,10 @@
 RED SAND CRAB FROM ELSWEYR
 
 
-CLASS:         Crab
+CLASS:         Red Sand Crab
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.5–0.9 m (height)
+SIZE:          ~1.6–3.0 ft (height)
 ENDURANCE:     Very low (6–18 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

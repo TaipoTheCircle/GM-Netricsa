@@ -16,5 +16,5 @@ NOTES:
 - Effective against personnel and light cover at medium to long ranges.
 - Uses belt-fed 7.62x51mm NATO ammunition.
 - Belts typically hold 100 or 200 rounds.
-- Effective firing range reaches up to 800 meters.
+- Effective firing range reaches up to 2625 ft.
 - Based on the FN Minimi design.

@@ -4,7 +4,7 @@ BLACK WARG FROM NIRN
 CLASS:         Black Warg
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (175 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

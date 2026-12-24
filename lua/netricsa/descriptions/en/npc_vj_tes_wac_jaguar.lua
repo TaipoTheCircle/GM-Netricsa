@@ -4,7 +4,7 @@ JAGUAR FROM NIRN
 CLASS:         Jaguar
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     High (170–180 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

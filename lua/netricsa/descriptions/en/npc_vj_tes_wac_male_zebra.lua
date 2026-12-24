@@ -4,7 +4,7 @@ MALE ZEBRA FROM NIRN
 CLASS:         Male Zebra
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

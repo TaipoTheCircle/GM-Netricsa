@@ -1,10 +1,10 @@
 TOMB GUARDIAN FROM ELSWEYR
 
 
-CLASS:         Pahmar
+CLASS:         Tomb Guardian
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Very low (14 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

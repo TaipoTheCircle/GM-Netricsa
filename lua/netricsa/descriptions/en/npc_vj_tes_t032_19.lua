@@ -1,10 +1,10 @@
 GOBLIN BERSERKER (DUST EATER) FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Berserker (Dust Eater)
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Very low (18 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, axe, sword

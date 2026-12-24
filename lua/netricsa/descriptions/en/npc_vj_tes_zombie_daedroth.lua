@@ -4,7 +4,7 @@ INFECTED DAEDROTH FROM OBLIVION
 CLASS:         Infected Daedroth
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Very low (20 HP
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

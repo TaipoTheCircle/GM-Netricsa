@@ -4,7 +4,7 @@ FEMALE WOOLLY BEAST FROM NIRN
 CLASS:         Female Woolly Beast
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     High (220 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

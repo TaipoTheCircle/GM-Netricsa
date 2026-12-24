@@ -1,10 +1,10 @@
 LARGE SANDBAR SHARK FROM ELSWEYR
 
 
-CLASS:         Shark
+CLASS:         Large Sandbar Shark
 METABOLISM:    Biological
 PERCEPTION:    Aquatic fauna
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

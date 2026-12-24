@@ -4,7 +4,7 @@ DEMON FROM OBLIVION
 CLASS:         Demon
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~4.4 m (height)
+SIZE:          ~14.4 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

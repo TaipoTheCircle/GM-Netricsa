@@ -4,7 +4,7 @@ BROWN CAIMAN FROM NIRN
 CLASS:         Brown Caiman
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.3 m (height)
+SIZE:          ~1.0 ft (height)
 ENDURANCE:     Low (26 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

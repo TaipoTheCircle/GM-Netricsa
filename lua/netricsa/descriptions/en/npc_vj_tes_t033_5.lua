@@ -1,10 +1,10 @@
 GRUMMITE MAGUS WARRIOR FROM THE SHIVERING ISLES
 
 
-CLASS:         Grummite
+CLASS:         Grummite Magus Warrior
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     High (160 HP)
 HOSTILITY:     High
 WEAPONS:       Maces, blades, staff, fire magic, frost magic, lightning, destruction magic, health absorption, health drain, silence, slowing magic

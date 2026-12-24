@@ -1,10 +1,10 @@
 MERCHANT ELEPHANT FROM ELSWEYR
 
 
-CLASS:         Elephant
+CLASS:         Merchant Elephant
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~4.3 m (height)
+SIZE:          ~14.1 ft (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

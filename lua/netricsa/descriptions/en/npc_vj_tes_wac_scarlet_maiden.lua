@@ -4,7 +4,7 @@ SCARLET MAIDEN FROM NIRN
 CLASS:         Scarlet Maiden
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Very low (22 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

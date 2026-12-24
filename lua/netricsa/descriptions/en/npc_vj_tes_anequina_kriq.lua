@@ -1,10 +1,10 @@
 KRIQ FROM ELSWEYR
 
 
-CLASS:         Alfiq
+CLASS:         Kriq
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.0 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Medium (90 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

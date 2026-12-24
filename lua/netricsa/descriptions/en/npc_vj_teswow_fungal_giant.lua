@@ -1,10 +1,10 @@
 FUNGAL GIANT (BOSS)
 
 
-CLASS:         Fungal Giant
+CLASS:         Fungal Giant (Boss)
 METABOLISM:    Plant-based
 PERCEPTION:    Mobile vegetation
-SIZE:          ~4.3 m (height)
+SIZE:          ~14.1 ft (height)
 ENDURANCE:     Extreme (2000 HP)
 HOSTILITY:     High
 WEAPONS:       Heavy strikes

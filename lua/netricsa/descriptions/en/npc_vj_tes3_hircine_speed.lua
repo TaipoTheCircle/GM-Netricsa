@@ -1,10 +1,10 @@
 ASPECT OF SPEED (HIRCINE) FROM OBLIVION
 
 
-CLASS:         Aspect of Hircine
+CLASS:         Aspect of Speed (Hircine)
 METABOLISM:    Divine energy
 PERCEPTION:    Powerful manifestation
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Extreme (1850 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs

@@ -4,7 +4,7 @@ RABBIT FROM NIRN
 CLASS:         Rabbit
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.6–0.6 m (height)
+SIZE:          ~2.0–2.0 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

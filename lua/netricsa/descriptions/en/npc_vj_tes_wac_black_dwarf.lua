@@ -4,7 +4,7 @@ BLACK DWARF FROM NIRN
 CLASS:         Black Dwarf
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

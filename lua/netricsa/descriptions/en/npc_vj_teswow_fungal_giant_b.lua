@@ -1,10 +1,10 @@
 GREEN GIANT
 
 
-CLASS:         Fungal Giant
+CLASS:         Green Giant
 METABOLISM:    Plant-based
 PERCEPTION:    Mobile vegetation
-SIZE:          ~4.1 m (height)
+SIZE:          ~13.5 ft (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Heavy strikes

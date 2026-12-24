@@ -1,10 +1,10 @@
 MAN-EATING LIONESS FROM ELSWEYR
 
 
-CLASS:         Lion
+CLASS:         Man-Eating Lioness
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Very high (420 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

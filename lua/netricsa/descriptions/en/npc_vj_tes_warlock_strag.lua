@@ -1,10 +1,10 @@
 STRAG
 
 
-CLASS:         Guardian
+CLASS:         Strag
 METABOLISM:    Artificial / magical
 PERCEPTION:    Animated construct
-SIZE:          ~3–3.6 m (height)
+SIZE:          ~9.8–11.8 ft (height)
 ENDURANCE:     Moderate (20–150 HP)
 HOSTILITY:     Variable
 WEAPONS:       Arm strikes, destruction magic

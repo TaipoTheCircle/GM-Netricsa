@@ -4,7 +4,7 @@ SMILODON FROM NIRN
 CLASS:         Smilodon
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

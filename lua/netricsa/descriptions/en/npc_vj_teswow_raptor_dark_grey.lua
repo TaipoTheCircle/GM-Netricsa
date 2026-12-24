@@ -1,10 +1,10 @@
 GRAY RAPTOR FROM AZEROTH
 
 
-CLASS:         Raptor
+CLASS:         Gray Raptor
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Moderate (80 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Fangs, claws

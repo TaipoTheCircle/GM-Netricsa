@@ -4,7 +4,7 @@ MARID ADEPT FROM OBLIVION
 CLASS:         Marid Adept
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Medium (150 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

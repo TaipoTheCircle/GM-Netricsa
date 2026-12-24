@@ -4,7 +4,7 @@ GHOST HOUND FROM NIRN
 CLASS:         Ghost Hound
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Moderate (120 HP)
 HOSTILITY:     High
 WEAPONS:       Spectral fangs

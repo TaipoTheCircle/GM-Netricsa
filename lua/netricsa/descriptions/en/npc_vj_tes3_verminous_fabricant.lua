@@ -1,10 +1,10 @@
 VERMINOUS FABRICANT FROM NIRN
 
 
-CLASS:         Fabricant
+CLASS:         Verminous Fabricant
 METABOLISM:    Biomechanical
 PERCEPTION:    Artificial organism
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Mechanical limbs

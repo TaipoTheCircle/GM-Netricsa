@@ -1,10 +1,10 @@
 GOSHA THE GOBLIN FROM THE FAIRY TALE
 
 
-CLASS:         Goblin
+CLASS:         Gosha the Goblin
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Simple weapons

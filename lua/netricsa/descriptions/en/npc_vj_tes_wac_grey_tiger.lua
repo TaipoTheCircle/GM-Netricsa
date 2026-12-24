@@ -4,7 +4,7 @@ GREY TIGER FROM NIRN
 CLASS:         Grey Tiger
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Medium (150 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

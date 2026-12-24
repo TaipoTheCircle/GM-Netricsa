@@ -4,7 +4,7 @@ BAT FROM THE FAIRY TALE
 CLASS:         Bat
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna, aerial movement
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Bite

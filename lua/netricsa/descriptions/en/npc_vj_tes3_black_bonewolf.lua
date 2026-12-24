@@ -1,10 +1,10 @@
 BLACK BONEWOLF FROM NIRN
 
 
-CLASS:         Bonewolf
+CLASS:         Black Bonewolf
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Moderate (140 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal jaws

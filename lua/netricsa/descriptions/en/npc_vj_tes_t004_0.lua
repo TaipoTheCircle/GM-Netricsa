@@ -1,10 +1,10 @@
 ASPECT OF STRENGTH (HIRCINE) FROM OBLIVION
 
 
-CLASS:         Aspect of Hircine
+CLASS:         Aspect of Strength (Hircine)
 METABOLISM:    Divine energy
 PERCEPTION:    Powerful manifestation
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     Extreme (2000 HP)
 HOSTILITY:     High
 WEAPONS:       Powerful claws

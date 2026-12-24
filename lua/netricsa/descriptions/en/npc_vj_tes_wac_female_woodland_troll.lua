@@ -4,7 +4,7 @@ FEMALE WOODLAND TROLL FROM NIRN
 CLASS:         Female Woodland Troll
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Medium (80 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

@@ -16,5 +16,5 @@ NOTES:
 
 - Role: anti-materiel / long-range sniper - disable equipment, destroy sensitive targets and engage personnel at extended ranges. 
 - Fitted with a heavy muzzle brake and bipod; folding stock options improve transportability. 
-- Effective engagement range is around 1,500 m (varies with ammunition, sighting and environment); armour-piercing and specialized .50 rounds are commonly used. 
+- Effective engagement range is around 4.921 ft (varies with ammunition, sighting and environment); armour-piercing and specialized .50 rounds are commonly used. 
 - Considerable mass and length require support (bipod/tripod or team-carried deployment); not suited for agile, close-quarters roles. 

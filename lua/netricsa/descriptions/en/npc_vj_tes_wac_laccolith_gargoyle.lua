@@ -4,7 +4,7 @@ LACCOLITH GARGOYLE FROM NIRN
 CLASS:         Laccolith Gargoyle
 METABOLISM:    Magical / stone
 PERCEPTION:    Animated construct
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

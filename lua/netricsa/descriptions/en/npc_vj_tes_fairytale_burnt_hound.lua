@@ -1,10 +1,10 @@
 BURNT HOUND FROM THE FAIRY TALE
 
 
-CLASS:         Hound
+CLASS:         Burnt Hound
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs

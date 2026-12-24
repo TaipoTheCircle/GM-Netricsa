@@ -1,10 +1,10 @@
 LUNATIC SKELETON FROM AXIS
 
 
-CLASS:         Skeleton
+CLASS:         Lunatic Skeleton
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal hands, sword

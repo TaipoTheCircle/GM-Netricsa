@@ -4,7 +4,7 @@ RAVEN FROM NIRN
 CLASS:         Raven
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna, aerial movement
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

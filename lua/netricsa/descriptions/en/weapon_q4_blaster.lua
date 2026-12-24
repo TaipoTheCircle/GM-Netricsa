@@ -11,6 +11,6 @@ The Blaster is the standard-issue energy pistol given to every Marine It fires s
 
 NOTES:
 
-- Charged shot deals much higher damage (around 50), but requires time to charge. 
+- A charged shot inflicts much greater damage but takes time to prepare. 
 - Does not use ammunition nor require reloading - infinite energy. 
 - Integrated flashlight helps in dark sections without switching weapons.

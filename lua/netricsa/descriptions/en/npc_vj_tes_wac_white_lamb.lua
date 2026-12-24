@@ -4,7 +4,7 @@ WHITE LAMB FROM NIRN
 CLASS:         White Lamb
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

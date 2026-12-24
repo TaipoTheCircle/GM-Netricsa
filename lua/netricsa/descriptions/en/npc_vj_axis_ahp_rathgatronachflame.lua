@@ -4,7 +4,7 @@ FLAME ATRONACH FROM AXIS
 CLASS:         Flame Atronach
 METABOLISM:    Elemental energy
 PERCEPTION:    Elemental entity
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Moderate (90 HP)
 HOSTILITY:     High
 WEAPONS:       Flame, fire magic

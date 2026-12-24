@@ -4,7 +4,7 @@ DREUGH FROM NIRN
 CLASS:         Dreugh
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature, aquatic movement
-SIZE:          ~2.9 m (height)
+SIZE:          ~9.5 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers

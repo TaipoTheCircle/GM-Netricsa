@@ -1,10 +1,10 @@
 RAGASHA FOOTSOLDIER FROM ELSWEYR
 
 
-CLASS:         Ragasha
+CLASS:         Ragasha Footsoldier
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Medium (75 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

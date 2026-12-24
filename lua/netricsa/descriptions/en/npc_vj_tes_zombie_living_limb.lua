@@ -4,7 +4,7 @@ REANIMATED LIMB FROM NIRN
 CLASS:         Reanimated Limb
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~0.3 m (height)
+SIZE:          ~1.0 ft (height)
 ENDURANCE:     Very low (1 HP
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

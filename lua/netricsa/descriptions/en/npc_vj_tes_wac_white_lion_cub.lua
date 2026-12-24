@@ -4,7 +4,7 @@ WHITE LION CUB FROM NIRN
 CLASS:         White Lion Cub
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

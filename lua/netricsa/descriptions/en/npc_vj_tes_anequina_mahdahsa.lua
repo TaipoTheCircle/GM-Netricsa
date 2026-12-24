@@ -1,10 +1,10 @@
 MAHDAHSA FROM ELSWEYR
 
 
-CLASS:         Spider
+CLASS:         Mahdahsa
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Very high (400 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, Touch magic

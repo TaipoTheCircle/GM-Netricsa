@@ -12,6 +12,6 @@ The M67 is the standard U.S. "baseball" fragmentation grenade introduced in the 
 
 NOTES:
 
-- Lethal radius commonly quoted ~5 m; casualty/effective radius ~15 m; small fragments can be projected hundreds of meters in rare cases.
-- Average throw distance ≈30-35 m; be cautious with throw arcs in confined spaces to avoid friendly/self injury.
+- Lethal radius commonly quoted ~16.4 ft; casualty/effective radius ~49 ft; small fragments can be projected hundreds of meters in rare cases.
+- Average throw distance ≈98-115 ft; be cautious with throw arcs in confined spaces to avoid friendly/self injury.
 - Classified as an anti-personnel/area-effect munition - effective for clearing cover and suppressing infantry.

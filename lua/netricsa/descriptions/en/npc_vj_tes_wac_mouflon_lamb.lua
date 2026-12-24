@@ -4,7 +4,7 @@ MOUFLON LAMB FROM NIRN
 CLASS:         Mouflon Lamb
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -1,10 +1,10 @@
 UNUSUAL KHAJIIT SKELETON FROM AXIS
 
 
-CLASS:         Skeleton
+CLASS:         Unusual Khajiit Skeleton
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal hands, sword

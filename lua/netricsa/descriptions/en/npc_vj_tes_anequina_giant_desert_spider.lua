@@ -1,10 +1,10 @@
 GIANT DESERT SPIDER FROM ELSWEYR
 
 
-CLASS:         Spider
+CLASS:         Giant Desert Spider
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.3–0.4 m (height)
+SIZE:          ~1.0–1.3 ft (height)
 ENDURANCE:     High (75–250 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, Touch magic

@@ -1,10 +1,10 @@
 SHADOWMERE FROM NIRN
 
 
-CLASS:         Horse
+CLASS:         Shadowmere
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Hooves

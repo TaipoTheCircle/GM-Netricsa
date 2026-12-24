@@ -1,10 +1,10 @@
 SNOW WOLF FROM NIRN
 
 
-CLASS:         Wolf
+CLASS:         Snow Wolf
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, frost magic

@@ -4,7 +4,7 @@ WHITE GIANTESS MATRON FROM NIRN
 CLASS:         White Giantess Matron
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Low (26 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

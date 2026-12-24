@@ -4,7 +4,7 @@ KWAMA QUEEN FROM NIRN
 CLASS:         Kwama Queen
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~2.4 m (height)
+SIZE:          ~7.9 ft (height)
 ENDURANCE:     Low (68 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Defensive strikes

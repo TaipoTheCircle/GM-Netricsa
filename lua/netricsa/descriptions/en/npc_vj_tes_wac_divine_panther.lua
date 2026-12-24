@@ -4,7 +4,7 @@ DIVINE PANTHER FROM NIRN
 CLASS:         Divine Panther
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Very high (450 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

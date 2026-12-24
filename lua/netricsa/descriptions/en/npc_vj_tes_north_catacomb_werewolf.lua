@@ -1,10 +1,10 @@
 CATACOMB WEREWOLF FROM NIRN
 
 
-CLASS:         Werewolf
+CLASS:         Catacomb Werewolf
 METABOLISM:    Bestial
 PERCEPTION:    Terrestrial creature
-SIZE:          ~1.6–2.4 m (height)
+SIZE:          ~5.2–7.9 ft (height)
 ENDURANCE:     Extreme (2000 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs

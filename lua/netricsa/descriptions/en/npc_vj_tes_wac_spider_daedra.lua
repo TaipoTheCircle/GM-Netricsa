@@ -4,7 +4,7 @@ SPIDER DAEDRA FROM OBLIVION
 CLASS:         Spider Daedra
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Medium (100 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

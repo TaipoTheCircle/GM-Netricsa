@@ -1,10 +1,10 @@
 GOLDEN HOMUNCULUS FROM THE FAIRY TALE
 
 
-CLASS:         Homunculus
+CLASS:         Golden Homunculus
 METABOLISM:    Magical
 PERCEPTION:    Unusual magical creature, aerial movement
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Low (31 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, magic, destruction magic, silence, weakening magic

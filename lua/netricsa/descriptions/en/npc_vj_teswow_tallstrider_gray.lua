@@ -1,10 +1,10 @@
 GRAY TALLSTRIDER FROM AZEROTH
 
 
-CLASS:         Tallstrider
+CLASS:         Gray Tallstrider
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Beak, legs

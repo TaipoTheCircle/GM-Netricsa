@@ -4,7 +4,7 @@ SICKLY SCARLET SCAMP OF DISCORD FROM OBLIVION
 CLASS:         Sickly Scarlet Scamp of Discord
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

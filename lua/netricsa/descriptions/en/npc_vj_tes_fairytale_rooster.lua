@@ -4,7 +4,7 @@ ROOSTER FROM THE FAIRY TALE
 CLASS:         Rooster
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     High
 WEAPONS:       Beak, pecking

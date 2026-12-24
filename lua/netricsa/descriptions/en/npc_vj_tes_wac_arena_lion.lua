@@ -4,7 +4,7 @@ ARENA LION FROM NIRN
 CLASS:         Arena Lion
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Medium (90 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

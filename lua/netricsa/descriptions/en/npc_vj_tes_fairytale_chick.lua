@@ -1,10 +1,10 @@
 CHICK FROM THE FAIRY TALE
 
 
-CLASS:         Chicken
+CLASS:         Chick
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -1,10 +1,10 @@
 WHITE MURLOC DRUID FROM AZEROTH
 
 
-CLASS:         Murloc
+CLASS:         White Murloc Druid
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Claws

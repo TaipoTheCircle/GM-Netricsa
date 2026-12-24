@@ -4,7 +4,7 @@ SILVA FROM NIRN
 CLASS:         Silva
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

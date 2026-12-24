@@ -4,7 +4,7 @@ ELK CUB FROM NIRN
 CLASS:         Elk Cub
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Low (35 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

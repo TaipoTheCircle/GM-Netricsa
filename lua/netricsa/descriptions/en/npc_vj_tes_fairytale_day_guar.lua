@@ -1,10 +1,10 @@
 DAY GUAR FROM THE FAIRY TALE
 
 
-CLASS:         Guar
+CLASS:         Day Guar
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Low (32 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

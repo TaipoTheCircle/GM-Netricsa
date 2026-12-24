@@ -4,7 +4,7 @@ COUGAR FROM THE FAIRY TALE
 CLASS:         Cougar
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Very high (560 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Claws, fangs

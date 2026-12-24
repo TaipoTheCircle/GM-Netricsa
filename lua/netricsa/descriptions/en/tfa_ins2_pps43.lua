@@ -12,7 +12,7 @@ The PPS-43, a submachine gun designed by Alexey Sudayev, was a Soviet weapon use
 
 The PPS's design is characterized by its simplicity and extensive use of stamped parts, welded and riveted together. The weapon operates via a blowback action, and fires in automatic mode only. At the same time, thanks to its relatively low rate of fire, the PPS is easily controlled in short bursts.
 
-The PPS-43 features a folding metal stock and a box magazine. Its effective range is approximately 100-200 meters, and short bursts of 2-5 rounds are considered the most effective.
+The PPS-43 features a folding metal stock and a box magazine. Its effective range is approximately 328-656 ft, and short bursts of 2-5 rounds are considered the most effective.
 
 NOTES:
 

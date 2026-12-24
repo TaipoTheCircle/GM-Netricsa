@@ -1,10 +1,10 @@
 UNDEAD BLADE FROM NIRN
 
 
-CLASS:         Skeleton
+CLASS:         Undead Blade
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Low (28 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal hands, sword

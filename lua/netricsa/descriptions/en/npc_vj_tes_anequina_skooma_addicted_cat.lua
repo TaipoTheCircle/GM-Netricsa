@@ -1,10 +1,10 @@
 SKOOMA-ADDICTED CAT FROM ELSWEYR
 
 
-CLASS:         Feline
+CLASS:         Skooma-Addicted Cat
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Medium (90 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

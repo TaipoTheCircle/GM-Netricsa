@@ -1,10 +1,10 @@
 ROYAL PAHMAR FROM ELSWEYR
 
 
-CLASS:         Pahmar
+CLASS:         Royal Pahmar
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks

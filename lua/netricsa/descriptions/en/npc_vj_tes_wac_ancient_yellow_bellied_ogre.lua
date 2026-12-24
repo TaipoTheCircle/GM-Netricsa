@@ -4,7 +4,7 @@ ANCIENT YELLOW-BELLIED OGRE FROM NIRN
 CLASS:         Ancient Yellow-bellied Ogre
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~3.2 m (height)
+SIZE:          ~10.5 ft (height)
 ENDURANCE:     Low (26 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

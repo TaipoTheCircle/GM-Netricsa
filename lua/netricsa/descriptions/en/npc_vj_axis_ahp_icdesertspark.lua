@@ -1,10 +1,10 @@
 SPARK FROM AXIS
 
 
-CLASS:         Will-o-the-Wisp
+CLASS:         Spark
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity, aerial movement
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Moderate (120 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Magical draining, health absorption, fatigue absorption

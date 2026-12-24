@@ -4,7 +4,7 @@ HOUND FROM NIRN
 CLASS:         Hound
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Medium (120 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

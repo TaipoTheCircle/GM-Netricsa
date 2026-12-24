@@ -4,7 +4,7 @@ CORPRUS STALKER FROM NIRN
 CLASS:         Corprus Stalker
 METABOLISM:    Corprus-altered
 PERCEPTION:    Disease-altered organism
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     High (160 HP)
 HOSTILITY:     High
 WEAPONS:       Deformed limbs

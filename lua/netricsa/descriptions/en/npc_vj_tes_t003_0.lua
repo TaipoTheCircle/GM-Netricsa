@@ -1,10 +1,10 @@
 KARSTAAG FROM NIRN
 
 
-CLASS:         Frost Giant
+CLASS:         Karstaag
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~4.1 m (height)
+SIZE:          ~13.5 ft (height)
 ENDURANCE:     Very high (800 HP)
 HOSTILITY:     High
 WEAPONS:       Fists, lightning

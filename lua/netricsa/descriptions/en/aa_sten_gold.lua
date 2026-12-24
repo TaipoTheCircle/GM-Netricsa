@@ -16,6 +16,6 @@ NOTES:
 
 - Capable of single-shot and automatic fire. - Effective primarily at close and medium ranges.
 - Simple design facilitates maintenance and production.
-- Effective range of approximately 100 meters.
+- Effective range of approximately 328 ft.
 - Primitive sights and poor balance limit accuracy.
 - Overloading the magazine can cause delays when firing.

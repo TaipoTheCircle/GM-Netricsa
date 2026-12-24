@@ -1,10 +1,10 @@
 YELLOWFIN TUNA FROM ELSWEYR
 
 
-CLASS:         Fish
+CLASS:         Yellowfin Tuna
 METABOLISM:    Biological
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Very low (13 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

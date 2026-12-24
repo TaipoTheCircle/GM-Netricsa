@@ -15,5 +15,5 @@ NOTES:
 
 - Effective against infantry and lightly armored targets.
 - Fed by a machine gun belt.
-- Effective firing range reaches up to 1,100 meters.
+- Effective firing range reaches up to 3.609 ft.
 - Used by American forces during the Vietnam War.

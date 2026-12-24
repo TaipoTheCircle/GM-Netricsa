@@ -4,7 +4,7 @@ INFECTED OGRE FROM NIRN
 CLASS:         Infected Ogre
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Very low (18 HP
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

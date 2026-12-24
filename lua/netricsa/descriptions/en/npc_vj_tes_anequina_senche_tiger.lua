@@ -4,7 +4,7 @@ SENCHE TIGER FROM ELSWEYR
 CLASS:         Senche Tiger
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     Very high (400 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

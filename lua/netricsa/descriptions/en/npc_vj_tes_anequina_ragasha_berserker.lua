@@ -1,10 +1,10 @@
 RAGASHA BERSERKER FROM ELSWEYR
 
 
-CLASS:         Ragasha
+CLASS:         Ragasha Berserker
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     High (170 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

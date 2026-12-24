@@ -4,7 +4,7 @@ TYRANNOSAURUS FROM AZEROTH
 CLASS:         Tyrannosaurus
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.5–4.3 m (height)
+SIZE:          ~11.5–14.1 ft (height)
 ENDURANCE:     Very high (500–800 HP)
 HOSTILITY:     High
 WEAPONS:       Jaws

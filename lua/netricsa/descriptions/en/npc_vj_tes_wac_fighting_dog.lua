@@ -4,7 +4,7 @@ FIGHTING DOG FROM NIRN
 CLASS:         Fighting Dog
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.0 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

@@ -1,10 +1,10 @@
 HEADLESS ORC ZOMBIE FROM ELSWEYR
 
 
-CLASS:         Orc Zombie
+CLASS:         Headless Orc Zombie
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     High (175 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

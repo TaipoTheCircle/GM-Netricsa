@@ -4,7 +4,7 @@ YEBRA CUB FROM NIRN
 CLASS:         Yebra Cub
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

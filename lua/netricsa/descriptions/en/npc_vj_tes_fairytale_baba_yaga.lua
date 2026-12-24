@@ -1,10 +1,10 @@
 BABA YAGA FROM THE FAIRY TALE
 
 
-CLASS:         Goblin
+CLASS:         Baba Yaga
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Simple weapons, lightning

@@ -1,10 +1,10 @@
 BLACK DURZOG FROM ELSWEYR
 
 
-CLASS:         Durzog
+CLASS:         Black Durzog
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2–1.7 m (height)
+SIZE:          ~3.9–5.6 ft (height)
 ENDURANCE:     Medium (20–130 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

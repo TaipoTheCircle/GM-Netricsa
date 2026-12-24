@@ -4,7 +4,7 @@ WOLF FROM NIRN
 CLASS:         Wolf
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs

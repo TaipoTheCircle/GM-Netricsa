@@ -1,10 +1,10 @@
 GRUMMITE MAGUS TORMENTOR FROM THE SHIVERING ISLES
 
 
-CLASS:         Grummite
+CLASS:         Grummite Magus Tormentor
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (270 HP)
 HOSTILITY:     High
 WEAPONS:       Maces, blades, staff, fire magic, frost magic, lightning, destruction magic, health absorption, health drain, silence, slowing magic

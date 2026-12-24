@@ -1,10 +1,10 @@
 S'GIIQ FROM ELSWEYR
 
 
-CLASS:         Alfiq
+CLASS:         S'Giiq
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Medium (90 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

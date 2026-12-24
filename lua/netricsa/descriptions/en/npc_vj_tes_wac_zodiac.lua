@@ -4,7 +4,7 @@ ZODIAC FROM NIRN
 CLASS:         Zodiac
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

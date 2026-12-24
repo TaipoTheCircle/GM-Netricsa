@@ -1,10 +1,10 @@
 BLOOD GHOUL FROM THE FAIRY TALE
 
 
-CLASS:         Ghoul
+CLASS:         Blood Ghoul
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Low (36 HP)
 HOSTILITY:     High
 WEAPONS:       Claws

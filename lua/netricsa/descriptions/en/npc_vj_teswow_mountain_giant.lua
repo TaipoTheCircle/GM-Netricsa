@@ -4,7 +4,7 @@ EARTH GOLEM
 CLASS:         Earth Golem
 METABOLISM:    Mechanical / magical
 PERCEPTION:    Construct
-SIZE:          ~8 m (height)
+SIZE:          ~26.2 ft (height)
 ENDURANCE:     Extreme (2000 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Stone fists

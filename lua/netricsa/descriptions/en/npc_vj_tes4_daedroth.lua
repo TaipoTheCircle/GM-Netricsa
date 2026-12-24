@@ -4,7 +4,7 @@ DAEDROTH FROM OBLIVION
 CLASS:         Daedroth
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.6 m (height)
+SIZE:          ~8.5 ft (height)
 ENDURANCE:     High (280 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws, fire magic

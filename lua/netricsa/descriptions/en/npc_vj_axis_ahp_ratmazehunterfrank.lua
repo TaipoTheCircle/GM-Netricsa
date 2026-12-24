@@ -1,10 +1,10 @@
 FRANK FROM AXIS
 
 
-CLASS:         Rat
+CLASS:         Frank
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Moderate (145 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Incisors

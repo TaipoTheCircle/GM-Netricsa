@@ -1,10 +1,10 @@
 SPOREBLOOM SPAWN FROM ELSWEYR
 
 
-CLASS:         Feline
+CLASS:         Sporebloom Spawn
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.7–1.5 m (height)
+SIZE:          ~2.3–4.9 ft (height)
 ENDURANCE:     High (13–160 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

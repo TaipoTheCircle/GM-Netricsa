@@ -4,7 +4,7 @@ EGG
 CLASS:         Egg
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -4,7 +4,7 @@ GULL FROM NIRN
 CLASS:         Gull
 METABOLISM:    Organic
 PERCEPTION:    Aerial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Very low (5 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

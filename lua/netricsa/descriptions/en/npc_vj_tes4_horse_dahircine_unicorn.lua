@@ -4,7 +4,7 @@ UNICORN FROM NIRN
 CLASS:         Unicorn
 METABOLISM:    Magical
 PERCEPTION:    Unusual magical creature
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Horn, hooves

@@ -4,7 +4,7 @@ BLACK WIDOW SPIDERLING FROM NIRN
 CLASS:         Black Widow Spiderling
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.4 m (height)
+SIZE:          ~1.3 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

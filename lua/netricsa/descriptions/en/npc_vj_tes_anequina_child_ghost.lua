@@ -1,10 +1,10 @@
 CHILD GHOST FROM ELSWEYR
 
 
-CLASS:         Ghost
+CLASS:         Child Ghost
 METABOLISM:    Necromantic
 PERCEPTION:    Magical entity
-SIZE:          ~0.4 m (height)
+SIZE:          ~1.3 ft (height)
 ENDURANCE:     Very low (18 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Ranged magic, Touch magic

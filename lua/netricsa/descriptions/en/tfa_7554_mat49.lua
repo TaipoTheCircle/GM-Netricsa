@@ -16,7 +16,7 @@ NOTES:
 - Adopted by the French Army in 1949.
 - Over 700,000 units produced.
 - Magazines available in 20- or 32-round capacities.
-- Effective firing range is approximately 100 meters.
+- Effective firing range is approximately 328 ft.
 - Weight (without magazine) is approximately 3.5 kg.
 - There was a police variant of the MAT-49/54 featuring an extended barrel and a wooden stock.
 - During the Vietnam War, North Vietnamese units modified captured MAT-49s to chamber the 7.62x25mm TT cartridge.

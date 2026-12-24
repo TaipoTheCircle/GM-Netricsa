@@ -1,10 +1,10 @@
 RIDING ZEBRA FROM ELSWEYR
 
 
-CLASS:         Horse
+CLASS:         Riding Zebra
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

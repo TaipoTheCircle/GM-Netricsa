@@ -1,10 +1,10 @@
 GIANT SCALON FROM THE SHIVERING ISLES
 
 
-CLASS:         Scalon
+CLASS:         Giant Scalon
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~2.4 m (height)
+SIZE:          ~7.9 ft (height)
 ENDURANCE:     High (320 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws

@@ -4,7 +4,7 @@ SCARLET SCAMP OF DISCORD FROM OBLIVION
 CLASS:         Scarlet Scamp of Discord
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Very low (11 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

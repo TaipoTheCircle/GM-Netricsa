@@ -4,7 +4,7 @@ INFECTED DOG FROM NIRN
 CLASS:         Infected Dog
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Very low (5 HP
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

@@ -1,10 +1,10 @@
 NORTH WIND SPIRIT FROM ELSWEYR
 
 
-CLASS:         Wind Spirit
+CLASS:         North Wind Spirit
 METABOLISM:    Magical
 PERCEPTION:    Magical entity
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Very high (600 HP)
 HOSTILITY:     High
 WEAPONS:       Ranged magic, Touch magic

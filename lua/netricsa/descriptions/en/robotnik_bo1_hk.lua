@@ -16,4 +16,4 @@ NOTES:
 - Effective against infantry and lightly armored targets.
 - Based on the design of the G3 rifle.
 - Supports both belt and magazine feed systems.
-- Effective firing range reaches up to 1,200 meters.
+- Effective firing range reaches up to 3.937 ft.

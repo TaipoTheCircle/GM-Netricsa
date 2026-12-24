@@ -4,7 +4,7 @@ MOOSE FROM NIRN
 CLASS:         Moose
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1–3.0 m (height)
+SIZE:          ~6.9–9.8 ft (height)
 ENDURANCE:     Low (50–65 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -4,7 +4,7 @@ INFECTED SLAUGHTERFISH FROM NIRN
 CLASS:         Infected Slaughterfish
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Very low (2 HP
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

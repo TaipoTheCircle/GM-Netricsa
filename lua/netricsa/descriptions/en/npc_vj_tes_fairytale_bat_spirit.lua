@@ -1,10 +1,10 @@
 BAT SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Bat (Spirit)
+CLASS:         Bat Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity, aerial movement
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Bite

@@ -4,7 +4,7 @@ FEMALE GERENUK FROM NIRN
 CLASS:         Female Gerenuk
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

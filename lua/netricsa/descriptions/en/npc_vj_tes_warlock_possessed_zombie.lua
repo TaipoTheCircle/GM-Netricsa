@@ -1,10 +1,10 @@
 POSSESSED ZOMBIE FROM NIRN
 
 
-CLASS:         Zombie
+CLASS:         Possessed Zombie
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~0.8–1.7 m (height)
+SIZE:          ~2.6–5.6 ft (height)
 ENDURANCE:     Moderate (24–100 HP)
 HOSTILITY:     Variable
 WEAPONS:       Hands, bites

@@ -4,7 +4,7 @@ POSSESSED GOBLIN
 CLASS:         Possessed Goblin
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~0.9–1.7 m (height)
+SIZE:          ~3.0–5.6 ft (height)
 ENDURANCE:     Extreme (10–1000 HP)
 HOSTILITY:     Variable
 WEAPONS:       Strikes, weapons

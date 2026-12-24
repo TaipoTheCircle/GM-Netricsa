@@ -1,10 +1,10 @@
 SKELETON PIRATE CAPTAIN FROM AXIS
 
 
-CLASS:         Skeleton
+CLASS:         Skeleton Pirate Captain
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal hands, sword

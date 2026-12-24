@@ -1,10 +1,10 @@
 PACK ELEPHANT FROM ELSWEYR
 
 
-CLASS:         Elephant
+CLASS:         Pack Elephant
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.7–4.3 m (height)
+SIZE:          ~12.1–14.1 ft (height)
 ENDURANCE:     Very high (400–500 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

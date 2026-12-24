@@ -1,10 +1,10 @@
 NIRR FROM ELSWEYR
 
 
-CLASS:         Alfiq
+CLASS:         Nirr
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Medium (90 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

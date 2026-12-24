@@ -4,7 +4,7 @@ GHOUL MASTER FROM NIRN
 CLASS:         Ghoul Master
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.8 m (height)
+SIZE:          ~9.2 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

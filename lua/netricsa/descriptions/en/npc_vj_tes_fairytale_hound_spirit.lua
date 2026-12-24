@@ -1,10 +1,10 @@
 HOUND SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Hound
+CLASS:         Hound Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs

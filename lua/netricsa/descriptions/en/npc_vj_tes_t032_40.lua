@@ -1,10 +1,10 @@
 GOBLIN SHAMAN (ROCK BITER) FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Shaman (Rock Biter)
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Very low (11 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, staff, frost magic, lightning, paralysis

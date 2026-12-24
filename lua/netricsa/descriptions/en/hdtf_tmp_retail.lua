@@ -14,5 +14,5 @@ A compact Austrian machine-pistol designed by Friedrich Aigner and produced by S
 NOTES:
 
 - Very high cyclic rate favors short controlled bursts rather than sustained full auto.
-- Effective engagement range ~100 m; a stock and optics noticeably improve practical accuracy.
+- Effective engagement range ~328 ft; a stock and optics noticeably improve practical accuracy.
 - Lightweight, ergonomic platform that served as a foundation for later compact SMG designs.

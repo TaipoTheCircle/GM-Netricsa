@@ -1,10 +1,10 @@
 YOUNG GNARL FROM THE SHIVERING ISLES
 
 
-CLASS:         Gnarl
+CLASS:         Young Gnarl
 METABOLISM:    Plant-based
 PERCEPTION:    Mobile vegetation
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Moderate (90 HP)
 HOSTILITY:     High
 WEAPONS:       Wooden claws, destruction magic, silence

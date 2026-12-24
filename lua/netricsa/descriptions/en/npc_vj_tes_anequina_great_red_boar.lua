@@ -1,10 +1,10 @@
 GREAT RED BOAR FROM ELSWEYR
 
 
-CLASS:         Boar
+CLASS:         Great Red Boar
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     High (240 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

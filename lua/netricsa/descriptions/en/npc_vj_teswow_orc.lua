@@ -1,10 +1,10 @@
 ORC FROM DRAENOR
 
 
-CLASS:         Orc
+CLASS:         Orc from Draenor
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attack

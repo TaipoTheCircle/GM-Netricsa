@@ -1,10 +1,10 @@
 GOBLIN ARCHER FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Archer
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Bow, arrows

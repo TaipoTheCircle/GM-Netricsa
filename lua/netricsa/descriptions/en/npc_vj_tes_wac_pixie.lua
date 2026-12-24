@@ -4,7 +4,7 @@ PIXIE FROM NIRN
 CLASS:         Pixie
 METABOLISM:    Organic
 PERCEPTION:    Aerial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

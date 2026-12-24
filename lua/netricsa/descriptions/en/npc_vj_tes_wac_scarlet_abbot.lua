@@ -4,7 +4,7 @@ SCARLET ABBOT FROM NIRN
 CLASS:         Scarlet Abbot
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.8 m (height)
+SIZE:          ~9.2 ft (height)
 ENDURANCE:     Very low (16 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

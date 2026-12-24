@@ -4,7 +4,7 @@ ARMLESS HORROR FROM NIRN
 CLASS:         Armless Horror
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Very low (5 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

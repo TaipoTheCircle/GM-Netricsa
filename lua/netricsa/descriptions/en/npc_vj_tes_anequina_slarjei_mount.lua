@@ -1,10 +1,10 @@
 SLARJEI MOUNT FROM ELSWEYR
 
 
-CLASS:         Slarjei
+CLASS:         Slarjei Mount
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

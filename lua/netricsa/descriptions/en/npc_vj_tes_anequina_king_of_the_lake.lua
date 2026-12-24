@@ -1,10 +1,10 @@
 KING OF THE LAKE FROM ELSWEYR
 
 
-CLASS:         Crocodilion
+CLASS:         King of the Lake
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     Low (26 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, Self magic

@@ -1,10 +1,10 @@
 STORM ATRONACH (VVARDENFELL) FROM OBLIVION
 
 
-CLASS:         Storm Atronach
+CLASS:         Storm Atronach (Vvardenfell)
 METABOLISM:    Elemental energy
 PERCEPTION:    Elemental entity
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     High
 WEAPONS:       Stone strikes, lightning, lightning

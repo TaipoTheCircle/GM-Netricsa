@@ -4,7 +4,7 @@ INFECTED GOBLIN FROM NIRN
 CLASS:         Infected Goblin
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Very low (3 HP
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

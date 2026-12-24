@@ -4,7 +4,7 @@ MATURE WHITE LION FROM NIRN
 CLASS:         Mature White Lion
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

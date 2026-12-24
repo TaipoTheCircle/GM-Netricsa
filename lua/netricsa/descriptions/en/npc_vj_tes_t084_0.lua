@@ -4,7 +4,7 @@ KWAMA WARRIOR FROM NIRN
 CLASS:         Kwama Warrior
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     High (175 HP)
 HOSTILITY:     High
 WEAPONS:       Powerful appendages, lightning

@@ -1,10 +1,10 @@
 GATEKEEPER (2) FROM THE SHIVERING ISLES
 
 
-CLASS:         Gatekeeper
+CLASS:         Gatekeeper (2)
 METABOLISM:    Artificial / magical
 PERCEPTION:    Animated construct
-SIZE:          ~4.1 m (height)
+SIZE:          ~13.5 ft (height)
 ENDURANCE:     High (180 HP)
 HOSTILITY:     High
 WEAPONS:       Heavy strikes, destruction magic

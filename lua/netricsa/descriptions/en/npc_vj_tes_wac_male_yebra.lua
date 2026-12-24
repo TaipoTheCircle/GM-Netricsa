@@ -4,7 +4,7 @@ MALE YEBRA FROM NIRN
 CLASS:         Male Yebra
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

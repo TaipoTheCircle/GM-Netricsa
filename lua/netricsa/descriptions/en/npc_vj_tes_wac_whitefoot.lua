@@ -1,10 +1,10 @@
 WHITEFOOT FROM NIRN
 
 
-CLASS:         Horse
+CLASS:         Whitefoot
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     High (325 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -4,7 +4,7 @@ ASH VAMPIRE FROM NIRN
 CLASS:         Ash Vampire
 METABOLISM:    Corprus-altered
 PERCEPTION:    Disease-altered organism
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, magic, destruction magic, fatigue drain, weakening magic, magic weakening

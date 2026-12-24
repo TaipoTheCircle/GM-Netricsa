@@ -4,7 +4,7 @@ ASH SLAVE FROM NIRN
 CLASS:         Ash Slave
 METABOLISM:    Corprus-altered
 PERCEPTION:    Disease-altered organism
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     High
 WEAPONS:       Hands, lightning

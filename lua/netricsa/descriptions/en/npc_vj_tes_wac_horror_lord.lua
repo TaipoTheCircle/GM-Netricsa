@@ -4,7 +4,7 @@ HORROR LORD FROM NIRN
 CLASS:         Horror Lord
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~4.9 m (height)
+SIZE:          ~16.1 ft (height)
 ENDURANCE:     Very high (800 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

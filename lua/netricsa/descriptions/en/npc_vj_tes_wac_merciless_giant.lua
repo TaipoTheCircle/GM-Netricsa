@@ -4,7 +4,7 @@ MERCILESS GIANT FROM NIRN
 CLASS:         Merciless Giant
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~4.2 m (height)
+SIZE:          ~13.8 ft (height)
 ENDURANCE:     Low (45 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

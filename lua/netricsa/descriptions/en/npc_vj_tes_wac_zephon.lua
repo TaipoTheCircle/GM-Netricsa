@@ -4,7 +4,7 @@ ZEPHON FROM NIRN
 CLASS:         Zephon
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4–1.5 m (height)
+SIZE:          ~4.6–4.9 ft (height)
 ENDURANCE:     Low (45–60 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

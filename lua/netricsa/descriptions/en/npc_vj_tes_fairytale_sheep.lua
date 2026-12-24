@@ -4,7 +4,7 @@ SHEEP FROM THE FAIRY TALE
 CLASS:         Sheep
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Moderate (13–130 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

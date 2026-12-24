@@ -1,10 +1,10 @@
 CLOWNFISH FROM ELSWEYR
 
 
-CLASS:         Fish
+CLASS:         Clownfish
 METABOLISM:    Biological
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

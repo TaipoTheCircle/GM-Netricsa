@@ -4,7 +4,7 @@ IMP FROM NIRN
 CLASS:         Imp
 METABOLISM:    Magical
 PERCEPTION:    Unusual magical creature, aerial movement
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Moderate (94 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, magic, fire magic, frost magic, lightning

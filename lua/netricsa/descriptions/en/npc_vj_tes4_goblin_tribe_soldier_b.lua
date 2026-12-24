@@ -1,10 +1,10 @@
 GOBLIN BERSERKER (ROCK BITER) FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Berserker (Rock Biter)
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Very low (18 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, axe, sword

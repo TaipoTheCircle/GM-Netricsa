@@ -1,10 +1,10 @@
 XIVILAI INQUISITOR FROM OBLIVION
 
 
-CLASS:         Xivilai
+CLASS:         Xivilai Inquisitor
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

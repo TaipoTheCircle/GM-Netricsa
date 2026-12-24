@@ -1,10 +1,10 @@
 BRIDGE TROLL FROM ELSWEYR
 
 
-CLASS:         Troll
+CLASS:         Bridge Troll
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Very high (420 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

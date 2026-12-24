@@ -1,10 +1,10 @@
 SKELETON HERO SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Skeleton (Spirit)
+CLASS:         Skeleton Hero Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal hands

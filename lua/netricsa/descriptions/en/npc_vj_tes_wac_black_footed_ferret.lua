@@ -4,7 +4,7 @@ BLACK-FOOTED FERRET FROM NIRN
 CLASS:         Black-footed Ferret
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.3 m (height)
+SIZE:          ~1.0 ft (height)
 ENDURANCE:     Very low (5 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

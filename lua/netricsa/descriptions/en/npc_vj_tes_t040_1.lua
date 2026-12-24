@@ -1,10 +1,10 @@
 LAND DREUGH FROM NIRN
 
 
-CLASS:         Dreugh
+CLASS:         Land Dreugh
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (320 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers

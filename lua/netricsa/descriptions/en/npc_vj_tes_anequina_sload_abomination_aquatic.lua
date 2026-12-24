@@ -1,10 +1,10 @@
 SLOAD ABOMINATION (AQUATIC) FROM ELSWEYR
 
 
-CLASS:         Undead
+CLASS:         Sload Abomination (Aquatic)
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~0.3 m (height)
+SIZE:          ~1.0 ft (height)
 ENDURANCE:     Very low (13 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

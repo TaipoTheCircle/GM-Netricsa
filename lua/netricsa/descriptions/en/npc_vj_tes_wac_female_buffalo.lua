@@ -4,7 +4,7 @@ FEMALE BUFFALO FROM NIRN
 CLASS:         Female Buffalo
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.8 m (height)
+SIZE:          ~9.2 ft (height)
 ENDURANCE:     Very low (13 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

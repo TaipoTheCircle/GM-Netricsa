@@ -12,7 +12,7 @@ A German submachine gun from World War II, developed by Louis Schmeisser based o
 
 The weapon uses a blowback action and fires from an open bolt. The mode selector is located directly above the trigger. It is fed from a 32-round box magazine.
 
-The MP 41 received a wooden stock instead of the folding metal stock of the MP 40, making the weapon more reminiscent of a traditional rifle. The flip-up rear sight is designed for ranges of 100 and 200 meters. Serial production was carried out by C.G. Haenel, but production soon ceased after a lawsuit with Erma, the manufacturer of the MP 40. A total of approximately 26,000 units were manufactured, primarily for the Waffen-SS and police.
+The MP 41 received a wooden stock instead of the folding metal stock of the MP 40, making the weapon more reminiscent of a traditional rifle. The flip-up rear sight is designed for ranges of 100 and 656 ft. Serial production was carried out by C.G. Haenel, but production soon ceased after a lawsuit with Erma, the manufacturer of the MP 40. A total of approximately 26,000 units were manufactured, primarily for the Waffen-SS and police.
 
 NOTES:
 

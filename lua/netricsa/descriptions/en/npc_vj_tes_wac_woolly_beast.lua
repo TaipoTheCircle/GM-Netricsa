@@ -4,7 +4,7 @@ WOOLLY BEAST FROM NIRN
 CLASS:         Woolly Beast
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1–2.7 m (height)
+SIZE:          ~6.9–8.9 ft (height)
 ENDURANCE:     High (220–250 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -1,10 +1,10 @@
 RED WOLF FROM NIRN
 
 
-CLASS:         Wolf
+CLASS:         Red Wolf
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Moderate (120 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs

@@ -4,7 +4,7 @@ SNOW WEATHERED ELDER IMP FROM NIRN
 CLASS:         Snow Weathered Elder Imp
 METABOLISM:    Organic
 PERCEPTION:    Aerial fauna
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Low (35 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

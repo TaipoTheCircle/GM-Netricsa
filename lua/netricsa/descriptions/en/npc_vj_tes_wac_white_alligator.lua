@@ -4,7 +4,7 @@ WHITE ALLIGATOR FROM NIRN
 CLASS:         White Alligator
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

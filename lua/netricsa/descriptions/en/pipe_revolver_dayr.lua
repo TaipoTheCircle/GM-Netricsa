@@ -14,7 +14,7 @@ The revolver uses Homemade cartridges and is suitable for close-quarters combat.
 
 NOTES:
 
-- Effective firing range is 2 meters.
+- Effective firing range is 6.6 ft.
 - Lacks armor-piercing capabilities.
 - Durability is sufficient for 60 shots.
 - Crafting requires 2 iron pipes, 5 metal plates, 5 units of aluminum, 4 screws, 2 springs, 4 units of electrical tape or glue, and 3 units of electricity.

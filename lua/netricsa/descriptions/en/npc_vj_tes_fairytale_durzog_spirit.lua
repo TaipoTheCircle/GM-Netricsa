@@ -1,10 +1,10 @@
 DURZOG SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Durzog (Spirit)
+CLASS:         Durzog Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws

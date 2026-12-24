@@ -1,10 +1,10 @@
 FROST ATRONACH SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Frost Atronach (Spirit)
+CLASS:         Frost Atronach Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~2.7 m (height)
+SIZE:          ~8.9 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Icy fists, frost magic

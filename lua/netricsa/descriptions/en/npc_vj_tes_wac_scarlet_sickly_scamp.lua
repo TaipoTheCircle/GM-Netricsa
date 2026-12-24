@@ -4,7 +4,7 @@ SCARLET SICKLY SCAMP FROM OBLIVION
 CLASS:         Scarlet Sickly Scamp
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

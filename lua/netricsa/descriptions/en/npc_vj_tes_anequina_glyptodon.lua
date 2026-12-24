@@ -4,7 +4,7 @@ GLYPTODON FROM ELSWEYR
 CLASS:         Glyptodon
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

@@ -1,10 +1,10 @@
 SHEEPSHEAD WRASSE FROM ELSWEYR
 
 
-CLASS:         Fish
+CLASS:         Sheepshead Wrasse
 METABOLISM:    Biological
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

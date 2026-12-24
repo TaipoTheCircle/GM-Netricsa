@@ -4,7 +4,7 @@ WOOLLY BEAST CUB FROM NIRN
 CLASS:         Woolly Beast Cub
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Medium (75 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

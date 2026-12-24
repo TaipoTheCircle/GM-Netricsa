@@ -1,10 +1,10 @@
 DRAUGR LORD AESLIIP FROM NIRN
 
 
-CLASS:         Draugr
+CLASS:         Draugr Lord Aesliip
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Very high (420 HP)
 HOSTILITY:     High
 WEAPONS:       Hand strikes, frost magic

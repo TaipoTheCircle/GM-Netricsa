@@ -15,6 +15,6 @@ NOTES:
 
 - Effective against individual targets at medium to long ranges.
 - Magazine capacity is 5 or 20 rounds.
-- Muzzle velocity is approximately 868 m/s.
-- According to Russian-language technical documentation, the effective firing range reaches 600 meters.
+- Muzzle velocity is approximately 2848 ft/s.
+- According to Russian-language technical documentation, the effective firing range reaches 1969 ft.
 - Based on the design of the G3 rifle.

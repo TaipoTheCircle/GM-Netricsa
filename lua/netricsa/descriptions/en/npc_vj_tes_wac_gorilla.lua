@@ -4,7 +4,7 @@ GORILLA FROM NIRN
 CLASS:         Gorilla
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

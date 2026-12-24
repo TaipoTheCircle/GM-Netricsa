@@ -1,10 +1,10 @@
 MINOTAUR COW FROM ELSWEYR
 
 
-CLASS:         Minotaur
+CLASS:         Minotaur Cow
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~2.2–2.4 m (height)
+SIZE:          ~7.2–7.9 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, Touch magic

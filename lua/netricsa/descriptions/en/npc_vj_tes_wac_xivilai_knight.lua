@@ -1,10 +1,10 @@
 XIVILAI KNIGHT FROM OBLIVION
 
 
-CLASS:         Xivilai
+CLASS:         Xivilai Knight
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.4 m (height)
+SIZE:          ~7.9 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

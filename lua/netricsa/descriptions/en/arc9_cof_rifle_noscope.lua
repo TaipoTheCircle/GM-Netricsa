@@ -17,7 +17,7 @@ NOTES:
 - The magazine has a capacity of 10 rounds.
 - The barrel length is approximately 640 mm.
 - The overall length of the rifle is approximately 1130 mm.
-- The effective firing range reaches 500 meters.
+- The effective firing range reaches 1640 ft.
 - Equipped with iron sights, including an adjustable rear sight.
 - Features a mount for a Pattern 1907 bayonet.
 - Unlike the later No. 1 Mk. III* variant, the standard Mk. III... The III retained the magazine cutoff and the sights for long-range fire.

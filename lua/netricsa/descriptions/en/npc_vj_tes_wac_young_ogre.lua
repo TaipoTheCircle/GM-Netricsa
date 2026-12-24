@@ -4,7 +4,7 @@ YOUNG OGRE FROM NIRN
 CLASS:         Young Ogre
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

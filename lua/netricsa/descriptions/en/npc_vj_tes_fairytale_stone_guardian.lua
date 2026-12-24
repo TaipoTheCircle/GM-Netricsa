@@ -4,7 +4,7 @@ STONE GUARDIAN FROM THE FAIRY TALE
 CLASS:         Stone Guardian
 METABOLISM:    Mechanical / magical
 PERCEPTION:    Construct
-SIZE:          ~3 m (height)
+SIZE:          ~9.8 ft (height)
 ENDURANCE:     Low (55 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Stone strikes, weapon

@@ -4,7 +4,7 @@ ELK CALF FROM NIRN
 CLASS:         Elk Calf
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1–1.4 m (height)
+SIZE:          ~3.6–4.6 ft (height)
 ENDURANCE:     Low (30–40 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

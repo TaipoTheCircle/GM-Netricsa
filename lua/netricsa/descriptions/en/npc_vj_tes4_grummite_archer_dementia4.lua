@@ -1,10 +1,10 @@
 GRUMMITE TORMENTOR (2) FROM THE SHIVERING ISLES
 
 
-CLASS:         Grummite
+CLASS:         Grummite Tormentor (2)
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     High (325 HP)
 HOSTILITY:     High
 WEAPONS:       Maces, blades, mace, cleaver, dagger, bow, arrows

@@ -1,10 +1,10 @@
 GOBLIN BERSERKER (SHARP TOOTH) FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Berserker (Sharp Tooth)
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Very low (18 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, axe, sword

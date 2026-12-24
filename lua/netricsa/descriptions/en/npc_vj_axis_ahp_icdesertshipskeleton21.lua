@@ -1,10 +1,10 @@
 SKELETON MERCHANT FROM AXIS
 
 
-CLASS:         Skeleton
+CLASS:         Skeleton Merchant
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     High (170 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal hands, sword

@@ -4,7 +4,7 @@ HORROR FROM NIRN
 CLASS:         Horror
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Medium (150 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

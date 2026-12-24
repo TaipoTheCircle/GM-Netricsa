@@ -12,7 +12,7 @@ A German hand-held anti-tank grenade launcher from World War II. It was develope
 
 The grenade is launched from an open metal tube using a rocket motor. Unlike the later Panzerschreck, the RPzB.43 did not have a protective shield, requiring the shooter to wear special face and eye protection. When fired, a powerful jet of hot gases is generated behind the tube, making it extremely dangerous to stand directly behind the grenade launcher.
 
-The 88mm HEAT grenade had high armor penetration and was capable of destroying most tanks of the period. The effective firing range was approximately 150 meters.
+The 88mm HEAT grenade had high armor penetration and was capable of destroying most tanks of the period. The effective firing range was approximately 492 ft.
 
 NOTES:
 

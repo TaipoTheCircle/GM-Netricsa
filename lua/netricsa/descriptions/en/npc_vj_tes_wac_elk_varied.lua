@@ -4,7 +4,7 @@ ELK FROM NIRN
 CLASS:         Elk
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8–3.4 m (height)
+SIZE:          ~5.9–11.2 ft (height)
 ENDURANCE:     Low (50–70 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

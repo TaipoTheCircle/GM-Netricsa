@@ -1,10 +1,10 @@
 PAINTED TROLL FROM NIRN
 
 
-CLASS:         Troll
+CLASS:         Painted Troll
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Claws

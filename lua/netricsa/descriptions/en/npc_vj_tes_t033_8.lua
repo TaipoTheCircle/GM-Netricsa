@@ -1,10 +1,10 @@
 GRUMMITE SLAYER FROM THE SHIVERING ISLES
 
 
-CLASS:         Grummite
+CLASS:         Grummite Slayer
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Maces, blades, mace, cleaver, dagger, magic

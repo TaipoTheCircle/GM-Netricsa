@@ -1,10 +1,10 @@
 GHOUL SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Ghoul (Spirit)
+CLASS:         Ghoul Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Claws

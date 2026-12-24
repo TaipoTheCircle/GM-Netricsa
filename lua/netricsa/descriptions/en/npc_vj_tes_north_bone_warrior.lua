@@ -1,10 +1,10 @@
 BONE WARRIOR FROM NIRN
 
 
-CLASS:         Skeleton
+CLASS:         Bone Warrior
 METABOLISM:    Necromantic
 PERCEPTION:    Reanimated undead
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Iron battleaxe

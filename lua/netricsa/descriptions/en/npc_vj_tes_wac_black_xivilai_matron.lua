@@ -1,10 +1,10 @@
 BLACK XIVILAI MATRON FROM OBLIVION
 
 
-CLASS:         Xivilai
+CLASS:         Black Xivilai Matron
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

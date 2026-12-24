@@ -22,7 +22,7 @@ NOTES:
 - Equipped with a folding bipod for stable shooting.
 - The powerful 7.92x57mm cartridge provides high effectiveness at medium and long ranges.
 - Automatic fire quickly depletes the small magazine and creates significant recoil.
-- The effective range is approximately 500 m, with a maximum stated range of approximately 1000 m.
+- The effective range is approximately 1640 ft, with a maximum stated range of approximately 3281 ft.
 - The design allows for the use of a bayonet.
 - At medium range, you can use short bursts, but at long range, it's better to switch to single fire.
 - It was created for paratroopers who needed a weapon capable of providing them with serious firepower immediately after landing.

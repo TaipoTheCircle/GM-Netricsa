@@ -4,7 +4,7 @@ THORN FROM NIRN
 CLASS:         Thorn
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Medium (80 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

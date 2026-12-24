@@ -4,7 +4,7 @@ BLACK SCAMP OF DISCORD FROM OBLIVION
 CLASS:         Black Scamp of Discord
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

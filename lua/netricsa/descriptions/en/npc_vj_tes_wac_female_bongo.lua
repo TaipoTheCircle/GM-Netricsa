@@ -4,7 +4,7 @@ FEMALE BONGO FROM NIRN
 CLASS:         Female Bongo
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

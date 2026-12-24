@@ -4,7 +4,7 @@ RAINBOW DEER FROM NIRN
 CLASS:         Rainbow Deer
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4–1.9 m (height)
+SIZE:          ~4.6–6.2 ft (height)
 ENDURANCE:     Low (40–45 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

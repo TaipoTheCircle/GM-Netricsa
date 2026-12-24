@@ -14,7 +14,7 @@ Despite its unappealing appearance and questionable ergonomics, the rifle offers
 
 NOTES:
 
-- Firing range is 4 meters.
+- Firing range is 13.1 ft.
 - Possesses armor-piercing capabilities.
 - Consumes one Handmade cartridge per shot.
 - Crafting requires 2 iron pipes, 2 wooden planks, 3 units of aluminum, 5 units of electrical tape or glue, 1 screw, 1 spring, and 1 unit of electricity.

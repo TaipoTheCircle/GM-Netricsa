@@ -1,10 +1,10 @@
 GRUMMITE EXECUTIONER FROM THE SHIVERING ISLES
 
 
-CLASS:         Grummite
+CLASS:         Grummite Executioner
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Maces, blades, mace, cleaver, dagger

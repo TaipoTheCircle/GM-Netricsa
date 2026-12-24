@@ -4,7 +4,7 @@ FLESH GOLEM
 CLASS:         Flesh Golem
 METABOLISM:    Artificial / magical
 PERCEPTION:    Animated construct
-SIZE:          ~3.3 m (height)
+SIZE:          ~10.8 ft (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     High
 WEAPONS:       Heavy fists

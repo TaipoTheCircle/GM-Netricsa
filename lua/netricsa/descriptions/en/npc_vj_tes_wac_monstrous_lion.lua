@@ -4,7 +4,7 @@ MONSTROUS LION FROM NIRN
 CLASS:         Monstrous Lion
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.4 m (height)
+SIZE:          ~11.2 ft (height)
 ENDURANCE:     Extreme (1800 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

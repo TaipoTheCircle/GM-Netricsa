@@ -4,7 +4,7 @@ AMON FROM NIRN
 CLASS:         Amon
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.4 m (height)
+SIZE:          ~1.3 ft (height)
 ENDURANCE:     High (170 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

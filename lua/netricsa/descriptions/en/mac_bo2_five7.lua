@@ -16,5 +16,5 @@ NOTES:
 - Effective against personnel, including those wearing personal body armor, when using appropriate ammunition.
 - The standard magazine holds 20 rounds.
 - Uses the same 5.7x28mm cartridge as the FN P90.
-- Muzzle velocity depends on the type of ammunition used and can exceed 600 m/s.
+- Muzzle velocity depends on the type of ammunition used and can exceed 1969 ft/s.
 - Developed by FN Herstal as a complement to the FN P90 system.

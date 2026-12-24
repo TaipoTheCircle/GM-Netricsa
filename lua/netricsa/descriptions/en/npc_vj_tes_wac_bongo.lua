@@ -4,7 +4,7 @@ BONGO FROM NIRN
 CLASS:         Bongo
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

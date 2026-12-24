@@ -1,10 +1,10 @@
 THE SWIMMER FROM NIRN
 
 
-CLASS:         Horker
+CLASS:         The Swimmer
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Tusks, body weight

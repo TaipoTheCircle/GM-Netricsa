@@ -4,7 +4,7 @@ BROWN OTTER FROM NIRN
 CLASS:         Brown Otter
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.4 m (height)
+SIZE:          ~1.3 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

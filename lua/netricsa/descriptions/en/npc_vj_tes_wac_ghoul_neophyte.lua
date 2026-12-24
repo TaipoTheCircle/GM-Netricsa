@@ -4,7 +4,7 @@ GHOUL NEOPHYTE FROM NIRN
 CLASS:         Ghoul Neophyte
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

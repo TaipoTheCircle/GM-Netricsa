@@ -1,10 +1,10 @@
 BLUE MARLIN FROM ELSWEYR
 
 
-CLASS:         Fish
+CLASS:         Blue Marlin
 METABOLISM:    Biological
 PERCEPTION:    Aquatic fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Low (33 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

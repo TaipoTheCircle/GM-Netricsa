@@ -1,10 +1,10 @@
 SUBMERGED FROM OBLIVION
 
 
-CLASS:         Storm Atronach
+CLASS:         Submerged
 METABOLISM:    Elemental energy
 PERCEPTION:    Elemental entity
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Stone strikes, lightning, lightning

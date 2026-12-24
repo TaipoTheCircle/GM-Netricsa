@@ -15,7 +15,7 @@ The weapon utilizes a blowback-operated mechanism with a fixed barrel. It featur
 NOTES:
 
 - The standard magazine holds 18 rounds.
-- The muzzle velocity reaches 360 m/s.
-- The effective firing range is approximately 50 meters.
+- The muzzle velocity reaches 1181 ft/s.
+- The effective firing range is approximately 164 ft.
 - The holster-stock functions as a shoulder stock and houses the fire-mode selector.
 - There are two variants: the military VP70M and the civilian VP70Z, the latter of which does not support burst-fire capability.

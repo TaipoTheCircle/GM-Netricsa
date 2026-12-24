@@ -4,7 +4,7 @@ FEMALE RAINBOW DEER FROM NIRN
 CLASS:         Female Rainbow Deer
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

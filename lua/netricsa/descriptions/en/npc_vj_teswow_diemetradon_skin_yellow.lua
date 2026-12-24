@@ -4,7 +4,7 @@ DIMETRODON
 CLASS:         Dimetrodon
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.8–2 m (height)
+SIZE:          ~2.6–6.6 ft (height)
 ENDURANCE:     High (100–200 HP)
 HOSTILITY:     Variable
 WEAPONS:       Jaws

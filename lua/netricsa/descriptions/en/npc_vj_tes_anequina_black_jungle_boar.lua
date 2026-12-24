@@ -1,10 +1,10 @@
 BLACK JUNGLE BOAR FROM ELSWEYR
 
 
-CLASS:         Boar
+CLASS:         Black Jungle Boar
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

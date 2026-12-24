@@ -14,7 +14,7 @@ The primary advantage of this weapon is its versatility regarding ammunition; it
 
 NOTES:
 
-- Effective range is 2 meters.
+- Effective range is 6.6 ft.
 - Consumes 2 rounds per attack.
 - Lacks armor-piercing capabilities.
 - Durability is rated for 60 rounds.

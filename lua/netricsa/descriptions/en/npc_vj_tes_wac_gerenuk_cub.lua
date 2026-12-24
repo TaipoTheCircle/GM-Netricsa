@@ -4,7 +4,7 @@ GERENUK CUB FROM NIRN
 CLASS:         Gerenuk Cub
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

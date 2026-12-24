@@ -4,7 +4,7 @@ RAT FROM AXIS
 CLASS:         Rat
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Incisors

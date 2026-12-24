@@ -1,10 +1,10 @@
 GOLDEN MINOTAUR FROM ELSWEYR
 
 
-CLASS:         Minotaur
+CLASS:         Golden Minotaur
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~2.4–2.8 m (height)
+SIZE:          ~7.9–9.2 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, Touch magic

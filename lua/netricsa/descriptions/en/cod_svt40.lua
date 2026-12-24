@@ -12,7 +12,7 @@ The SVT-40, a Tokarev Model 1940 self-loading rifle, was a Soviet military rifle
 
 The rifle uses a gas-operated system with a tilting bolt locking mechanism. Unlike the Mosin, the SVT-40 automatically ejects the spent cartridge after firing and chambers the next round, allowing the shooter to quickly fire follow-up shots without manually operating the bolt. It is fed from a detachable 10-round magazine.
 
-The SVT-40 had an effective range of approximately 400 meters and a muzzle velocity of approximately 830 m/s. A sniper variant was also available, but its production ceased in 1942 due to insufficient accuracy.
+The SVT-40 had an effective range of approximately 1312 ft and a muzzle velocity of approximately 2723 ft/s. A sniper variant was also available, but its production ceased in 1942 due to insufficient accuracy.
 
 Later, the AVT-40, capable of automatic fire, was developed from the SVT-40. However, intensive burst fire proved too taxing for the design, so the automatic variant suffered from reliability and component durability issues.
 

@@ -4,7 +4,7 @@ REINDEER FROM NIRN
 CLASS:         Reindeer
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.4 m (height)
+SIZE:          ~11.2 ft (height)
 ENDURANCE:     Low (65 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

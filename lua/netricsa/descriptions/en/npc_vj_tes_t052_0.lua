@@ -1,10 +1,10 @@
 WEAK SHAMBLES FROM THE SHIVERING ISLES
 
 
-CLASS:         Shambles
+CLASS:         Weak Shambles
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Moderate (150 HP)
 HOSTILITY:     High
 WEAPONS:       Bone strikes

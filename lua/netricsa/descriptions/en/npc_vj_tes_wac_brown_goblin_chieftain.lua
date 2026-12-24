@@ -1,10 +1,10 @@
 BROWN GOBLIN CHIEFTAIN FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Brown Goblin Chieftain
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

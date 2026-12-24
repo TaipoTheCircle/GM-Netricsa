@@ -1,10 +1,10 @@
 MANEATER FROM THE FAIRY TALE
 
 
-CLASS:         Ogre
+CLASS:         Maneater
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Fists

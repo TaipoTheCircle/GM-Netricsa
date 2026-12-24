@@ -4,7 +4,7 @@ GERBIL FROM NIRN
 CLASS:         Gerbil
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.2 m (height)
+SIZE:          ~0.7 ft (height)
 ENDURANCE:     Very low (5 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

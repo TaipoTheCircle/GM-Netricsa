@@ -4,7 +4,7 @@ LICH FROM NIRN
 CLASS:         Lich
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead, aerial movement
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Staff, spells, fire magic, frost magic, lightning, destruction magic, health absorption, health drain

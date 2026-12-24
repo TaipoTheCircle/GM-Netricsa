@@ -4,7 +4,7 @@ ONE-HORNED HORROR FROM NIRN
 CLASS:         One-horned Horror
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Medium (120 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

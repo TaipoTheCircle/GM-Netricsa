@@ -1,10 +1,10 @@
 BLACK XIVILAI MAIDEN FROM OBLIVION
 
 
-CLASS:         Xivilai
+CLASS:         Black Xivilai Maiden
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Very low (22 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

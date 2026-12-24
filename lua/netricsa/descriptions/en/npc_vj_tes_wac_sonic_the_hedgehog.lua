@@ -4,7 +4,7 @@ SONIC THE HEDGEHOG FROM NIRN
 CLASS:         Sonic the Hedgehog
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Low (45 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

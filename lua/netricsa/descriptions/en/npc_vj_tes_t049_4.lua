@@ -1,10 +1,10 @@
 PACK RAT FROM NIRN
 
 
-CLASS:         Rat
+CLASS:         Pack Rat
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Very low (23 HP)
 HOSTILITY:     High
 WEAPONS:       Incisors

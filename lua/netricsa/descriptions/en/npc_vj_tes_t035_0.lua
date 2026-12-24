@@ -4,7 +4,7 @@ HORKER FROM NIRN
 CLASS:         Horker
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Tusks, body weight

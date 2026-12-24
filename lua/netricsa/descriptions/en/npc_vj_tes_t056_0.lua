@@ -1,10 +1,10 @@
 CENTURION SPHERE FROM NIRN
 
 
-CLASS:         Dwarven Centurion
+CLASS:         Centurion Sphere
 METABOLISM:    Mechanical / magical
 PERCEPTION:    Construct
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Moderate (75 HP)
 HOSTILITY:     High
 WEAPONS:       Mechanical arms

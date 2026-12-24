@@ -1,10 +1,10 @@
 G'NARR FROM ELSWEYR
 
 
-CLASS:         Pahmar
+CLASS:         G'Narr
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

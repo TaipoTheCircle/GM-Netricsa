@@ -1,10 +1,10 @@
 UDAKHU COURIER'S HORSE FROM ELSWEYR
 
 
-CLASS:         Horse
+CLASS:         Udakhu Courier'S Horse
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     High (325 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

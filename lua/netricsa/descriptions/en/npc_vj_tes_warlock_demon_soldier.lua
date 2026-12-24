@@ -1,10 +1,10 @@
 DEMON SOLDIER
 
 
-CLASS:         Spectral Demon
+CLASS:         Demon Soldier
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity, aerial movement
-SIZE:          ~0.4 m (height)
+SIZE:          ~1.3 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     High
 WEAPONS:       frost magic, weakening magic

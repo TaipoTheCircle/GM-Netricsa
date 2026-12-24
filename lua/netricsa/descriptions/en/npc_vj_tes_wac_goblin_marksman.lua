@@ -1,10 +1,10 @@
 GOBLIN MARKSMAN FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Marksman
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (170 HP)
 HOSTILITY:     High
 WEAPONS:       Bow, arrows

@@ -1,10 +1,10 @@
 SKELETON WARRIOR FROM NIRN
 
 
-CLASS:         Skeleton
+CLASS:         Skeleton Warrior
 METABOLISM:    Necromantic
 PERCEPTION:    Reanimated undead
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

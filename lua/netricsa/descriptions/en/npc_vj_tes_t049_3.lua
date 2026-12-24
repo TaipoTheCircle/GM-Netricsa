@@ -1,10 +1,10 @@
 SMALL RAT FROM NIRN
 
 
-CLASS:         Rat
+CLASS:         Small Rat
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.2 m (height)
+SIZE:          ~0.7 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     High
 WEAPONS:       Incisors

@@ -14,7 +14,7 @@ The weapon utilizes a flintlock-style firing mechanism and fires lead bullets. D
 
 NOTES:
 
-- Effective range is 4 meters.
+- Effective range is 13.1 ft.
 - Possesses armor-piercing properties.
 - Each shot consumes 1 lead bullet.
 - Crafting requires 3 iron pipes, 3 wooden planks, 3 metal plates, 3 nails, and 3 units of electrical tape or glue.

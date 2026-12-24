@@ -4,7 +4,7 @@ KWAMA WORKER FROM NIRN
 CLASS:         Kwama Worker
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Working appendages

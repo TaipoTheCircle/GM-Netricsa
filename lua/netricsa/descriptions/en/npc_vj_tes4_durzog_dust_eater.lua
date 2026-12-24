@@ -1,10 +1,10 @@
 DURZOG (DUST EATER) FROM NIRN
 
 
-CLASS:         Durzog
+CLASS:         Durzog (Dust Eater)
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     High (175 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws

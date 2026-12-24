@@ -10,7 +10,7 @@ DESCRIPTION:
 
 The Panzerschreck, or "tank terror," was a German hand-held anti-tank grenade launcher from World War II. Adopted in 1943, it was a rocket-propelled anti-tank weapon with an open launch tube. The grenade had a shaped-charge warhead and could penetrate up to 220 mm of armor.
 
-Unlike the earlier RPzB. 43 Ofenrohr, the Panzerschreck featured a protective metal shield that protected the shooter from the hot propellant gases during firing. The grenade launcher was operated by a two-man crew: a gunner and a loader. The effective range was approximately 150 meters.
+Unlike the earlier RPzB. 43 Ofenrohr, the Panzerschreck featured a protective metal shield that protected the shooter from the hot propellant gases during firing. The grenade launcher was operated by a two-man crew: a gunner and a loader. The effective range was approximately 492 ft.
 
 NOTES:
 

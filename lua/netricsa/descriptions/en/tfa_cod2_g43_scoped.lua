@@ -22,7 +22,7 @@ NOTES:
 - The 7.92x57mm caliber offers high power and is well suited for engaging hardened targets.
 - The small magazine requires frequent changes during intense firing.
 - Despite its semi-automatic system, it is not an automatic rifle. The standard G43 does not fire in bursts.
-- The effective range is approximately 500 meters.
+- The effective range is approximately 1640 ft.
 - In 1944, it was redesignated Karabiner 43, or K43.
 - If equipped with optics, the G43 is best used for precise fire on individual targets. Without optics, the rifle performs admirably as a powerful semi-automatic support weapon.
 - Ten rounds, semi-automatic, and 7.92mm. The enemy has time to think, but only a short time.

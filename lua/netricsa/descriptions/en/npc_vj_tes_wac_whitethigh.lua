@@ -4,7 +4,7 @@ WHITETHIGH FROM NIRN
 CLASS:         Whitethigh
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

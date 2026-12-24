@@ -1,10 +1,10 @@
 GOBLIN HANDLER FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Handler
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, axe, sword

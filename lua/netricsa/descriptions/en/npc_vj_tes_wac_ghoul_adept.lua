@@ -4,7 +4,7 @@ GHOUL ADEPT FROM NIRN
 CLASS:         Ghoul Adept
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.4 m (height)
+SIZE:          ~7.9 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

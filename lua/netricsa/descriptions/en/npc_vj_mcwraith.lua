@@ -15,7 +15,7 @@ DESCRIPTION:
 
 This translucent, pale figure with a fluttering "mantra" wanders the Overworld at night, emitting eerie moans.
 
-Unlike many other mobs, the Wraith has no physical body. It flies and doesn't collide with other creatures, making it a difficult target. However, it is quite fast and aggressive: it can spot enemies from 12-16 meters away and attack by touching them.
+Unlike many other mobs, the Wraith has no physical body. It flies and doesn't collide with other creatures, making it a difficult target. However, it is quite fast and aggressive: it can spot enemies from 39-52 ft away and attack by touching them.
 
 Regular Wraiths appear in the Overworld at light levels of 7 or lower, like zombies or skeletons. A regular Wraith deals damage simply by touching it.
 

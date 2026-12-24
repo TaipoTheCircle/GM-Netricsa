@@ -4,7 +4,7 @@ SCARLET BROTHER FROM NIRN
 CLASS:         Scarlet Brother
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.0 m (height)
+SIZE:          ~9.8 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

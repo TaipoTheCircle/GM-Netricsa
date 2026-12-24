@@ -1,10 +1,10 @@
 BLACK BEAR FROM NIRN
 
 
-CLASS:         Bear
+CLASS:         Black Bear
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Moderate (150 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs

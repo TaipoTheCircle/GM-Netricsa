@@ -4,7 +4,7 @@ BOG BEAST
 CLASS:         Bog Beast
 METABOLISM:    Plant-based
 PERCEPTION:    Mobile vegetation
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     High
 WEAPONS:       Arm strikes

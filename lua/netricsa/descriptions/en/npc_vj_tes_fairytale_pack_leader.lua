@@ -1,10 +1,10 @@
 PACK LEADER FROM THE FAIRY TALE
 
 
-CLASS:         Wolf
+CLASS:         Pack Leader
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Low (38 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Fangs

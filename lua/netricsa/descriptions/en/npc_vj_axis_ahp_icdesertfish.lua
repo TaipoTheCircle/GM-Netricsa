@@ -4,7 +4,7 @@ FISH FROM AXIS
 CLASS:         Fish
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Extreme (2000 HP)
 HOSTILITY:     High
 WEAPONS:       Jaws

@@ -4,7 +4,7 @@ ARGON GIANT FROM NIRN
 CLASS:         Argon Giant
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~5.5 m (height)
+SIZE:          ~18.0 ft (height)
 ENDURANCE:     Low (55 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

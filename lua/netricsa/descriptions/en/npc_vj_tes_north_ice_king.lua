@@ -1,10 +1,10 @@
 SNOW KING FROM NIRN
 
 
-CLASS:         Lich
+CLASS:         Snow King
 METABOLISM:    Necromantic / magical
 PERCEPTION:    Reanimated undead
-SIZE:          ~5.1 m (height)
+SIZE:          ~16.7 ft (height)
 ENDURANCE:     Extreme (2000 HP)
 HOSTILITY:     High
 WEAPONS:       Snow King's staff, lightning, dispelling and shields

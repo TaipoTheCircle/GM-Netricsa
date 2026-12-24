@@ -15,6 +15,6 @@ NOTES:
 
 - Effective against personnel at short ranges.
 - Magazine capacity: 10, 20, or 30 rounds.
-- Muzzle velocity is approximately 335 m/s.
-- Sighted range is approximately 75 meters.
+- Muzzle velocity is approximately 1099 ft/s.
+- Sighted range is approximately 246 ft.
 - Can be equipped with a silencer and a laser target designator.

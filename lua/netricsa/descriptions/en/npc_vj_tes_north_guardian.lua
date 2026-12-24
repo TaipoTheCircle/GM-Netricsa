@@ -1,10 +1,10 @@
 GUARDIAN FROM OBLIVION
 
 
-CLASS:         Werewolf guardian
+CLASS:         Guardian
 METABOLISM:    Magical / bestial
 PERCEPTION:    Terrestrial creature
-SIZE:          ~4.5 m (height)
+SIZE:          ~14.8 ft (height)
 ENDURANCE:     Extreme (10000 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs

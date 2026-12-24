@@ -1,10 +1,10 @@
 DURZOG (WHITE SKIN) FROM NIRN
 
 
-CLASS:         Durzog
+CLASS:         Durzog (White Skin)
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     High (175 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws

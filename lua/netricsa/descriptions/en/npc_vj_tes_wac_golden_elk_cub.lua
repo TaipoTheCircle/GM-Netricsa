@@ -4,7 +4,7 @@ GOLDEN ELK CUB FROM NIRN
 CLASS:         Golden Elk Cub
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Low (35 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

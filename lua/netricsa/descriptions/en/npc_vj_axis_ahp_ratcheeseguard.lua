@@ -1,10 +1,10 @@
 RAT GUARD FROM AXIS
 
 
-CLASS:         Rat
+CLASS:         Rat Guard
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Incisors

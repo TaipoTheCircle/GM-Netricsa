@@ -1,10 +1,10 @@
 GUARDIAN FROM OBLIVION
 
 
-CLASS:         Spider Daedra
+CLASS:         Guardian
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Claws, lightning, lightning, destruction magic

@@ -4,7 +4,7 @@ BLACK WIDOW QUEEN FROM NIRN
 CLASS:         Black Widow Queen
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.6 m (height)
+SIZE:          ~8.5 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

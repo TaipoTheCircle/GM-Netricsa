@@ -1,10 +1,10 @@
 EQUITA HORSE FROM NIRN
 
 
-CLASS:         Horse
+CLASS:         Equita Horse
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

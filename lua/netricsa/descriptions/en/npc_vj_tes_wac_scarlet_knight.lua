@@ -4,7 +4,7 @@ SCARLET KNIGHT FROM NIRN
 CLASS:         Scarlet Knight
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.3 m (height)
+SIZE:          ~10.8 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

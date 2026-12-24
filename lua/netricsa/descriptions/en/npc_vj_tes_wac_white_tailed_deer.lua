@@ -4,7 +4,7 @@ WHITE-TAILED DEER FROM NIRN
 CLASS:         White-tailed Deer
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2–1.7 m (height)
+SIZE:          ~3.9–5.6 ft (height)
 ENDURANCE:     Low (45–50 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

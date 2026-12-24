@@ -4,7 +4,7 @@ CLANNFEAR FROM OBLIVION
 CLASS:         Clannfear
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (180 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws

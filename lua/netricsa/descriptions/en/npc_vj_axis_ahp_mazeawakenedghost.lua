@@ -1,10 +1,10 @@
 LUNATIC GHOST FROM AXIS
 
 
-CLASS:         Ghost
+CLASS:         Lunatic Ghost
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Ethereal strikes, magic, frost magic, weakening magic

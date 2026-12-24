@@ -4,7 +4,7 @@ WINGED TWILIGHT FROM OBLIVION
 CLASS:         Winged Twilight
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Very low (24 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, magic

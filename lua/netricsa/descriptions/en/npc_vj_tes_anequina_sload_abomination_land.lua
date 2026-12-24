@@ -1,10 +1,10 @@
 SLOAD ABOMINATION (LAND) FROM ELSWEYR
 
 
-CLASS:         Undead
+CLASS:         Sload Abomination (Land)
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Very low (23 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

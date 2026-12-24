@@ -1,10 +1,10 @@
 CAVE DAEDROTH FROM THE FAIRY TALE
 
 
-CLASS:         Daedroth
+CLASS:         Cave Daedroth
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws, fire magic

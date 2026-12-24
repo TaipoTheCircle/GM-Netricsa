@@ -4,7 +4,7 @@ ZOMBIE FROM NIRN
 CLASS:         Zombie
 METABOLISM:    Necromantic
 PERCEPTION:    Reanimated undead
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Medium (80 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

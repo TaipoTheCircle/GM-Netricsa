@@ -4,7 +4,7 @@ BETTY NETCH FROM NIRN
 CLASS:         Betty Netch
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna, aerial movement
-SIZE:          ~4.8 m (height)
+SIZE:          ~15.7 ft (height)
 ENDURANCE:     Moderate (115 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Tendrils, destruction magic

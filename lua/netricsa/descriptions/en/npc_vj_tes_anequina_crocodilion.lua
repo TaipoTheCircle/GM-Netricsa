@@ -4,7 +4,7 @@ CROCODILION FROM ELSWEYR
 CLASS:         Crocodilion
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Low (26 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, Self magic

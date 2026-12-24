@@ -4,7 +4,7 @@ LYCANTHROPUS FROM NIRN
 CLASS:         Lycanthropus
 METABOLISM:    Bestial / magical
 PERCEPTION:    Terrestrial creature
-SIZE:          ~8.1 m (height)
+SIZE:          ~26.6 ft (height)
 ENDURANCE:     Extreme (2500 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs, fire, frost, lightning

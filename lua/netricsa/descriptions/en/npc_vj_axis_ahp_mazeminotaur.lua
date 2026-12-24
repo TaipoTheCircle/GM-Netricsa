@@ -4,7 +4,7 @@ MINOTAUR FROM AXIS
 CLASS:         Minotaur
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Very high (480 HP)
 HOSTILITY:     High
 WEAPONS:       Horns, fists, warhammer

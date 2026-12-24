@@ -1,10 +1,10 @@
 BROWN TALLSTRIDER FROM AZEROTH
 
 
-CLASS:         Tallstrider
+CLASS:         Brown Tallstrider
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Beak, legs

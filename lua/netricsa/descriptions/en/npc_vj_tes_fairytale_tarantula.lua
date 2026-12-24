@@ -4,7 +4,7 @@ TARANTULA FROM THE FAIRY TALE
 CLASS:         Tarantula
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Low (31 HP)
 HOSTILITY:     High
 WEAPONS:       Chelicerae, destruction magic, paralysis, silence

@@ -1,10 +1,10 @@
 GREEN MURLOC FROM AZEROTH
 
 
-CLASS:         Murloc
+CLASS:         Green Murloc
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     High
 WEAPONS:       Claws

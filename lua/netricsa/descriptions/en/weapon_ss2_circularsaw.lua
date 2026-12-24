@@ -11,7 +11,7 @@ A melee tool upgraded for combat. Circular saw with a chrome blade and a yellow 
 
 NOTES:
 
-- Max damage per slice: 50. 
+- Contact with the blade leaves deep cuts. 
 - Close range only; not effective against long-range shooters. 
 - Excellent for clearing crowds of weaker foes like Lizards, Spiky Bulldogs, Kleer Skeletons without using ranged ammo. 
 - Useful for breaking crates and destructible world objects with no ammo cost.

@@ -4,7 +4,7 @@ HILL GIANT FROM NIRN
 CLASS:         Hill Giant
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~6.0 m (height)
+SIZE:          ~19.7 ft (height)
 ENDURANCE:     Low (32 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

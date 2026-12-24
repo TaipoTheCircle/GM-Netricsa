@@ -10,7 +10,7 @@ DESCRIPTION:
 
 This lightweight American semi-automatic carbine from World War II was designed as a more compact and convenient alternative to a full-size rifle for second-line soldiers, vehicle crews, and other soldiers who needed a lightweight weapon with more power than a pistol.
 
-The carbine uses a gas-operated action and is chambered for the .30 Carbine cartridge. Its light weight, soft recoil, and compact size make the M1 Carbine particularly suitable for close combat and rapid movement. Its effective range is approximately 275 meters.
+The carbine uses a gas-operated action and is chambered for the .30 Carbine cartridge. Its light weight, soft recoil, and compact size make the M1 Carbine particularly suitable for close combat and rapid movement. Its effective range is approximately 902 ft.
 
 Unlike the later M2, the standard M1 Carbine fires only in single-shot mode. The M2 variant now features automatic fire at a rate of approximately 750 rounds per minute.
 

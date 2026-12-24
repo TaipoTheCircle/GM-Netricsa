@@ -1,10 +1,10 @@
 WEREWOLF OF BRUMA FROM NIRN
 
 
-CLASS:         Werewolf
+CLASS:         Werewolf of Bruma
 METABOLISM:    Bestial
 PERCEPTION:    Terrestrial creature
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs

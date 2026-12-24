@@ -4,7 +4,7 @@ IFRIT MASTER FROM OBLIVION
 CLASS:         Ifrit Master
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.8 m (height)
+SIZE:          ~9.2 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

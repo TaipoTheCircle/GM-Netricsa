@@ -1,10 +1,10 @@
 DREMORA WARRIOR FROM OBLIVION
 
 
-CLASS:         Dremora
+CLASS:         Dremora Warrior
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     High (310 HP)
 HOSTILITY:     High
 WEAPONS:       Sword, magic

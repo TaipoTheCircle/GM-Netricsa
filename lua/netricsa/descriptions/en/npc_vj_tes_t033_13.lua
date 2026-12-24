@@ -1,10 +1,10 @@
 GRUMMITE (2) FROM THE SHIVERING ISLES
 
 
-CLASS:         Grummite
+CLASS:         Grummite (2)
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Moderate (75 HP)
 HOSTILITY:     High
 WEAPONS:       Maces, blades, mace, cleaver, dagger, paralysis

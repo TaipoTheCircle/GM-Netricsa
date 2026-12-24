@@ -4,7 +4,7 @@ SCARLET HIGH LORD FROM NIRN
 CLASS:         Scarlet High Lord
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.7 m (height)
+SIZE:          ~12.1 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

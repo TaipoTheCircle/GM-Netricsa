@@ -1,10 +1,10 @@
 FULL SHAMBLES FROM THE SHIVERING ISLES
 
 
-CLASS:         Shambles
+CLASS:         Full Shambles
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Bone strikes, frost magic

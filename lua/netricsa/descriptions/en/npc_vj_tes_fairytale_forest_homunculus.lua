@@ -1,10 +1,10 @@
 FOREST HOMUNCULUS FROM THE FAIRY TALE
 
 
-CLASS:         Homunculus
+CLASS:         Forest Homunculus
 METABOLISM:    Magical
 PERCEPTION:    Unusual magical creature, aerial movement
-SIZE:          ~2.8 m (height)
+SIZE:          ~9.2 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, magic, destruction magic, silence, weakening magic

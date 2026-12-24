@@ -4,7 +4,7 @@ BROWN HOG FROM NIRN
 CLASS:         Brown Hog
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

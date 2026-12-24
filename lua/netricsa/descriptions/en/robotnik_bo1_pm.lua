@@ -15,6 +15,6 @@ NOTES:
 
 - Effective against personnel at close range.
 - Magazine capacity is 15 or 25 rounds.
-- Muzzle velocity is approximately 320 m/s.
+- Muzzle velocity is approximately 1050 ft/s.
 - Can be used with the stock either extended or folded.
 - The unlicensed Chinese copy is known by the designation Type 82.

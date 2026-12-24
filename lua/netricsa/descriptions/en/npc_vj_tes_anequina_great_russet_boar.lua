@@ -1,10 +1,10 @@
 GREAT RUSSET BOAR FROM ELSWEYR
 
 
-CLASS:         Boar
+CLASS:         Great Russet Boar
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     High (220 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

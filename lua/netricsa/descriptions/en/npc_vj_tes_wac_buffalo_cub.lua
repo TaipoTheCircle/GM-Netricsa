@@ -4,7 +4,7 @@ BUFFALO CUB FROM NIRN
 CLASS:         Buffalo Cub
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Very low (13 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

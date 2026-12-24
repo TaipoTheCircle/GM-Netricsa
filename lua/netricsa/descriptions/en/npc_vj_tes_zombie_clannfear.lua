@@ -4,7 +4,7 @@ INFECTED CLANNFEAR FROM OBLIVION
 CLASS:         Infected Clannfear
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Very low (5 HP
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

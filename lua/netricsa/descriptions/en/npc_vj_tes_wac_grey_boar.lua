@@ -4,7 +4,7 @@ GREY BOAR FROM NIRN
 CLASS:         Grey Boar
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

@@ -4,7 +4,7 @@ INSECT
 CLASS:         Insect
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

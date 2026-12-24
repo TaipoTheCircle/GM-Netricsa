@@ -4,7 +4,7 @@ WHITE LIONESS FROM NIRN
 CLASS:         White Lioness
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     High (160 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

@@ -1,10 +1,10 @@
 SPIRIT OF THE FALLEN FROM NIRN
 
 
-CLASS:         Ghost
+CLASS:         Spirit of the Fallen
 METABOLISM:    Magical entity
 PERCEPTION:    Spirit, aerial movement
-SIZE:          ~0.8–0.9 m (height)
+SIZE:          ~2.6–3.0 ft (height)
 ENDURANCE:     Very high (400 HP)
 HOSTILITY:     High
 WEAPONS:       Frost magic, fatigue drain

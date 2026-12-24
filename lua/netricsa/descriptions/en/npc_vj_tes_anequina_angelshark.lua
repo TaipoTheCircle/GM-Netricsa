@@ -1,10 +1,10 @@
 ANGELSHARK FROM ELSWEYR
 
 
-CLASS:         Shark
+CLASS:         Angelshark
 METABOLISM:    Biological
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Medium (70 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

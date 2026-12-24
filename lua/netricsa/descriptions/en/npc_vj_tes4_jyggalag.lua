@@ -1,10 +1,10 @@
 JYGGALAG FROM OBLIVION
 
 
-CLASS:         Daedric Prince
+CLASS:         Jyggalag
 METABOLISM:    Divine energy
 PERCEPTION:    Powerful manifestation
-SIZE:          ~3.8 m (height)
+SIZE:          ~12.5 ft (height)
 ENDURANCE:     Very high (850 HP)
 HOSTILITY:     High
 WEAPONS:       Sword, magic, frost magic, lightning, health absorption

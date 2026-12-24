@@ -1,10 +1,10 @@
 YOUNG GRUMMITE MAGUS FROM THE SHIVERING ISLES
 
 
-CLASS:         Grummite
+CLASS:         Young Grummite Magus
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Maces, blades, staff, fire magic, frost magic, lightning, destruction magic, health absorption, health drain, silence, slowing magic

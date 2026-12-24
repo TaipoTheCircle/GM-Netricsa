@@ -10,7 +10,7 @@ DESCRIPTION:
 
 This American assault rifle chambered for 5.56x45mm is designed for accurate and concentrated fire at medium ranges. The rifle is characterized by its relatively light weight, low recoil, and good accuracy, making it suitable for both single-shot and automatic fire.
 
-The weapon uses a 20- or 30-round magazine and is gas-operated with a rotating bolt. The M16A1 is capable of a high rate of fire, with an effective range of approximately 450 meters.
+The weapon uses a 20- or 30-round magazine and is gas-operated with a rotating bolt. The M16A1 is capable of a high rate of fire, with an effective range of approximately 1476 ft.
 
 NOTES:
 

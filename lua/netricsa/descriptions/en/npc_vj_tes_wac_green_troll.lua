@@ -4,7 +4,7 @@ GREEN TROLL FROM NIRN
 CLASS:         Green Troll
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.4 m (height)
+SIZE:          ~7.9 ft (height)
 ENDURANCE:     Very high (380 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

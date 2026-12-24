@@ -1,10 +1,10 @@
 GOBLIN OFFICER FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Officer
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, axe, sword, fire magic

@@ -17,9 +17,9 @@ It resembles a huge white jellyfish with nine tentacles, floating aimlessly thro
 
 Ghasts inhabit the wastelands of the Nether, basalt deltas, and soul sand valleys-anywhere with enough open space to spread out.
 
-Ghasts have a unique way of detecting targets: they can spot them from up to 100 meters away, but only fire when they have a clear line of sight. Any solid blocks, including glass and foliage, interrupt their line of sight. Ghasts do not attempt to approach their victims.
+Ghasts have a unique way of detecting targets: they can spot them from up to 328 ft away, but only fire when they have a clear line of sight. Any solid blocks, including glass and foliage, interrupt their line of sight. Ghasts do not attempt to approach their victims.
 
-The ghast's main weapon is a fireball, which flies in a perfectly straight trajectory at the speed of a projectile and explodes on impact. The fireball cannot be knocked off course, but can be deflected by any attack: a sword, a hand, an arrow, a snowball, or even an egg. A projectile that hits a ghast deals 1000 damage, guaranteeing instant death.
+The ghast's main weapon is a fireball, which flies in a perfectly straight trajectory at the speed of a projectile and explodes on impact. The fireball cannot be knocked off course, but can be deflected by any attack: a sword, a hand, an arrow, a snowball, or even an egg. A ghast struck by its own reflected fireball dies instantly.
 
 Despite its terrifying appearance and size, ghasts have less health than zombies. You can kill one with a bow, a sword (if you can get close), or a reflected fireball. A dead ghast drops gunpowder and a ghast tear, which is needed to make a regeneration potion and craft an end crystal.
 

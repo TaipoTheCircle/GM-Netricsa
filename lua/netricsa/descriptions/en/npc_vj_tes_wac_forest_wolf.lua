@@ -4,7 +4,7 @@ TIMBER WOLF FROM NIRN
 CLASS:         Timber Wolf
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Medium (150 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

@@ -1,10 +1,10 @@
 BERSERKER CRAB FROM AZEROTH
 
 
-CLASS:         Crab
+CLASS:         Berserker Crab
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers

@@ -1,10 +1,10 @@
 SCARLET GOBLIN BOWMAN FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Scarlet Goblin Bowman
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Bow, arrows

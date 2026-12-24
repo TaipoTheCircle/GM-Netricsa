@@ -4,7 +4,7 @@ SKELETON FROM THE FAIRY TALE
 CLASS:         Skeleton
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Skeletal hands

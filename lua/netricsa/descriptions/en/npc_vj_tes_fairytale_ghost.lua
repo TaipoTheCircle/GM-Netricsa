@@ -4,7 +4,7 @@ GHOST FROM THE FAIRY TALE
 CLASS:         Ghost
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity, aerial movement
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Low (35 HP)
 HOSTILITY:     Conditional
 WEAPONS:       frost magic, weakening magic

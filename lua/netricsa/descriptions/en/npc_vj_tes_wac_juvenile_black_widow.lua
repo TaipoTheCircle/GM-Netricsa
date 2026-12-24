@@ -4,7 +4,7 @@ JUVENILE BLACK WIDOW FROM NIRN
 CLASS:         Juvenile Black Widow
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.0 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Medium (120 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

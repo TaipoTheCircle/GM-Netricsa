@@ -16,5 +16,5 @@ NOTES:
 - The standard drum magazine holds 75 rounds.
 - It is compatible with standard 30-round box magazines from the Type 95 family.
 - The barrel length is approximately 600 mm.
-- The effective firing range is up to 600 meters for point targets and 800 meters for area targets.
+- The effective firing range is up to 1969 ft for point targets and 2625 ft for area targets.
 - It supports the attachment of optical sights, a forward grip, a suppressor, and other accessories.

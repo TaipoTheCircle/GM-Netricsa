@@ -1,10 +1,10 @@
 BROWN DURZOG FROM ELSWEYR
 
 
-CLASS:         Durzog
+CLASS:         Brown Durzog
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Medium (130 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks

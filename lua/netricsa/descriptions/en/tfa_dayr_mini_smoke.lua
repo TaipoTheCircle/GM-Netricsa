@@ -16,7 +16,7 @@ This unconventional weapon never saw widespread adoption.
 
 NOTES:
 
-- The effective radius is 3 meters.
+- The effective radius is 9.8 ft.
 - Guaranteed to stun opponents.
 - Deals half damage to targets in adjacent cells.
 - Has no effect on certain monsters.

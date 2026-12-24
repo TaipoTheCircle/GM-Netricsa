@@ -1,10 +1,10 @@
 MINOTAUR CHAMPION FROM ELSWEYR
 
 
-CLASS:         Minotaur
+CLASS:         Minotaur Champion
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~3.0 m (height)
+SIZE:          ~9.8 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, Touch magic

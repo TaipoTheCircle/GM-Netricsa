@@ -4,7 +4,7 @@ BIG SPONGE "MEAT" BOB, SQUAREPANTS FROM THE BIKINI BOTTOM
 CLASS:      Mutant Sponge
 METABOLISM: Distorted biology, stimulant-dependent
 PERCEPTION: Intelligent predator
-SIZE:       ~2.5 m
+SIZE:       ~8.2 ft
 ENDURANCE:  Very high
 HOSTILITY:  Absolute
 WEAPONS:    Physical strength, grappling, meat grinder

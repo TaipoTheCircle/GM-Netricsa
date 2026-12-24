@@ -4,7 +4,7 @@ OGRE FROM NIRN
 CLASS:         Ogre
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Low (26 HP)
 HOSTILITY:     High
 WEAPONS:       Fists

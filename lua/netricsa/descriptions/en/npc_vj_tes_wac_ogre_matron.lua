@@ -4,7 +4,7 @@ OGRE MATRON FROM NIRN
 CLASS:         Ogre Matron
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~3.2 m (height)
+SIZE:          ~10.5 ft (height)
 ENDURANCE:     Low (26 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

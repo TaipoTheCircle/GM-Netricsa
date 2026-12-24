@@ -17,5 +17,5 @@ NOTES:
 - Well-suited for suppressing infantry groups and covering the advance of friendly forces.
 - Effective against unarmored targets at medium to long ranges.
 - Capable of penetrating light cover, but not designed to defeat heavy armor.
-- The muzzle velocity reaches approximately 830 m/s.
+- The muzzle velocity reaches approximately 2723 ft/s.
 - There was a tank-mounted variant of the MAC 1931, featuring a side-mounted drum magazine with a capacity of 150 rounds.

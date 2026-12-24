@@ -1,10 +1,10 @@
 SEA LAMIA FROM ELSWEYR
 
 
-CLASS:         Lamia
+CLASS:         Sea Lamia
 METABOLISM:    Biological
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     High (175 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

@@ -4,7 +4,7 @@ FEMALE ZEPHON FROM NIRN
 CLASS:         Female Zephon
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Low (45 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

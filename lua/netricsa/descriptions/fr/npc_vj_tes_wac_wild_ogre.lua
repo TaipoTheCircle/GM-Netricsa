@@ -1,0 +1,24 @@
+OGRE SAUVAGE DE NIRN
+
+
+CLASSE:         Ogre sauvage
+METABOLISME:    Organique
+PERCEPTION:     Humanoïde intelligent
+TAILLE:         ~13.8 pi (hauteur)
+ENDURANCE:      Faible (30 PV)
+HOSTILITE:      Élevée
+ARMES:          Attaques à courte portée
+RECOMPENSE:     100 FC
+MENACE:         Moyenne
+
+DESCRIPTION:
+
+Les ogres habitent les abris rocheux isolés et les régions reculées de Cyrodiil. Leurs longs bras, leurs mains énormes et leurs larges épaules témoignent d’une force remarquable. Les traces relevées près de leurs repaires suggèrent que certains groupes gardent les demeures de leurs semblables.
+
+Toutes les rencontres avec les ogres ne se soldent pas par une attaque contre des voyageurs isolés. Près de l’auberge de Faregyl, l’un d’eux fut découvert en possession d’une réserve entière de pommes de terre énormes volées à S’jirra, qui en avait besoin pour son fameux pain de pommes de terre. On peut se demander si l’ogre avait le goût de la boulangerie ou simplement un appétit démesuré.
+
+Parmi les variantes répertoriées figurent : Ogre sauvage au ventre jaune, Ogre sauvage au ventre bleu.
+
+CONSEILS:
+
+- Garde de la place pour battre en retraite : un adversaire de mêlée est bien plus facile à combattre à découvert.

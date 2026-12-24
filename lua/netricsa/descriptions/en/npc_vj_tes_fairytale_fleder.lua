@@ -4,7 +4,7 @@ FLEDER FROM THE FAIRY TALE
 CLASS:         Fleder
 METABOLISM:    Magical
 PERCEPTION:    Unusual magical creature
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Claws

@@ -4,7 +4,7 @@ NIX-HOUND FROM NIRN
 CLASS:         Nix-Hound
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Mouthparts

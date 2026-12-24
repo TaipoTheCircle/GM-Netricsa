@@ -4,7 +4,7 @@ WOLF FROM THE FAIRY TALE
 CLASS:         Wolf
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1–1.4 m (height)
+SIZE:          ~3.6–4.6 ft (height)
 ENDURANCE:     Extreme (25–1020 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Fangs

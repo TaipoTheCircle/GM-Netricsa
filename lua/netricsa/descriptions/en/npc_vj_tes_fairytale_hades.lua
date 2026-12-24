@@ -1,10 +1,10 @@
 HADES FROM THE FAIRY TALE
 
 
-CLASS:         Lich
+CLASS:         Hades
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead, aerial movement
-SIZE:          ~2.7 m (height)
+SIZE:          ~8.9 ft (height)
 ENDURANCE:     Extreme (4800 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Staff, spells, lightning

@@ -14,4 +14,4 @@ It fires a 66mm rocket-propelled grenade equipped with a shaped-charge warhead. 
 NOTES:
 
 - Effective against armored vehicles, light fortifications, and firing positions.
-- The effective range is approximately 200 meters against stationary targets.
+- The effective range is approximately 656 ft against stationary targets.

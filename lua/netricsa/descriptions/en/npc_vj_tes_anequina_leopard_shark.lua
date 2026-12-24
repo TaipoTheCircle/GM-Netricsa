@@ -1,10 +1,10 @@
 LEOPARD SHARK FROM ELSWEYR
 
 
-CLASS:         Shark
+CLASS:         Leopard Shark
 METABOLISM:    Biological
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Medium (120 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

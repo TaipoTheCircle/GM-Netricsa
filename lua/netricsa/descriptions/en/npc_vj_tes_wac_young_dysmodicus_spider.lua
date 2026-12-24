@@ -4,7 +4,7 @@ YOUNG DYSMODICUS SPIDER FROM NIRN
 CLASS:         Young Dysmodicus Spider
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Medium (100 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

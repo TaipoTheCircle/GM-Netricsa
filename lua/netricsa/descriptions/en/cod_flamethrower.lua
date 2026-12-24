@@ -14,4 +14,4 @@ NOTES:
 - Equipped with two main backpack-mounted tanks.
 - Used "Flammöl 19"-a mixture of gasoline and tar-as fuel.
 - Later versions featured an improved ignition system.
-- The effective range was approximately 30 meters.
+- The effective range was approximately 98 ft.

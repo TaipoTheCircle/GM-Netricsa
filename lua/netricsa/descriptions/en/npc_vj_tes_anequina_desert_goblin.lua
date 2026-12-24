@@ -1,10 +1,10 @@
 DESERT GOBLIN FROM ELSWEYR
 
 
-CLASS:         Ragasha
+CLASS:         Desert Goblin
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Medium (11–75 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, Ranged magic, Touch magic, Self magic

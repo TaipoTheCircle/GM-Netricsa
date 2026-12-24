@@ -4,7 +4,7 @@ FIRE ELEMENTAL
 CLASS:         Fire Elemental
 METABOLISM:    Elemental energy
 PERCEPTION:    Elemental entity
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Moderate (50–100 HP)
 HOSTILITY:     High
 WEAPONS:       Flame

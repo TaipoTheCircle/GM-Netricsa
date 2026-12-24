@@ -4,7 +4,7 @@ LEOPARD FROM NIRN
 CLASS:         Leopard
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     High (170 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

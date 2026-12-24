@@ -1,10 +1,10 @@
 SKINNED HOUND FROM THE SHIVERING ISLES
 
 
-CLASS:         Hound
+CLASS:         Skinned Hound
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs

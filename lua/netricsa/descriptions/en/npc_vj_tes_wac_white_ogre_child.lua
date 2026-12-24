@@ -4,7 +4,7 @@ WHITE OGRE CHILD FROM NIRN
 CLASS:         White Ogre Child
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Medium (70 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

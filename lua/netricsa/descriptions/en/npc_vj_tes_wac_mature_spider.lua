@@ -4,7 +4,7 @@ MATURE SPIDER FROM NIRN
 CLASS:         Mature Spider
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Medium (130 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

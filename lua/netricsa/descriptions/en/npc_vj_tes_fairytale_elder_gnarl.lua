@@ -1,10 +1,10 @@
 ELDER GNARL FROM THE FAIRY TALE
 
 
-CLASS:         Gnarl
+CLASS:         Elder Gnarl
 METABOLISM:    Plant-based
 PERCEPTION:    Mobile vegetation
-SIZE:          ~2.6 m (height)
+SIZE:          ~8.5 ft (height)
 ENDURANCE:     Low (28 HP)
 HOSTILITY:     High
 WEAPONS:       Wooden claws, destruction magic, silence

@@ -15,5 +15,5 @@ NOTES:
 
 - Effective against personnel at medium ranges.
 - The magazine holds 45 caseless cartridges.
-- The muzzle velocity is approximately 930 m/s.
+- The muzzle velocity is approximately 3051 ft/s.
 - When firing a three-round burst, all bullets exit the barrel before the primary recoil impulse is transmitted to the shooter.

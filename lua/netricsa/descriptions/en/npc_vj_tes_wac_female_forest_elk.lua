@@ -4,7 +4,7 @@ FEMALE FOREST ELK FROM NIRN
 CLASS:         Female Forest Elk
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

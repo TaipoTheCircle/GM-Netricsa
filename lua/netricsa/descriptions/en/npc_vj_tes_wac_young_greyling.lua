@@ -4,7 +4,7 @@ YOUNG GREYLING FROM NIRN
 CLASS:         Young Greyling
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

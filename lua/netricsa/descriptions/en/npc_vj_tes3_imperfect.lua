@@ -4,7 +4,7 @@ THE IMPERFECT FROM NIRN
 CLASS:         The Imperfect
 METABOLISM:    Mechanical / magical
 PERCEPTION:    Construct
-SIZE:          ~4 m (height)
+SIZE:          ~13.1 ft (height)
 ENDURANCE:     Extreme (2000 HP)
 HOSTILITY:     High
 WEAPONS:       Mechanical strikes, lightning

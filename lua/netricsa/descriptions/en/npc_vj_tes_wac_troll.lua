@@ -4,7 +4,7 @@ TROLL FROM NIRN
 CLASS:         Troll
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Very high (380 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

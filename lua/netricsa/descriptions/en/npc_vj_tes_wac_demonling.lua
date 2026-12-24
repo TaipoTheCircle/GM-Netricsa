@@ -4,7 +4,7 @@ DEMONLING FROM OBLIVION
 CLASS:         Demonling
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

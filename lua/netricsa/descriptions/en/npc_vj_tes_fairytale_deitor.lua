@@ -4,7 +4,7 @@ DEITOR FROM THE FAIRY TALE
 CLASS:         Deitor
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Low (28 HP)
 HOSTILITY:     High
 WEAPONS:       Jaws, claws

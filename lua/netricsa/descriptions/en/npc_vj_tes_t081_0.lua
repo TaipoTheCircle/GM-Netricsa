@@ -4,7 +4,7 @@ KAGOUTI FROM NIRN
 CLASS:         Kagouti
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs

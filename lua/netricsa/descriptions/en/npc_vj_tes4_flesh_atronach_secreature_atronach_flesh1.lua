@@ -1,10 +1,10 @@
 MAIMED FLESH ATRONACH FROM THE SHIVERING ISLES
 
 
-CLASS:         Flesh Atronach
+CLASS:         Maimed Flesh Atronach
 METABOLISM:    Artificial / magical
 PERCEPTION:    Animated construct
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Very low (16 HP)
 HOSTILITY:     High
 WEAPONS:       Fists

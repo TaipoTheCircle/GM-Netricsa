@@ -4,7 +4,7 @@ JORMUNGAR FROM AZEROTH
 CLASS:         Jormungar
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna, aquatic movement
-SIZE:          ~2.1–2.6 m (height)
+SIZE:          ~6.9–8.5 ft (height)
 ENDURANCE:     Low (20–50 HP)
 HOSTILITY:     High
 WEAPONS:       Jaws

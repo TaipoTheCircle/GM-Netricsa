@@ -1,10 +1,10 @@
 UDERFRYKTE MATRON FROM NIRN
 
 
-CLASS:         Uderfrykte
+CLASS:         Uderfrykte Matron
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, heavy strikes

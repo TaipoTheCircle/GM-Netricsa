@@ -1,10 +1,10 @@
 DRAFT HORSE FROM NIRN
 
 
-CLASS:         Horse
+CLASS:         Draft Horse
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

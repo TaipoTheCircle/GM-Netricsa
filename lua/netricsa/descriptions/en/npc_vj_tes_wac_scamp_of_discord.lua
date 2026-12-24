@@ -4,7 +4,7 @@ SCAMP OF DISCORD FROM OBLIVION
 CLASS:         Scamp of Discord
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.4–1.7 m (height)
+SIZE:          ~4.6–5.6 ft (height)
 ENDURANCE:     Very low (10–12 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

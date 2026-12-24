@@ -4,7 +4,7 @@ GRAHL FROM NIRN
 CLASS:         Grahl
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.7 m (height)
+SIZE:          ~8.9 ft (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     High
 WEAPONS:       Long claws

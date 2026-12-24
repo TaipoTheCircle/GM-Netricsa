@@ -1,10 +1,10 @@
 DEMON (XIVILAI)
 
 
-CLASS:         Demon
+CLASS:         Demon (Xivilai)
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.6 m (height)
+SIZE:          ~8.5 ft (height)
 ENDURANCE:     High (20–240 HP)
 HOSTILITY:     Variable
 WEAPONS:       Claws, strikes, fire magic, lightning

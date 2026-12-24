@@ -1,10 +1,10 @@
 STARVING HUNGER FROM OBLIVION
 
 
-CLASS:         Hunger
+CLASS:         Starving Hunger
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Very high (360 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, maw, magic

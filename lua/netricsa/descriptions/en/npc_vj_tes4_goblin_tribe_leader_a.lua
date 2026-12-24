@@ -1,10 +1,10 @@
 GOBLIN WARLORD (BLOODY HAND) FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Warlord (Bloody Hand)
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Very low (18 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, axe, sword

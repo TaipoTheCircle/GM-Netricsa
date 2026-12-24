@@ -4,7 +4,7 @@ BABOON TROLL FROM NIRN
 CLASS:         Baboon Troll
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Medium (80 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

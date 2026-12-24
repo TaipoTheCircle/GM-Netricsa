@@ -1,10 +1,10 @@
 RAM FROM NIRN
 
 
-CLASS:         Sheep
+CLASS:         Ram
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Very low (13 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -17,6 +17,6 @@ The De Lisle was produced in extremely small numbers, as it was intended primari
 NOTES:
 
 - One of the quietest firearms of its time, with the suppressor built right into the carbine.
-- Its effective range was approximately 185 meters, making it significantly more practical than silent pistols for longer-range targets.
+- Its effective range was approximately 607 ft, making it significantly more practical than silent pistols for longer-range targets.
 - The manual bolt action allowed the shooter to avoid chambering the next round immediately after firing, maintaining maximum concealment.
 - De Lisle: when the standard Lee-Enfield decided to go quieter, shorter, and suddenly equipped with a huge suppressor.

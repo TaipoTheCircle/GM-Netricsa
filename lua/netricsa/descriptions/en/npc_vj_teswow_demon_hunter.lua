@@ -4,7 +4,7 @@ DEMON HUNTER
 CLASS:         Demon Hunter
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.9 m (height)
+SIZE:          ~9.5 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, strikes

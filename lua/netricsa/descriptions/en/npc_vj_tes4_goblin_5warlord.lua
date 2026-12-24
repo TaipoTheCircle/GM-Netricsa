@@ -1,10 +1,10 @@
 GOBLIN CHIEF FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Chief
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, axe, sword

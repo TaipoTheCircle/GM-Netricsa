@@ -4,7 +4,7 @@ PRAIRIE DOG FROM NIRN
 CLASS:         Prairie Dog
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.3 m (height)
+SIZE:          ~1.0 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

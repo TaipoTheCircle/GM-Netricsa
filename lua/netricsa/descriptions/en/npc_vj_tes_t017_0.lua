@@ -1,10 +1,10 @@
 BROWN BEAR FROM NIRN
 
 
-CLASS:         Bear
+CLASS:         Brown Bear
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     High (330 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs

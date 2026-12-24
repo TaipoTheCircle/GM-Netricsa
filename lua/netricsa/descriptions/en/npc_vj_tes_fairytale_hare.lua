@@ -4,7 +4,7 @@ HARE FROM THE FAIRY TALE
 CLASS:         Hare
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

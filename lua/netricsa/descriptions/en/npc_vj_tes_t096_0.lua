@@ -4,7 +4,7 @@ BONELORD FROM NIRN
 CLASS:         Bonelord
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~2.7 m (height)
+SIZE:          ~8.9 ft (height)
 ENDURANCE:     Moderate (90 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal arms, magic

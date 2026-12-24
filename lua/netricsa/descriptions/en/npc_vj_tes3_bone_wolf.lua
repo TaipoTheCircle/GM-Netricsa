@@ -4,7 +4,7 @@ BONEWOLF FROM NIRN
 CLASS:         Bonewolf
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal jaws

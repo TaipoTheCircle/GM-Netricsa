@@ -4,7 +4,7 @@ OGRIM FROM OBLIVION
 CLASS:         Ogrim
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.9 m (height)
+SIZE:          ~9.5 ft (height)
 ENDURANCE:     High (170 HP)
 HOSTILITY:     High
 WEAPONS:       Fists

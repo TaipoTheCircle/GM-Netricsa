@@ -1,10 +1,10 @@
 XIVILAI LORD FROM OBLIVION
 
 
-CLASS:         Xivilai
+CLASS:         Xivilai Lord
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.7 m (height)
+SIZE:          ~8.9 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

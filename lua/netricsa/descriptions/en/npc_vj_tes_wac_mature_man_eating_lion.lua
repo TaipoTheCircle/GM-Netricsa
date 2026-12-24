@@ -4,7 +4,7 @@ MATURE MAN-EATING LION FROM NIRN
 CLASS:         Mature Man-eating Lion
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Medium (120 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

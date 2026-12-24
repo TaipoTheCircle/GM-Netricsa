@@ -4,7 +4,7 @@ ABYSS GARGOYLE FROM NIRN
 CLASS:         Abyss Gargoyle
 METABOLISM:    Magical / stone
 PERCEPTION:    Animated construct
-SIZE:          ~2.6 m (height)
+SIZE:          ~8.5 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

@@ -4,7 +4,7 @@ GNOLL FROM NIRN
 CLASS:         Gnoll
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

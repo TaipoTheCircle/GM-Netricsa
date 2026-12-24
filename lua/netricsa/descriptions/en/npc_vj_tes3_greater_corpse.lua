@@ -1,10 +1,10 @@
 GREATER WALKING CORPSE FROM NIRN
 
 
-CLASS:         Walking Corpse
+CLASS:         Greater Walking Corpse
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Hands, magic

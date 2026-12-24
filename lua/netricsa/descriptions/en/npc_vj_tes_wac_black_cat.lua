@@ -4,7 +4,7 @@ BLACK CAT FROM NIRN
 CLASS:         Black Cat
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.4 m (height)
+SIZE:          ~1.3 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

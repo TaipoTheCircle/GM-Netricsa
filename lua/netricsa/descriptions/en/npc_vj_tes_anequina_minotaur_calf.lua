@@ -1,10 +1,10 @@
 MINOTAUR CALF FROM ELSWEYR
 
 
-CLASS:         Minotaur
+CLASS:         Minotaur Calf
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Medium (100 HP)
 HOSTILITY:     Low
 WEAPONS:       Touch magic

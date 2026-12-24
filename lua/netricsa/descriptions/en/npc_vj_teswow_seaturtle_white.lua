@@ -1,10 +1,10 @@
 WHITE SEA TURTLE
 
 
-CLASS:         Sea Turtle
+CLASS:         White Sea Turtle
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~2.6 m (height)
+SIZE:          ~8.5 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Bite

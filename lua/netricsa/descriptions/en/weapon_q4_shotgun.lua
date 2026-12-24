@@ -11,7 +11,7 @@ The Shotgun is a close-quarters pump-action weapon. Each trigger pull fires a sp
 
 NOTES:
 
-- Damage can reach up to 140 if all pellets hit.
+- The shot inflicts the greatest damage when all the pellets hit.
 - Maximum reserve ammo is about 50 shells. 
 - Ineffective at medium to long range because of pellet spread.
 - Magazine upgrade improves reload efficiency and reduces downtime between shots.

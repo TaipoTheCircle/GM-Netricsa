@@ -4,7 +4,7 @@ AZURA'S CRAB FROM NIRN
 CLASS:         Azura's Crab
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.2 m (height)
+SIZE:          ~0.7 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

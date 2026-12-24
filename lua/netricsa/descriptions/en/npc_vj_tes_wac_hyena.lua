@@ -4,7 +4,7 @@ HYENA FROM NIRN
 CLASS:         Hyena
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.0 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Medium (120 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

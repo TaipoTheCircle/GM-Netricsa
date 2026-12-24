@@ -4,7 +4,7 @@ MANNEQUIN
 CLASS:         Mannequin
 METABOLISM:    Artificial / magical
 PERCEPTION:    Animated construct
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Extreme (2000 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -4,7 +4,7 @@ BLACK TROLL FROM NIRN
 CLASS:         Black Troll
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Medium (80 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

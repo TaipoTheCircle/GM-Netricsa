@@ -4,7 +4,7 @@ BOAR FROM THE FAIRY TALE
 CLASS:         Boar
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Tusks, charge

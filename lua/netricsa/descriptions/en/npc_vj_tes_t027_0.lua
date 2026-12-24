@@ -1,10 +1,10 @@
 STITCHED FLESH ATRONACH FROM THE SHIVERING ISLES
 
 
-CLASS:         Flesh Atronach
+CLASS:         Stitched Flesh Atronach
 METABOLISM:    Artificial / magical
 PERCEPTION:    Animated construct
-SIZE:          ~2.7 m (height)
+SIZE:          ~8.9 ft (height)
 ENDURANCE:     High (180 HP)
 HOSTILITY:     High
 WEAPONS:       Fists, destruction magic

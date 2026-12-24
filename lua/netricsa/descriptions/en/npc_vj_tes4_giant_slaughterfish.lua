@@ -1,10 +1,10 @@
 GIANT SLAUGHTERFISH FROM NIRN
 
 
-CLASS:         Slaughterfish
+CLASS:         Giant Slaughterfish
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature, aquatic movement
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Jaws

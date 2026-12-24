@@ -4,7 +4,7 @@ INFECTED BOAR FROM NIRN
 CLASS:         Infected Boar
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Very low (5 HP
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

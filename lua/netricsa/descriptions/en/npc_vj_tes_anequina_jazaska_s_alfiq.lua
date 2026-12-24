@@ -1,10 +1,10 @@
 JAZASKA'S ALFIQ FROM ELSWEYR
 
 
-CLASS:         Alfiq
+CLASS:         Jazaska'S Alfiq
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Medium (90 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

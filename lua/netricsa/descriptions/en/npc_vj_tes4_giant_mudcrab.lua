@@ -1,10 +1,10 @@
 GIANT MUDCRAB FROM NIRN
 
 
-CLASS:         Mudcrab
+CLASS:         Giant Mudcrab
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     High (260 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers

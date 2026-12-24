@@ -4,7 +4,7 @@ YETI FROM THE FAIRY TALE
 CLASS:         Yeti
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Low (28 HP)
 HOSTILITY:     High
 WEAPONS:       Forelimbs, claws

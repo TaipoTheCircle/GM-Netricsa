@@ -4,7 +4,7 @@ IRON KNIGHT FROM THE FAIRY TALE
 CLASS:         Iron Knight
 METABOLISM:    Mechanical / magical
 PERCEPTION:    Construct
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close combat

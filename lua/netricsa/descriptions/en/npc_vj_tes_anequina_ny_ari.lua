@@ -1,10 +1,10 @@
 NY'ARI FROM ELSWEYR
 
 
-CLASS:         Pahmar
+CLASS:         Ny'Ari
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.0 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

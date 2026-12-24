@@ -4,7 +4,7 @@ XIVILAI FROM OBLIVION
 CLASS:         Xivilai
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Heavy weapons, magic, fire magic, lightning

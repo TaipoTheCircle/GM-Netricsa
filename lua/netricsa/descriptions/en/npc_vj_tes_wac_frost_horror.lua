@@ -4,7 +4,7 @@ FROST HORROR FROM NIRN
 CLASS:         Frost Horror
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Medium (95 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

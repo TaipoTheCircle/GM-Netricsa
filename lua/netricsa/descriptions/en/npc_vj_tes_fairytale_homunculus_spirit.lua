@@ -1,10 +1,10 @@
 HOMUNCULUS SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Homunculus (Spirit)
+CLASS:         Homunculus Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity, aerial movement
-SIZE:          ~2.4 m (height)
+SIZE:          ~7.9 ft (height)
 ENDURANCE:     Very low (17 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, magic, destruction magic, silence, weakening magic

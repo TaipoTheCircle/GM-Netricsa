@@ -4,7 +4,7 @@ THREE-HORNED HORROR FROM NIRN
 CLASS:         Three-horned Horror
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Medium (110 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

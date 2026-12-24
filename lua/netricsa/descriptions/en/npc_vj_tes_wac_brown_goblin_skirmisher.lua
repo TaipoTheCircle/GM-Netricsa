@@ -1,10 +1,10 @@
 BROWN GOBLIN SKIRMISHER FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Brown Goblin Skirmisher
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Medium (75 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

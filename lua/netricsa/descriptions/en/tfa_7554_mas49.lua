@@ -15,7 +15,7 @@ NOTES:
 
 - Adopted by the French Army in 1949.
 - Weighs approximately 4.7 kg with an overall length of 1100 mm.
-- Muzzle velocity reaches approximately 820 m/s.
-- Effective firing range is about 400 meters; with an optical sight, this can extend to 800 meters.
+- Muzzle velocity reaches approximately 2690 ft/s.
+- Effective firing range is about 1312 ft; with an optical sight, this can extend to 2625 ft.
 - There is a shortened variant, the MAS-49/56, which features more compact dimensions and the capability to mount a bayonet.
 - The direct gas impingement system later gained widespread recognition through its use in the American AR-15 family of rifles.

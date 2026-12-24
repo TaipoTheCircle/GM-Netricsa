@@ -4,7 +4,7 @@ FEMALE WHITE-TAILED DEER FROM NIRN
 CLASS:         Female White-tailed Deer
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Low (45 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

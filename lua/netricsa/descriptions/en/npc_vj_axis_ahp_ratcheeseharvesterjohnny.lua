@@ -1,10 +1,10 @@
 JOHNNY FROM AXIS
 
 
-CLASS:         Rat
+CLASS:         Johnny
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Incisors

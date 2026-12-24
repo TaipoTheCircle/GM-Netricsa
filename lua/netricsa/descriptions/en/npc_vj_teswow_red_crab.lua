@@ -1,10 +1,10 @@
 GIANT CRAB FROM AZEROTH
 
 
-CLASS:         Crab
+CLASS:         Giant Crab
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~3 m (height)
+SIZE:          ~9.8 ft (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers

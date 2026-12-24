@@ -4,7 +4,7 @@ MARID NEOPHYTE FROM OBLIVION
 CLASS:         Marid Neophyte
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Medium (100 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

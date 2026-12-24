@@ -4,7 +4,7 @@ GOLDEN SAINT FROM THE SHIVERING ISLES
 CLASS:         Golden Saint
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Blade, magic, sword

@@ -4,7 +4,7 @@ MANED WOLF FROM NIRN
 CLASS:         Maned Wolf
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Medium (95 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

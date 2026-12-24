@@ -4,7 +4,7 @@ WEAK WHITE TROLL FROM NIRN
 CLASS:         Weak White Troll
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Medium (80 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

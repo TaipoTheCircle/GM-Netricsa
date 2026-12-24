@@ -4,7 +4,7 @@ WHITE WOLF FROM NIRN
 CLASS:         White Wolf
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Medium (150 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

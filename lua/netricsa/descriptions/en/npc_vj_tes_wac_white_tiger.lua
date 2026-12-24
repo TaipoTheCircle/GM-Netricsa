@@ -4,7 +4,7 @@ WHITE TIGER FROM NIRN
 CLASS:         White Tiger
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     High (220 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

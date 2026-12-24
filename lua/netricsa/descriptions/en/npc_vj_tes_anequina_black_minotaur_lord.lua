@@ -1,10 +1,10 @@
 BLACK MINOTAUR LORD FROM ELSWEYR
 
 
-CLASS:         Minotaur
+CLASS:         Black Minotaur Lord
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~3.1 m (height)
+SIZE:          ~10.2 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, Touch magic

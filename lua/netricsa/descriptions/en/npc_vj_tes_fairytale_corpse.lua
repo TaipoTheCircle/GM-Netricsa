@@ -1,10 +1,10 @@
 CORPSE FROM THE FAIRY TALE
 
 
-CLASS:         Zombie
+CLASS:         Corpse
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Hands, bites

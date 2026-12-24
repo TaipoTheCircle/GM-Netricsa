@@ -4,7 +4,7 @@ JAKA FROM NIRN
 CLASS:         Jaka
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Medium (120 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

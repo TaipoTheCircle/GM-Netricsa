@@ -4,7 +4,7 @@ SCARLET XIVILAI CHERUB FROM OBLIVION
 CLASS:         Scarlet Xivilai Cherub
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

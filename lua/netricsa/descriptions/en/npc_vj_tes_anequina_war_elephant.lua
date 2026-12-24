@@ -1,10 +1,10 @@
 WAR ELEPHANT FROM ELSWEYR
 
 
-CLASS:         Elephant
+CLASS:         War Elephant
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.7 m (height)
+SIZE:          ~12.1 ft (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks

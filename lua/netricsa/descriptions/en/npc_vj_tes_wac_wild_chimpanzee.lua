@@ -4,7 +4,7 @@ WILD CHIMPANZEE FROM NIRN
 CLASS:         Wild Chimpanzee
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.0 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

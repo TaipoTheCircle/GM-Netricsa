@@ -4,7 +4,7 @@ MIRACINONYX FROM NIRN
 CLASS:         Miracinonyx
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     High (240 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

@@ -4,7 +4,7 @@ KIKIMORA FROM THE FAIRY TALE
 CLASS:         Kikimora
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~3.2 m (height)
+SIZE:          ~10.5 ft (height)
 ENDURANCE:     Low (42 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers, fire magic, destruction magic, paralysis, silence, weakening magic, magic weakening

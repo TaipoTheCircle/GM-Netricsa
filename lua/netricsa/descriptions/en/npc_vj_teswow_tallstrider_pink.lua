@@ -1,10 +1,10 @@
 MAZZRANACHE FROM AZEROTH
 
 
-CLASS:         Tallstrider
+CLASS:         Mazzranache
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Beak, legs

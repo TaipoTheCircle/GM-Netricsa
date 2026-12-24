@@ -4,7 +4,7 @@ GLIMMER FROM THE FAIRY TALE
 CLASS:         Glimmer
 METABOLISM:    Magical
 PERCEPTION:    Unusual magical creature
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Very high (500 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Strikes, magic

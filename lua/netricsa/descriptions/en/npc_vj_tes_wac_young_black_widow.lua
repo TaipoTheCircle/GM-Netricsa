@@ -4,7 +4,7 @@ YOUNG BLACK WIDOW FROM NIRN
 CLASS:         Young Black Widow
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Medium (150 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

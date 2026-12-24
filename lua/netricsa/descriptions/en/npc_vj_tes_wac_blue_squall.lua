@@ -1,10 +1,10 @@
 BLUE SQUALL FROM NIRN
 
 
-CLASS:         Fish
+CLASS:         Blue Squall
 METABOLISM:    Organic
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Very low (13 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

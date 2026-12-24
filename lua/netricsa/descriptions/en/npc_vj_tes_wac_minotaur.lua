@@ -4,7 +4,7 @@ MINOTAUR FROM NIRN
 CLASS:         Minotaur
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.4 m (height)
+SIZE:          ~7.9 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

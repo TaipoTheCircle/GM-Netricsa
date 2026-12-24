@@ -4,7 +4,7 @@ SNOW BEAST FROM NIRN
 CLASS:         Snow Beast
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~4.1 m (height)
+SIZE:          ~13.5 ft (height)
 ENDURANCE:     High (260 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

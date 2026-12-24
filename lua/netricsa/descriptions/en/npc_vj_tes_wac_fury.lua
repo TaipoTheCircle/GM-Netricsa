@@ -1,10 +1,10 @@
 FURY FROM NIRN
 
 
-CLASS:         Horse
+CLASS:         Fury
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -1,10 +1,10 @@
 XIVILAI SISTER FROM OBLIVION
 
 
-CLASS:         Xivilai
+CLASS:         Xivilai Sister
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

@@ -4,7 +4,7 @@ SCARLET ELK CUB FROM NIRN
 CLASS:         Scarlet Elk Cub
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

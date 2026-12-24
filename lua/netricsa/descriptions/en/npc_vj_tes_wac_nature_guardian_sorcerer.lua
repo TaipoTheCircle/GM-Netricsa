@@ -4,7 +4,7 @@ NATURE GUARDIAN SORCERER FROM NIRN
 CLASS:         Nature Guardian Sorcerer
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

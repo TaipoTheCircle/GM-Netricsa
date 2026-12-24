@@ -4,7 +4,7 @@ BUFFALO FROM NIRN
 CLASS:         Buffalo
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.8–3.4 m (height)
+SIZE:          ~9.2–11.2 ft (height)
 ENDURANCE:     Very low (13 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

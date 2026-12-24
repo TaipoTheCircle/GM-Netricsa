@@ -4,7 +4,7 @@ VANIR GIANT FROM NIRN
 CLASS:         Vanir Giant
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~4.8 m (height)
+SIZE:          ~15.7 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

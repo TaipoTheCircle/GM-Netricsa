@@ -4,7 +4,7 @@ STONE ATRONACH FROM THE FAIRY TALE
 CLASS:         Stone Atronach
 METABOLISM:    Elemental energy
 PERCEPTION:    Elemental entity
-SIZE:          ~2.5–3.2 m (height)
+SIZE:          ~8.2–10.5 ft (height)
 ENDURANCE:     Low (30–50 HP)
 HOSTILITY:     High
 WEAPONS:       Stone fists

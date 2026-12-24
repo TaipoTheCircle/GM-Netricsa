@@ -1,10 +1,10 @@
 DOE FROM NIRN
 
 
-CLASS:         Deer
+CLASS:         Doe
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Very low (23 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

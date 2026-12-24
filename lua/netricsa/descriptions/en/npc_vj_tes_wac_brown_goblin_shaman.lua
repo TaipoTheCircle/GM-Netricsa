@@ -1,10 +1,10 @@
 BROWN GOBLIN SHAMAN FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Brown Goblin Shaman
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Very low (11 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

@@ -4,7 +4,7 @@ CRUEL IMP FROM NIRN
 CLASS:         Cruel Imp
 METABOLISM:    Organic
 PERCEPTION:    Aerial fauna
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Low (35 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

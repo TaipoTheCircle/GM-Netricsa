@@ -1,10 +1,10 @@
 BLACK WIDOW FROM THE FAIRY TALE
 
 
-CLASS:         Spider
+CLASS:         Black Widow
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Low (35 HP)
 HOSTILITY:     High
 WEAPONS:       Chelicerae, destruction magic, paralysis, silence, magic weakening

@@ -1,10 +1,10 @@
 UNCLE LEO FROM NIRN
 
 
-CLASS:         Zombie
+CLASS:         Uncle Leo
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Moderate (80 HP)
 HOSTILITY:     High
 WEAPONS:       Hands, bites

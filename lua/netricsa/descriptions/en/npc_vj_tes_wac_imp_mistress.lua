@@ -4,7 +4,7 @@ IMP MISTRESS FROM NIRN
 CLASS:         Imp Mistress
 METABOLISM:    Organic
 PERCEPTION:    Aerial fauna
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

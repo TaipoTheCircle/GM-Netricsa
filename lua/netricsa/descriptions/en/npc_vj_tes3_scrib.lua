@@ -4,7 +4,7 @@ SCRIB FROM NIRN
 CLASS:         Scrib
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Mandibles, paralysis

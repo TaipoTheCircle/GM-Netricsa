@@ -1,10 +1,10 @@
 RAVENOUS HUNGER FROM OBLIVION
 
 
-CLASS:         Hunger
+CLASS:         Ravenous Hunger
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Very high (400 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, maw, magic

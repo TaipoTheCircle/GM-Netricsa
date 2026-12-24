@@ -1,10 +1,10 @@
 ROYAL ALFIQ FROM ELSWEYR
 
 
-CLASS:         Alfiq
+CLASS:         Royal Alfiq
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.0 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     High (160 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks

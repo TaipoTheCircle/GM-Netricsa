@@ -1,10 +1,10 @@
 BLACK GOBLIN BERSERKER FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Black Goblin Berserker
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     High (170 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

@@ -4,7 +4,7 @@ DURZOG FROM THE FAIRY TALE
 CLASS:         Durzog
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws

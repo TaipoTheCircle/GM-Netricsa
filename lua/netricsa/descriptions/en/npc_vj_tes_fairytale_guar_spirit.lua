@@ -1,10 +1,10 @@
 GUAR SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Guar (Spirit)
+CLASS:         Guar Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

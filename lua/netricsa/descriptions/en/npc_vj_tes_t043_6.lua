@@ -1,10 +1,10 @@
 MINOTAUR LORD FROM NIRN
 
 
-CLASS:         Minotaur
+CLASS:         Minotaur Lord
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.9 m (height)
+SIZE:          ~9.5 ft (height)
 ENDURANCE:     Very low (22 HP)
 HOSTILITY:     High
 WEAPONS:       Horns, fists, warhammer, destruction magic

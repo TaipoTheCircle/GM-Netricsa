@@ -4,7 +4,7 @@ HIRCINE'S WOLF FROM NIRN
 CLASS:         Hircine's Wolf
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

@@ -14,7 +14,7 @@ Compared to factory-produced machine guns, this Handmade design offers less fire
 
 NOTES:
 
-- Effective range is 3 meters.
+- Effective range is 9.8 ft.
 - Consumes 5 rounds per attack.
 - Lacks armor-piercing capabilities.
 - Requires the following materials to craft: 35 units of iron, 10 units of aluminum, 200 units of machine oil, 5 units of electrical tape or glue, 5 units of wire, 5 screws, 3 springs, and 2 iron pipes.

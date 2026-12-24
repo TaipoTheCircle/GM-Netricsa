@@ -4,7 +4,7 @@ YEBRA FROM NIRN
 CLASS:         Yebra
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1–1.3 m (height)
+SIZE:          ~3.6–4.3 ft (height)
 ENDURANCE:     Low (40–50 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -4,7 +4,7 @@ DEER FROM THE FAIRY TALE
 CLASS:         Deer
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4–1.6 m (height)
+SIZE:          ~4.6–5.2 ft (height)
 ENDURANCE:     Extreme (12–1000 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

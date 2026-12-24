@@ -4,7 +4,7 @@ CENTURION SPIDER FROM NIRN
 CLASS:         Centurion Spider
 METABOLISM:    Mechanical / magical
 PERCEPTION:    Construct
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Low (38 HP)
 HOSTILITY:     High
 WEAPONS:       Mechanical limbs

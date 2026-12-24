@@ -1,10 +1,10 @@
 JOE FROM AXIS
 
 
-CLASS:         Rat
+CLASS:         Joe
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     High (210 HP)
 HOSTILITY:     High
 WEAPONS:       Incisors

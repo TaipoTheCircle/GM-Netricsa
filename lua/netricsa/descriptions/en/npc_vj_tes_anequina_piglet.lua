@@ -1,10 +1,10 @@
 PIGLET FROM ELSWEYR
 
 
-CLASS:         Boar
+CLASS:         Piglet
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

@@ -1,10 +1,10 @@
 BLACK GOBLIN FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Black Goblin
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

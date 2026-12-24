@@ -4,7 +4,7 @@ ASH ZOMBIE FROM NIRN
 CLASS:         Ash Zombie
 METABOLISM:    Corprus-altered
 PERCEPTION:    Disease-altered organism
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Moderate (90 HP)
 HOSTILITY:     High
 WEAPONS:       Hands

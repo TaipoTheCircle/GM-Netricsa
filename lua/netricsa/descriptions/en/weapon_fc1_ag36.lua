@@ -15,4 +15,4 @@ NOTES:
 - AG36 fires an arcing projectile - account for drop at medium/long ranges.
 - Beware of self-damage in confined spaces when firing grenades; use from cover.
 - Modular mounting allows quick removal of AG36 to revert to standalone rifle operation.
-- Optics often include markings or aiming solutions for the grenade launcher to aid 50-400 m engagements.
+- Optics often include markings or aiming solutions for the grenade launcher to aid 164-1312 ft engagements.

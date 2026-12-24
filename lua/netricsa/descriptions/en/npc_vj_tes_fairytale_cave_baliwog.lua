@@ -4,7 +4,7 @@ CAVE BALIWOG FROM THE FAIRY TALE
 CLASS:         Cave Baliwog
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Jaws

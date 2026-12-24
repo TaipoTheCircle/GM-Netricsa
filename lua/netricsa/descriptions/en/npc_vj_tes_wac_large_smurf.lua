@@ -4,7 +4,7 @@ LARGE SMURF FROM NIRN
 CLASS:         Large Smurf
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

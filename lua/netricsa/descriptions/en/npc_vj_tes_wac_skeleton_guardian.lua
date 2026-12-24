@@ -1,10 +1,10 @@
 SKELETON GUARDIAN FROM NIRN
 
 
-CLASS:         Skeleton
+CLASS:         Skeleton Guardian
 METABOLISM:    Necromantic
 PERCEPTION:    Reanimated undead
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (170 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

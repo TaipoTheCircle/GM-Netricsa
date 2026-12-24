@@ -4,7 +4,7 @@ BLACK SCAMP FROM OBLIVION
 CLASS:         Black Scamp
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Medium (80 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

@@ -1,10 +1,10 @@
 ELYTRA DRONE FROM THE SHIVERING ISLES
 
 
-CLASS:         Elytra
+CLASS:         Elytra Drone
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Moderate (120 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers, destruction magic

@@ -4,7 +4,7 @@ BEAVER FROM NIRN
 CLASS:         Beaver
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

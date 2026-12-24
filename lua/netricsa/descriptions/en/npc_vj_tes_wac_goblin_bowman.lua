@@ -1,10 +1,10 @@
 GOBLIN BOWMAN FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Bowman
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Low (45 HP)
 HOSTILITY:     High
 WEAPONS:       Bow, arrows

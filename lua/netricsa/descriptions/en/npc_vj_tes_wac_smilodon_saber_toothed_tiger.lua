@@ -4,7 +4,7 @@ SMILODON SABER-TOOTHED TIGER FROM NIRN
 CLASS:         Smilodon Saber-toothed Tiger
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     High (260 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

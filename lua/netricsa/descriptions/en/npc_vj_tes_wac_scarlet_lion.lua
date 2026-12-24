@@ -4,7 +4,7 @@ SCARLET LION FROM NIRN
 CLASS:         Scarlet Lion
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

@@ -17,7 +17,7 @@ NOTES:
 - The standard STANAG magazine has a capacity of 30 rounds.
 - The barrel length is 488 mm.
 - The overall length of the rifle is 757 mm.
-- The effective firing range reaches 450 meters.
+- The effective firing range reaches 1476 ft.
 - It is equipped with folding bipods and an integrated carrying handle.
 - It is capable of launching rifle grenades.
 - In 1995, the FAMAS G2 was adopted for service by units of the French Navy.

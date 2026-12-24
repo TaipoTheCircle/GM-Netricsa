@@ -4,7 +4,7 @@ YELLOW-BELLIED OGRE CHILD FROM NIRN
 CLASS:         Yellow-bellied Ogre Child
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Medium (100 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

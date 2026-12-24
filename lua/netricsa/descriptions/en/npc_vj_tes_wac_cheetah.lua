@@ -4,7 +4,7 @@ CHEETAH FROM NIRN
 CLASS:         Cheetah
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Medium (100 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

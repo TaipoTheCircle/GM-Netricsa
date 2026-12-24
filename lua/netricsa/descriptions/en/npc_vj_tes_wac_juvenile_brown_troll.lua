@@ -4,7 +4,7 @@ JUVENILE BROWN TROLL FROM NIRN
 CLASS:         Juvenile Brown Troll
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     High (180 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

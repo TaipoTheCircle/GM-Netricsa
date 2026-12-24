@@ -1,10 +1,10 @@
 DURZOG (SHARP TOOTH) FROM NIRN
 
 
-CLASS:         Durzog
+CLASS:         Durzog (Sharp Tooth)
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     High (175 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws

@@ -1,10 +1,10 @@
 BLACK SQUALL FROM NIRN
 
 
-CLASS:         Fish
+CLASS:         Black Squall
 METABOLISM:    Organic
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Very low (13 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

@@ -4,7 +4,7 @@ BEHEMOTH FROM NIRN
 CLASS:         Behemoth
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~5.2 m (height)
+SIZE:          ~17.1 ft (height)
 ENDURANCE:     Low (28 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

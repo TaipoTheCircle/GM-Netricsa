@@ -1,10 +1,10 @@
 GUARD DURZOG FROM ELSWEYR
 
 
-CLASS:         Durzog
+CLASS:         Guard Durzog
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Medium (130 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks

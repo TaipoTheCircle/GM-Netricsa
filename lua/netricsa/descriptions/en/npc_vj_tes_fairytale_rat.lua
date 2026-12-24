@@ -4,7 +4,7 @@ RAT FROM THE FAIRY TALE
 CLASS:         Rat
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.3–0.4 m (height)
+SIZE:          ~1.0–1.3 ft (height)
 ENDURANCE:     Low (12–55 HP)
 HOSTILITY:     High
 WEAPONS:       Incisors

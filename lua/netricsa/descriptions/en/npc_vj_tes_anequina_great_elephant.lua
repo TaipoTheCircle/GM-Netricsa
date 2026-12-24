@@ -1,10 +1,10 @@
 GREAT ELEPHANT FROM ELSWEYR
 
 
-CLASS:         Elephant
+CLASS:         Great Elephant
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.7 m (height)
+SIZE:          ~12.1 ft (height)
 ENDURANCE:     Very high (850 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

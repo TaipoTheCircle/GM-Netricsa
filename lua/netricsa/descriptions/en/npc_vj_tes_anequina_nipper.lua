@@ -1,10 +1,10 @@
 NIPPER FROM ELSWEYR
 
 
-CLASS:         Alfiq
+CLASS:         Nipper
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Medium (90 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

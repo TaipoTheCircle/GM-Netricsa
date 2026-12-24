@@ -1,10 +1,10 @@
 DAGON FROM THE FAIRY TALE
 
 
-CLASS:         Daedric Prince
+CLASS:         Dagon
 METABOLISM:    Divine energy
 PERCEPTION:    Powerful manifestation
-SIZE:          ~17.4 m (height)
+SIZE:          ~57.1 ft (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Multi-armed strikes, weapons

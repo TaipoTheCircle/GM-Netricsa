@@ -4,7 +4,7 @@ INFECTED MINOTAUR FROM NIRN
 CLASS:         Infected Minotaur
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~2.7 m (height)
+SIZE:          ~8.9 ft (height)
 ENDURANCE:     Very low (15 HP
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

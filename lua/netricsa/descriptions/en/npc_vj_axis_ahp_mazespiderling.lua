@@ -1,10 +1,10 @@
 SPIDERLING FROM AXIS
 
 
-CLASS:         Spider Daedra
+CLASS:         Spiderling
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Very low (1 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, lightning, lightning, destruction magic

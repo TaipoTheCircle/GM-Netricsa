@@ -4,7 +4,7 @@ FLAME ATRONACH FROM OBLIVION
 CLASS:         Flame Atronach
 METABOLISM:    Elemental energy
 PERCEPTION:    Elemental entity
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Moderate (150 HP)
 HOSTILITY:     High
 WEAPONS:       Flame, fire magic

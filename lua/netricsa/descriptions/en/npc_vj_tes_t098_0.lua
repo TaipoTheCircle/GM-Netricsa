@@ -4,7 +4,7 @@ DWARVEN SPECTRE FROM NIRN
 CLASS:         Dwarven Spectre
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     High
 WEAPONS:       Magic, ethereal strikes, frost magic, silence

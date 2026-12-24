@@ -4,7 +4,7 @@ WEREWOLF FROM NIRN
 CLASS:         Werewolf
 METABOLISM:    Bestial
 PERCEPTION:    Terrestrial creature
-SIZE:          ~1.4–2.7 m (height)
+SIZE:          ~4.6–8.9 ft (height)
 ENDURANCE:     Very high (700–800 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs

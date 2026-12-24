@@ -4,7 +4,7 @@ CRYSTAL CRAB FROM THE FAIRY TALE
 CLASS:         Crystal Crab
 METABOLISM:    Mechanical / magical
 PERCEPTION:    Construct
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Low (24–35 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers

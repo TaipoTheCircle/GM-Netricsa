@@ -16,6 +16,6 @@ NOTES:
 - Adopted by the Greek Army in 1903.
 - Chambered for the 6.5x54mm Mannlicher-Schönauer cartridge.
 - The rotary magazine holds 5 rounds.
-- Weighs approximately 3.77 kg, with an overall length of about 1226 mm. - The rear sight is graduated up to 2,000 meters.
+- Weighs approximately 3.77 kg, with an overall length of about 1226 mm. - The rear sight is graduated up to 6.562 ft.
 - A shortened cavalry carbine version also existed.
 - The Schönauer rotary magazine ensured smooth and reliable cartridge feeding, becoming one of the key features of the entire design.

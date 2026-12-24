@@ -1,10 +1,10 @@
 MINOTAUR LORD FROM THE FAIRY TALE
 
 
-CLASS:         Minotaur
+CLASS:         Minotaur Lord
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~3.1 m (height)
+SIZE:          ~10.2 ft (height)
 ENDURANCE:     Low (28 HP)
 HOSTILITY:     High
 WEAPONS:       Horns, fists, destruction magic

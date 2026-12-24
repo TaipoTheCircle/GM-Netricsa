@@ -1,10 +1,10 @@
 WARLOCK'S SKELETON FROM NIRN
 
 
-CLASS:         Skeleton
+CLASS:         Warlock'S Skeleton
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Moderate (150 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal hands

@@ -4,7 +4,7 @@ BLUE DUCK FROM NIRN
 CLASS:         Blue Duck
 METABOLISM:    Organic
 PERCEPTION:    Aerial fauna
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Very low (5 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

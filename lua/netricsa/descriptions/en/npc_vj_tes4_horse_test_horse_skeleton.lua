@@ -4,7 +4,7 @@ HORSE FROM NIRN
 CLASS:         Horse
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Hooves

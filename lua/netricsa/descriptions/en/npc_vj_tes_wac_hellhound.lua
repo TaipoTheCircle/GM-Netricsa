@@ -4,7 +4,7 @@ HELLHOUND FROM NIRN
 CLASS:         Hellhound
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

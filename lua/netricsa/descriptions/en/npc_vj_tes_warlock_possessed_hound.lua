@@ -1,10 +1,10 @@
 POSSESSED HOUND FROM NIRN
 
 
-CLASS:         Hound
+CLASS:         Possessed Hound
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Extreme (10–2400 HP)
 HOSTILITY:     Variable
 WEAPONS:       Fangs

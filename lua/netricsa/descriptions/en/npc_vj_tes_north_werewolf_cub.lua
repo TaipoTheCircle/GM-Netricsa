@@ -1,10 +1,10 @@
 WEREWOLF CUB FROM NIRN
 
 
-CLASS:         Werewolf
+CLASS:         Werewolf Cub
 METABOLISM:    Bestial
 PERCEPTION:    Terrestrial creature
-SIZE:          ~0.9–1.2 m (height)
+SIZE:          ~3.0–3.9 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs

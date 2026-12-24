@@ -4,7 +4,7 @@ STORM FROM NIRN
 CLASS:         Storm
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Medium (100 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

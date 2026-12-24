@@ -12,7 +12,7 @@ The Beretta MAB 38, also known as the Modello 38, is an Italian submachine gun d
 
 The submachine gun uses a blowback action and fires from an open bolt. An interesting feature of early variants was their dual triggers: the front one was for single-shot fire, while the rear one was for full-auto. This eliminated the need for the shooter to switch between fire modes.
 
-The MAB 38 was used by Italian military, police, and special forces units, including paratroopers and assault troops. Thanks to its excellent accuracy, the weapon remained effective not only in close combat but also at ranges of approximately 200 meters.
+The MAB 38 was used by Italian military, police, and special forces units, including paratroopers and assault troops. Thanks to its excellent accuracy, the weapon remained effective not only in close combat but also at ranges of approximately 656 ft.
 
 NOTES:
 

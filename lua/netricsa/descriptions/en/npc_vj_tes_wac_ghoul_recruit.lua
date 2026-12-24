@@ -4,7 +4,7 @@ GHOUL RECRUIT FROM NIRN
 CLASS:         Ghoul Recruit
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

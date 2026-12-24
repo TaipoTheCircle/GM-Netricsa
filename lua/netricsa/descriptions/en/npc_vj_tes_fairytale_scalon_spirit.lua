@@ -1,10 +1,10 @@
 SCALON SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Scalon (Spirit)
+CLASS:         Scalon Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws

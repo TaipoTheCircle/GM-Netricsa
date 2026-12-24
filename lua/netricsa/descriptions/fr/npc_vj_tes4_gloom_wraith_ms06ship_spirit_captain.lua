@@ -1,0 +1,27 @@
+GABLE LE TRAÎTRE DE NIRN
+
+
+CLASSE:         Gable le Traître
+METABOLISME:    Éthéré
+PERCEPTION:     Entité spectrale
+TAILLE:         ~6.2 pi (hauteur)
+ENDURANCE:      Très faible (24 PV)
+HOSTILITE:      Élevée
+ARMES:          Coups spectraux, magie, épée spectrale, absorption de santé, magie de ralentissement
+RECOMPENSE:     100 FC
+MENACE:         Modérée
+
+DESCRIPTION:
+
+Les Wraiths sont des manifestations d'esprits agités, souvent rencontrés dans des tombes et des donjons maudits à travers Tamriel. Les circonstances qui les lient au monde mortel ne sont pas toujours connues; la nécromance et les tragédies anciennes sont parmi les explications possibles.
+
+Cet esprit a l'apparence d'un ancien capitaine et conserve la capacité de combattre après la mort.
+
+Un esprit flottant adopte la forme d’un personnage dissimulé sous une draperie. Il n’a pas besoin de locomotion ordinaire et, malgré son apparence éthérée, il est capable de manier des armes spectrales et la magie.
+
+CONSEILS:
+
+- Ne le laisse pas imposer la distance du combat. Attends la fin de son attaque, puis frappe en reculant.
+- Ne juge pas l’efficacité de tes attaques à la quantité de sang versé : une créature qui ne saigne pas peut tout de même être blessée.
+- Le givre risque de lui infliger peu de dégâts.
+- Le poison est peu efficace contre ce spécimen.

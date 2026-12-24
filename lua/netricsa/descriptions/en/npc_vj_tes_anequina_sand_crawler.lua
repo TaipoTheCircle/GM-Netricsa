@@ -1,10 +1,10 @@
 SAND CRAWLER FROM ELSWEYR
 
 
-CLASS:         Crab
+CLASS:         Sand Crawler
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

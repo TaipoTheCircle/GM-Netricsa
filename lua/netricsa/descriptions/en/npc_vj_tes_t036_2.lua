@@ -1,10 +1,10 @@
 BLOSSOM FROM NIRN
 
 
-CLASS:         Horse
+CLASS:         Blossom
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Hooves

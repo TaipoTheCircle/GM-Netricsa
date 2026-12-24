@@ -4,7 +4,7 @@ WHITE MATURE OGRE FROM NIRN
 CLASS:         White Mature Ogre
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.8 m (height)
+SIZE:          ~9.2 ft (height)
 ENDURANCE:     Low (45 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

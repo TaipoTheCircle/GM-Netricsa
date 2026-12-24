@@ -1,10 +1,10 @@
 VAMPIRE SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Ghoul (Spirit)
+CLASS:         Vampire Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Low (27 HP)
 HOSTILITY:     High
 WEAPONS:       Claws

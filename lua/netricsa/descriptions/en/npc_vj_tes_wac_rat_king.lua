@@ -4,7 +4,7 @@ RAT KING FROM NIRN
 CLASS:         Rat King
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

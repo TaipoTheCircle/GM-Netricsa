@@ -1,10 +1,10 @@
 SLAUGHTERFISH FROM NIRN
 
 
-CLASS:         Fish
+CLASS:         Slaughterfish
 METABOLISM:    Organic
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

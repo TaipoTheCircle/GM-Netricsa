@@ -1,10 +1,10 @@
 DISEASED SCALON FROM THE SHIVERING ISLES
 
 
-CLASS:         Scalon
+CLASS:         Diseased Scalon
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Moderate (125 HP)
 HOSTILITY:     High
 WEAPONS:       Fangs, claws

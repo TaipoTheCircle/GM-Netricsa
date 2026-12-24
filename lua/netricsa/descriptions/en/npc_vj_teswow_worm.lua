@@ -1,10 +1,10 @@
 GIANT CATERPILLAR
 
 
-CLASS:         Caterpillar
+CLASS:         Giant Caterpillar
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Mouthparts

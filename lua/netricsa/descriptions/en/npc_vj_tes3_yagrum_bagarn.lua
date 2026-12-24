@@ -1,10 +1,10 @@
 YAGRUM BAGARN FROM NIRN
 
 
-CLASS:         Dwemer
+CLASS:         Yagrum Bagarn
 METABOLISM:    Corprus-afflicted organism
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Medium (100 HP)
 HOSTILITY:     Friendly
 WEAPONS:       None employed

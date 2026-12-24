@@ -4,7 +4,7 @@ YOUNG OGRESS FROM NIRN
 CLASS:         Young Ogress
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

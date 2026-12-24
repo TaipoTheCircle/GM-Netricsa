@@ -1,10 +1,10 @@
 MY WHITE HORSE FROM NIRN
 
 
-CLASS:         Horse
+CLASS:         My White Horse
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Very high (400 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Hooves

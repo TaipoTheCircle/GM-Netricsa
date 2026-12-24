@@ -4,7 +4,7 @@ GRANITE GARGOYLE FROM NIRN
 CLASS:         Granite Gargoyle
 METABOLISM:    Magical / stone
 PERCEPTION:    Animated construct
-SIZE:          ~2.7 m (height)
+SIZE:          ~8.9 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

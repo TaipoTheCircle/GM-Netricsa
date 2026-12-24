@@ -4,7 +4,7 @@ SILT STRIDER FROM NIRN
 CLASS:         Silt Strider
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~19.1 m (height)
+SIZE:          ~62.7 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     Friendly
 WEAPONS:       None employed

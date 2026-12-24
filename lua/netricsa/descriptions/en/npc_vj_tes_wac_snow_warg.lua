@@ -4,7 +4,7 @@ SNOW WARG FROM NIRN
 CLASS:         Snow Warg
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     High (210 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

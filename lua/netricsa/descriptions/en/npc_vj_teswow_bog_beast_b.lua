@@ -1,10 +1,10 @@
 BOG MONSTER
 
 
-CLASS:         Bog Beast
+CLASS:         Bog Monster
 METABOLISM:    Plant-based
 PERCEPTION:    Mobile vegetation
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     High
 WEAPONS:       Arm strikes

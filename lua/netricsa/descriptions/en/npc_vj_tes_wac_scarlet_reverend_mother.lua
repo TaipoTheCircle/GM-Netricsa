@@ -4,7 +4,7 @@ SCARLET REVEREND MOTHER FROM NIRN
 CLASS:         Scarlet Reverend Mother
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.0 m (height)
+SIZE:          ~9.8 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

@@ -4,7 +4,7 @@ BLACK DOG FROM NIRN
 CLASS:         Black Dog
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.0 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     Medium (110 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

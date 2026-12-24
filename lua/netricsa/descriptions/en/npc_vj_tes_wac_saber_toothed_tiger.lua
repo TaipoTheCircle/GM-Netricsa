@@ -4,7 +4,7 @@ SABER-TOOTHED TIGER FROM NIRN
 CLASS:         Saber-toothed Tiger
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     High (240 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

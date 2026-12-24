@@ -4,7 +4,7 @@ BANSHEE
 CLASS:         Banshee
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Moderate (50–100 HP)
 HOSTILITY:     High
 WEAPONS:       Ethereal attacks

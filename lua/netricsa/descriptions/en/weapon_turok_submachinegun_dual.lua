@@ -11,7 +11,7 @@ This compact weapons was developed by ORO Defense as part of a program to standa
 
 It is manufactured using the same design as an automatic carbine chambered for pistol cartridges. The frame is one-piece stamped steel with a matte finish to reduce IR signature. The hammer-type trigger mechanism allows for single and continuous fire. It is fed from 30-round box magazines, located in front of the pistol grip.
 
-The open sights are non-adjustable and designed for a standard range of 100 meters. They are widely used by Whiskey Company units and Mendel-Gruman forces.
+The open sights are non-adjustable and designed for a standard range of 328 ft. They are widely used by Whiskey Company units and Mendel-Gruman forces.
 
 The primary customer was Whiskey Company, which received the first batch for riot control on resource worlds. Later, extensive use by Mendel-Gruman forces on a terraformed planet was noted.
 

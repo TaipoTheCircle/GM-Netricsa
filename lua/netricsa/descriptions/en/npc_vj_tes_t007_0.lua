@@ -1,10 +1,10 @@
 RIEKLING RIDER FROM NIRN
 
 
-CLASS:         Riekling
+CLASS:         Riekling Rider
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Very high (400 HP)
 HOSTILITY:     High
 WEAPONS:       Rider strikes, tusks

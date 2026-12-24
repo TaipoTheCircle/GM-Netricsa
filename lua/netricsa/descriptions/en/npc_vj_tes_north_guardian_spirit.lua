@@ -1,10 +1,10 @@
 GUARDIAN SPIRIT FROM OBLIVION
 
 
-CLASS:         Werewolf spirit
+CLASS:         Guardian Spirit
 METABOLISM:    Magical entity
 PERCEPTION:    Spirit
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Extreme (1500 HP)
 HOSTILITY:     Friendly
 WEAPONS:       Claws, fangs, regeneration

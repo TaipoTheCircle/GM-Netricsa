@@ -4,7 +4,7 @@ GAZELLE FROM NIRN
 CLASS:         Gazelle
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -1,10 +1,10 @@
 GOBLIN CAVE LORD FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Cave Lord
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Medium (90 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

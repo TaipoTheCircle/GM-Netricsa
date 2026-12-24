@@ -4,7 +4,7 @@ STONE GOLEM
 CLASS:         Stone Golem
 METABOLISM:    Mechanical / magical
 PERCEPTION:    Construct
-SIZE:          ~3 m (height)
+SIZE:          ~9.8 ft (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Stone fists

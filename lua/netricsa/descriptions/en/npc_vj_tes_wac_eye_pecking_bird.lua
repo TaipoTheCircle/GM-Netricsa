@@ -4,7 +4,7 @@ EYE PECKING BIRD FROM NIRN
 CLASS:         Eye Pecking Bird
 METABOLISM:    Organic
 PERCEPTION:    Aerial fauna
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

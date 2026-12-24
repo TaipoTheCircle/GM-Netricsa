@@ -1,10 +1,10 @@
 BLACK GOBLIN WARRIOR FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Black Goblin Warrior
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

@@ -1,10 +1,10 @@
 REDGUARD VALLEY OGRE CHIEFTAIN FROM NIRN
 
 
-CLASS:         Ogre
+CLASS:         Redguard Valley Ogre Chieftain
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Fists

@@ -4,7 +4,7 @@ ONE-HORNED DEER FROM NIRN
 CLASS:         One-horned Deer
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.4 m (height)
+SIZE:          ~7.9 ft (height)
 ENDURANCE:     Medium (70 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

@@ -1,10 +1,10 @@
 BAY HORSE FROM NIRN
 
 
-CLASS:         Horse
+CLASS:         Bay Horse
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

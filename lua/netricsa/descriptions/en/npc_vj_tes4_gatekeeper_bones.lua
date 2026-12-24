@@ -1,10 +1,10 @@
 SKELETAL GATEKEEPER FROM OBLIVION
 
 
-CLASS:         Skeletal Guardian
+CLASS:         Skeletal Gatekeeper
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~4.1 m (height)
+SIZE:          ~13.5 ft (height)
 ENDURANCE:     Very high (650 HP)
 HOSTILITY:     High
 WEAPONS:       Strikes, weapon

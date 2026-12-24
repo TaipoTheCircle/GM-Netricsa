@@ -4,7 +4,7 @@ CAMEL FROM ELSWEYR
 CLASS:         Camel
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.4 m (height)
+SIZE:          ~7.9 ft (height)
 ENDURANCE:     High (250 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

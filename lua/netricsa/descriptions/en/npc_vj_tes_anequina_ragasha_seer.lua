@@ -1,10 +1,10 @@
 RAGASHA SEER FROM ELSWEYR
 
 
-CLASS:         Ragasha
+CLASS:         Ragasha Seer
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Very low (11 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, Ranged magic, Touch magic, Self magic

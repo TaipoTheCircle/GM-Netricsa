@@ -1,10 +1,10 @@
 EVERSCAMP FROM OBLIVION
 
 
-CLASS:         Scamp
+CLASS:         Everscamp
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, magic

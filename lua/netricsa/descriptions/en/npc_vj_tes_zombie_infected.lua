@@ -4,7 +4,7 @@ INFECTED FROM NIRN
 CLASS:         Infected
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.4–1.7 m (height)
+SIZE:          ~4.6–5.6 ft (height)
 ENDURANCE:     Very low (5–20 HP
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

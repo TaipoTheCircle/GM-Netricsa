@@ -1,10 +1,10 @@
 RAM FROM THE FAIRY TALE
 
 
-CLASS:         Sheep
+CLASS:         Ram
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     High (50–250 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

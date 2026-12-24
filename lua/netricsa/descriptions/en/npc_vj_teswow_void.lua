@@ -4,7 +4,7 @@ VOIDWALKER
 CLASS:         Voidwalker
 METABOLISM:    Elemental energy
 PERCEPTION:    Elemental entity
-SIZE:          ~1.6–2.4 m (height)
+SIZE:          ~5.2–7.9 ft (height)
 ENDURANCE:     Moderate (50–100 HP)
 HOSTILITY:     High
 WEAPONS:       Energy strikes

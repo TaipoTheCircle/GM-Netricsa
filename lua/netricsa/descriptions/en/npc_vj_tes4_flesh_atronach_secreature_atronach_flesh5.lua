@@ -1,10 +1,10 @@
 REPAIRED FLESH ATRONACH FROM THE SHIVERING ISLES
 
 
-CLASS:         Flesh Atronach
+CLASS:         Repaired Flesh Atronach
 METABOLISM:    Artificial / magical
 PERCEPTION:    Animated construct
-SIZE:          ~2.8 m (height)
+SIZE:          ~9.2 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     High
 WEAPONS:       Fists, fire magic, destruction magic

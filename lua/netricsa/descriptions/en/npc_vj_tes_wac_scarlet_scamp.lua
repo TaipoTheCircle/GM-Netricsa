@@ -4,7 +4,7 @@ SCARLET SCAMP FROM OBLIVION
 CLASS:         Scarlet Scamp
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Medium (80 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

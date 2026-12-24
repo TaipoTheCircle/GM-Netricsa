@@ -4,7 +4,7 @@ STONE KEEPER
 CLASS:         Stone Keeper
 METABOLISM:    Mechanical / magical
 PERCEPTION:    Construct
-SIZE:          ~3 m (height)
+SIZE:          ~9.8 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Stone fists

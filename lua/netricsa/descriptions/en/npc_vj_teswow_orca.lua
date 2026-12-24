@@ -4,7 +4,7 @@ ORCA
 CLASS:         Orca
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature, aquatic movement
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Jaws

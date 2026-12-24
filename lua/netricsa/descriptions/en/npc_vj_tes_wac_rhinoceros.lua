@@ -4,7 +4,7 @@ RHINOCEROS FROM NIRN
 CLASS:         Rhinoceros
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Very high (550 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

@@ -15,6 +15,6 @@ NOTES:
 
 - Well-suited for engaging individual targets at medium to long ranges.
 - Not intended for use against armored vehicles or heavily armored targets.
-- Effective firing range is approximately 400 meters.
+- Effective firing range is approximately 1312 ft.
 - A paratrooper variant, the CR39, was produced, featuring a folding aluminum stock.
 - The powerful rifle cartridge ensures high effectiveness against unarmored personnel.

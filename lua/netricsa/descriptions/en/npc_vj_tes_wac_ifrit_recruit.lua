@@ -4,7 +4,7 @@ IFRIT RECRUIT FROM OBLIVION
 CLASS:         Ifrit Recruit
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

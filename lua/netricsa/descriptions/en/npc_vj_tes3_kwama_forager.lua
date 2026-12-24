@@ -4,7 +4,7 @@ KWAMA FORAGER FROM NIRN
 CLASS:         Kwama Forager
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~0.3 m (height)
+SIZE:          ~1.0 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Mandibles

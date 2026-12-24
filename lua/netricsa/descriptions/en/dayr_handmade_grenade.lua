@@ -14,7 +14,7 @@ Upon detonation, the grenade scatters metal shrapnel capable of inflicting serio
 
 NOTES:
 
-- The effective radius is 3 meters.
+- The effective radius is 9.8 ft.
 - Guaranteed to stun opponents for one turn.
 - Lacks armor-piercing capabilities.
 - Can be used to breach locked iron doors.

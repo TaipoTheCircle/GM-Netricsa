@@ -4,7 +4,7 @@ OKAPI FROM NIRN
 CLASS:         Okapi
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.2–2.5 m (height)
+SIZE:          ~7.2–8.2 ft (height)
 ENDURANCE:     Low (50–60 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

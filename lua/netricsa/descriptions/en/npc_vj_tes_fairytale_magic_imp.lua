@@ -1,10 +1,10 @@
 MAGIC IMP FROM THE FAIRY TALE
 
 
-CLASS:         Imp
+CLASS:         Magic Imp
 METABOLISM:    Magical
 PERCEPTION:    Unusual magical creature, aerial movement
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Low (35 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Claws, magic, fire magic, frost magic, lightning

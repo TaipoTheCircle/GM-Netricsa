@@ -1,10 +1,10 @@
 DEITOR SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Deitor (Spirit)
+CLASS:         Deitor Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Very low (22 HP)
 HOSTILITY:     High
 WEAPONS:       Jaws, claws

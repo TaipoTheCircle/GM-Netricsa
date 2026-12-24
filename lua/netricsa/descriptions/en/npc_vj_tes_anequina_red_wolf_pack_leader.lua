@@ -1,10 +1,10 @@
 RED WOLF PACK LEADER FROM ELSWEYR
 
 
-CLASS:         Wolf
+CLASS:         Red Wolf Pack Leader
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     High (180 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

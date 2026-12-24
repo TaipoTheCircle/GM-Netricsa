@@ -1,10 +1,10 @@
 BLACK XIVILAI MOTHER FROM OBLIVION
 
 
-CLASS:         Xivilai
+CLASS:         Black Xivilai Mother
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

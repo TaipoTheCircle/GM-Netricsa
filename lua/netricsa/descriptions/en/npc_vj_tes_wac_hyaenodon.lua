@@ -4,7 +4,7 @@ HYAENODON FROM NIRN
 CLASS:         Hyaenodon
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Medium (70 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

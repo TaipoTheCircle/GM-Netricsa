@@ -1,10 +1,10 @@
 GOBLIN SKIRMISHER FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Skirmisher
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, axe, sword, bow, arrows

@@ -12,6 +12,6 @@ A U.S. - designed directional anti-personnel mine developed in the 1950s and wid
 
 NOTES:
 
-- Effectiveness: approx. 60° arc and effective out to ~50 m; highest lethality at close ranges (notable casualty probability within ~5-15 m, with injuries possible farther out). 
-- Safety distances: US FM 20-32 prescribes standoff/safety guidelines (example safe distances: 250 m forward for friendly forces, 100 m to sides/rear - use when emplacing). 
+- Effectiveness: approx. 60° arc and effective out to ~164 ft; highest lethality at close ranges (notable casualty probability within ~16.4-49 ft, with injuries possible farther out). 
+- Safety distances: US FM 20-32 prescribes standoff/safety guidelines (example safe distances: 820 ft forward for friendly forces, 328 ft to sides/rear - use when emplacing). 
 - Limitations: single-use, hazard to noncombatants in populated areas, requires careful placement, camouflaging and sector calculation. 

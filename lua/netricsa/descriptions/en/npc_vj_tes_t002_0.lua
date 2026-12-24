@@ -4,7 +4,7 @@ DRAUGR FROM NIRN
 CLASS:         Draugr
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Hand strikes

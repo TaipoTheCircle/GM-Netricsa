@@ -4,7 +4,7 @@ XIASTIM FROM NIRN
 CLASS:         Xiastim
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.6 m (height)
+SIZE:          ~8.5 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

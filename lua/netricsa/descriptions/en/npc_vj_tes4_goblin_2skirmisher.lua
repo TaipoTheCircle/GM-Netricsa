@@ -1,10 +1,10 @@
 GOBLIN FOOTSOLDIER FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Footsoldier
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     Moderate (75 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, axe, sword

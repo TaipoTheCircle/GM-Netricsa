@@ -4,7 +4,7 @@ FOX FROM THE FAIRY TALE
 CLASS:         Fox
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.7 m (height)
+SIZE:          ~2.3 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     Friendly
 WEAPONS:       None employed

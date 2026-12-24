@@ -1,10 +1,10 @@
 DUN HORSE FROM NIRN
 
 
-CLASS:         Horse
+CLASS:         Dun Horse
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

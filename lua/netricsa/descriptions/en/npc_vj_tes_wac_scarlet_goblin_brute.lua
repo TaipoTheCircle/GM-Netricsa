@@ -1,10 +1,10 @@
 SCARLET GOBLIN BRUTE FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Scarlet Goblin Brute
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~3.4 m (height)
+SIZE:          ~11.2 ft (height)
 ENDURANCE:     High (280 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

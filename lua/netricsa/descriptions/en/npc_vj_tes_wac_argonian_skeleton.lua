@@ -1,10 +1,10 @@
 ARGONIAN SKELETON FROM NIRN
 
 
-CLASS:         Skeleton
+CLASS:         Argonian Skeleton
 METABOLISM:    Necromantic
 PERCEPTION:    Reanimated undead
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

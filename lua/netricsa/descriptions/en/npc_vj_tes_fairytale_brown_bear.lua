@@ -1,10 +1,10 @@
 BROWN BEAR FROM THE FAIRY TALE
 
 
-CLASS:         Bear
+CLASS:         Brown Bear
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1–1.2 m (height)
+SIZE:          ~3.3–3.9 ft (height)
 ENDURANCE:     Extreme (330–1330 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Claws, fangs

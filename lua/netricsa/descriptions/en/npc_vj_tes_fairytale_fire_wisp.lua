@@ -1,10 +1,10 @@
 FIRE WISP FROM THE FAIRY TALE
 
 
-CLASS:         Magical Wisp
+CLASS:         Fire Wisp
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity, aerial movement
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Magic, fire magic

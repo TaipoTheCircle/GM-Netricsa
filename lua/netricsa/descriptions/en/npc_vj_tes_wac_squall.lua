@@ -4,7 +4,7 @@ SQUALL FROM NIRN
 CLASS:         Squall
 METABOLISM:    Organic
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.5–0.6 m (height)
+SIZE:          ~1.6–2.0 ft (height)
 ENDURANCE:     Very low (13 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

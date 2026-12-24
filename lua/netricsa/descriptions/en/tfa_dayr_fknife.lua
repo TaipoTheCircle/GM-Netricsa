@@ -16,5 +16,5 @@ NOTES:
 - Crafting requires 1 flint, 1 stick, and 3 units of electrical tape or glue.
 - Has a durability of 15 uses.
 - Cannot be repaired.
-- On a successful hit, it causes bleeding, which deals 5 points of damage over the course of two turns.
+- A successful strike causes a wound that continues bleeding afterwards.
 - Used for butchering carcasses and processing certain resources.

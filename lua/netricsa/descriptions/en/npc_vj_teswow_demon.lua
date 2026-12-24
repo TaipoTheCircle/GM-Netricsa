@@ -1,10 +1,10 @@
 DEMON LORD
 
 
-CLASS:         Demon
+CLASS:         Demon Lord
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~3.1 m (height)
+SIZE:          ~10.2 ft (height)
 ENDURANCE:     Extreme (5000 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, strikes

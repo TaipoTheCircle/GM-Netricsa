@@ -1,10 +1,10 @@
 ZEBRA FROM NIRN
 
 
-CLASS:         Horse
+CLASS:         Zebra
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

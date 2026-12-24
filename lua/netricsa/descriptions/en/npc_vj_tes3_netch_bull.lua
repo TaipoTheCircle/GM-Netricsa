@@ -4,7 +4,7 @@ BULL NETCH FROM NIRN
 CLASS:         Bull Netch
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna, aerial movement
-SIZE:          ~11 m (height)
+SIZE:          ~36 ft (height)
 ENDURANCE:     Moderate (145 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Tendrils, destruction magic

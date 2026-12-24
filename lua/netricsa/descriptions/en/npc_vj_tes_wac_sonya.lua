@@ -4,7 +4,7 @@ SONYA FROM NIRN
 CLASS:         Sonya
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

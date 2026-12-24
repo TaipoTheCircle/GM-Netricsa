@@ -4,7 +4,7 @@ UDERFRYKTE FROM NIRN
 CLASS:         Uderfrykte
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, heavy strikes

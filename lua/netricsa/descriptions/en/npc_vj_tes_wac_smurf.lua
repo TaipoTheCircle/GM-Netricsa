@@ -4,7 +4,7 @@ SMURF FROM NIRN
 CLASS:         Smurf
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

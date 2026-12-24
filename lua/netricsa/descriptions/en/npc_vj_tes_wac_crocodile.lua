@@ -4,7 +4,7 @@ CROCODILE FROM NIRN
 CLASS:         Crocodile
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Medium (125 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

@@ -4,7 +4,7 @@ BLACK CRAYFISH FROM NIRN
 CLASS:         Black Crayfish
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.2 m (height)
+SIZE:          ~0.7 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

@@ -1,10 +1,10 @@
 HAMMERHEAD SHARK FROM NIRN
 
 
-CLASS:         Fish
+CLASS:         Hammerhead Shark
 METABOLISM:    Organic
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Very low (13 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

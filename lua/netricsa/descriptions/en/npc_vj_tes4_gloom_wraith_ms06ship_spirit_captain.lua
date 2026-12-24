@@ -1,10 +1,10 @@
 GABLE THE TRAITOR FROM NIRN
 
 
-CLASS:         Wraith
+CLASS:         Gable the Traitor
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Very low (24 HP)
 HOSTILITY:     High
 WEAPONS:       Spectral strikes, magic, spectral sword, health absorption, slowing magic

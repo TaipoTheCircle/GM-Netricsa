@@ -1,10 +1,10 @@
 BLACK PANTHER FROM ELSWEYR
 
 
-CLASS:         Panther
+CLASS:         Black Panther
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.0 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     High (160 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

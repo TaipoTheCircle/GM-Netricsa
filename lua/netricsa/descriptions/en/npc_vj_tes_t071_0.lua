@@ -4,7 +4,7 @@ FROST ATRONACH FROM OBLIVION
 CLASS:         Frost Atronach
 METABOLISM:    Elemental energy
 PERCEPTION:    Elemental entity
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     High (280 HP)
 HOSTILITY:     High
 WEAPONS:       Icy fists, frost magic

@@ -4,7 +4,7 @@ GERENUK FROM NIRN
 CLASS:         Gerenuk
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.9–2.2 m (height)
+SIZE:          ~6.2–7.2 ft (height)
 ENDURANCE:     Low (40–45 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

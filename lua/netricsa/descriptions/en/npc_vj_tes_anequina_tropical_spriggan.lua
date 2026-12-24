@@ -1,10 +1,10 @@
 TROPICAL SPRIGGAN FROM ELSWEYR
 
 
-CLASS:         Spriggan
+CLASS:         Tropical Spriggan
 METABOLISM:    Magical
 PERCEPTION:    Magical entity
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (175 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, Touch magic, Self magic

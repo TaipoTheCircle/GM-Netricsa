@@ -1,10 +1,10 @@
 BLACK GOBLIN CHIEF FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Black Goblin Chief
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     High (170 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

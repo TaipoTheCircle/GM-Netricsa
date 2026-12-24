@@ -4,7 +4,7 @@ WRAITH FROM NIRN
 CLASS:         Wraith
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Very high (400 HP)
 HOSTILITY:     High
 WEAPONS:       Spectral strikes, magic, spectral sword, frost magic, health absorption, silence

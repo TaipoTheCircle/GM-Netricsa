@@ -1,10 +1,10 @@
 STRIPED TUNA FROM ELSWEYR
 
 
-CLASS:         Fish
+CLASS:         Striped Tuna
 METABOLISM:    Biological
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

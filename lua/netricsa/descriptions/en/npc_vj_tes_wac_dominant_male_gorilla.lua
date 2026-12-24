@@ -4,7 +4,7 @@ DOMINANT MALE GORILLA FROM NIRN
 CLASS:         Dominant Male Gorilla
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.0 m (height)
+SIZE:          ~9.8 ft (height)
 ENDURANCE:     High (280 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

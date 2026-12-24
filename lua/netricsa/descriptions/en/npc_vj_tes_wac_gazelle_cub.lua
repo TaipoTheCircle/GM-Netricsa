@@ -4,7 +4,7 @@ GAZELLE CUB FROM NIRN
 CLASS:         Gazelle Cub
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.9 m (height)
+SIZE:          ~3.0 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

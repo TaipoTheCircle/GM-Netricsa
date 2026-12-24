@@ -4,7 +4,7 @@ SCAMP FROM OBLIVION
 CLASS:         Scamp
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Moderate (80 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Claws, magic, fire magic

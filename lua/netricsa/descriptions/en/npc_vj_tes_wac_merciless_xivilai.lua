@@ -1,10 +1,10 @@
 MERCILESS XIVILAI FROM OBLIVION
 
 
-CLASS:         Xivilai
+CLASS:         Merciless Xivilai
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~4.5 m (height)
+SIZE:          ~14.8 ft (height)
 ENDURANCE:     Very low (22 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

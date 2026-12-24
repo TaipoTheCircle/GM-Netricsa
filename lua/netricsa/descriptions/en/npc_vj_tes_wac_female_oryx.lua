@@ -4,7 +4,7 @@ FEMALE ORYX FROM NIRN
 CLASS:         Female Oryx
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Medium (70 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

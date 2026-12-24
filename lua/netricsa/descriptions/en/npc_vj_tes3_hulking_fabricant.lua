@@ -1,10 +1,10 @@
 HULKING FABRICANT FROM NIRN
 
 
-CLASS:         Fabricant
+CLASS:         Hulking Fabricant
 METABOLISM:    Biomechanical
 PERCEPTION:    Artificial organism
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Very high (400 HP)
 HOSTILITY:     High
 WEAPONS:       Mechanical limbs

@@ -1,10 +1,10 @@
 BROWN GOBLIN SHAMAVAN FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Brown Goblin Shamavan
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Very low (9 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

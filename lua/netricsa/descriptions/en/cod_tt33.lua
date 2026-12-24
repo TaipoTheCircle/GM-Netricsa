@@ -12,7 +12,7 @@ A Soviet self-loading pistol designed by Fyodor Tokarev and adopted in the 1930s
 
 The pistol uses a short-recoil action with tilting barrel locking. The design is relatively simple and easy to manufacture, and the 7.62x25mm cartridge has a high muzzle velocity.
 
-The TT is designed primarily for close-quarters combat. The light weight and relatively high cartridge power allow for quick follow-up shots, and the simple design is well suited for mass military use. The effective range is approximately 50 meters.
+The TT is designed primarily for close-quarters combat. The light weight and relatively high cartridge power allow for quick follow-up shots, and the simple design is well suited for mass military use. The effective range is approximately 164 ft.
 
 NOTES:
 

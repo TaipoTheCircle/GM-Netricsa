@@ -1,10 +1,10 @@
 GIANT INSECT
 
 
-CLASS:         Insect
+CLASS:         Giant Insect
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~4.6 m (height)
+SIZE:          ~15.1 ft (height)
 ENDURANCE:     Extreme (2000 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Mandibles when defending

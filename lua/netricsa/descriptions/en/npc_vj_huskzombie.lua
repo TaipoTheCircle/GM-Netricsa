@@ -19,7 +19,7 @@ They terrorize deserts, savannas, and other hot biomes. They roam in groups of 2
 
 The Husk's main characteristic is its "Hunger" attack. If it's empty-handed (no weapons), its touch drains your hunger faster than sand drains water. The duration of the effect depends on the difficulty and regional difficulty: from 7 to 30 seconds. A shield blocks both damage and hunger, so keep it ready.
 
-Otherwise, the Husk behaves like a normal zombie: it stalks victims, villagers, iron golems, and turtle eggs from a distance of 40 meters. It can pick up objects, break down doors, and set ambushes. If a Husk enters water, it will begin to shake after 30 seconds, and after another 15 seconds, it will transform into a normal zombie. This process is irreversible, even if you pull it out onto dry land. This zombie can then become a drowned zombie if it continues to sit in the water.
+Otherwise, the Husk behaves like a normal zombie: it stalks victims, villagers, iron golems, and turtle eggs from a distance of 131 ft. It can pick up objects, break down doors, and set ambushes. If a Husk enters water, it will begin to shake after 30 seconds, and after another 15 seconds, it will transform into a normal zombie. This process is irreversible, even if you pull it out onto dry land. This zombie can then become a drowned zombie if it continues to sit in the water.
 
 Upon death, a husk leaves behind rotten flesh, and occasionally a carrot, potato, or iron ingot. A baked potato drops if the mob is burned. If the husk was equipped, it drops with a 100% chance. On Halloween, they can spawn with a pumpkin on their head.
 

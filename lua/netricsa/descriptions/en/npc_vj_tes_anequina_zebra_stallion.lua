@@ -1,10 +1,10 @@
 ZEBRA STALLION FROM ELSWEYR
 
 
-CLASS:         Horse
+CLASS:         Zebra Stallion
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     Very high (400 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

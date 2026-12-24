@@ -4,7 +4,7 @@ MOUSE FROM THE FAIRY TALE
 CLASS:         Mouse
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

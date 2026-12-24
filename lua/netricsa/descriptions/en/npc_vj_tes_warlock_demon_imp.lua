@@ -1,10 +1,10 @@
 DEMON (IMP)
 
 
-CLASS:         Spectral Demon
+CLASS:         Demon (Imp)
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity, aerial movement
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     Variable
 WEAPONS:       Magical strikes, fire magic, frost magic, lightning

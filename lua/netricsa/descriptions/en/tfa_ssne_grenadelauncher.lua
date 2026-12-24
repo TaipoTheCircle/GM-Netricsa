@@ -15,9 +15,9 @@ This model allows three different types of grenade to be launched once the relev
 
 Standard rounds will explode on contact if they collide with enemies or within seconds of impact otherwise.
 
-The Limpet Grenade will stick to any flat surface it lands on and detonate when it detects movement within a 5m radius.
+The Limpet Grenade will stick to any flat surface it lands on and detonate when it detects movement within a 16.4 ft radius.
 
-Spider Mines have an extendable set of legs and an onboard AI that will seek out the nearest bionic life form within its 10m sensory range.
+Spider Mines have an extendable set of legs and an onboard AI that will seek out the nearest bionic life form within its 32.8 ft sensory range.
 
 NOTES:
 

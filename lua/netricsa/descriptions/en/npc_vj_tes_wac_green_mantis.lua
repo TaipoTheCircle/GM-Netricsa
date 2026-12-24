@@ -4,7 +4,7 @@ GREEN MANTIS FROM NIRN
 CLASS:         Green Mantis
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     High (180 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

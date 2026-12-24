@@ -4,7 +4,7 @@ IFRIT ADEPT FROM OBLIVION
 CLASS:         Ifrit Adept
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Very high (350 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

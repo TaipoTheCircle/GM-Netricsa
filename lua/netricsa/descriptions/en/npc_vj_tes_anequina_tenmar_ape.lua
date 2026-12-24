@@ -1,10 +1,10 @@
 TENMAR APE FROM ELSWEYR
 
 
-CLASS:         Ape
+CLASS:         Tenmar Ape
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Low (55 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

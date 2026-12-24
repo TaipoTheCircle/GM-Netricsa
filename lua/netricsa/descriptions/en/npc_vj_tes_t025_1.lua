@@ -1,10 +1,10 @@
 ELYTRA LEADER FROM THE SHIVERING ISLES
 
 
-CLASS:         Elytra
+CLASS:         Elytra Leader
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     High (275 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers, destruction magic, fatigue drain

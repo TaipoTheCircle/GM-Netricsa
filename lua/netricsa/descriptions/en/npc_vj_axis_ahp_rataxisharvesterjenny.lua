@@ -1,10 +1,10 @@
 JENNY FROM AXIS
 
 
-CLASS:         Rat
+CLASS:         Jenny
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     High (298 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Incisors

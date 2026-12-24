@@ -1,10 +1,10 @@
 RIDING CAMEL FROM ELSWEYR
 
 
-CLASS:         Camel
+CLASS:         Riding Camel
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.4 m (height)
+SIZE:          ~7.9 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

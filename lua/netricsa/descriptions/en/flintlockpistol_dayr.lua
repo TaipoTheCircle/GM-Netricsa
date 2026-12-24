@@ -14,7 +14,7 @@ Despite its crude construction and lack of even basic aiming sights, the "Samopa
 
 NOTES:
 
-- Firing range is 3 meters.
+- Firing range is 9.8 ft.
 - Possesses armor-piercing properties.
 - Requires 1 handmade cartridge per shot.
 - Crafting requires 1 iron pipe, 1 stick, 1 piece of flint, 4 nails, and 4 units of electrical tape or glue.

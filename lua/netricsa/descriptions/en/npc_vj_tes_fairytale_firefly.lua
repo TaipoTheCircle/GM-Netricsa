@@ -4,7 +4,7 @@ FIREFLY FROM THE FAIRY TALE
 CLASS:         Firefly
 METABOLISM:    Magical
 PERCEPTION:    Unusual magical creature, aerial movement
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

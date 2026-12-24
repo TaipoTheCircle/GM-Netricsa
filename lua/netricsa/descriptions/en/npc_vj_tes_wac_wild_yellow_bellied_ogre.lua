@@ -4,7 +4,7 @@ WILD YELLOW-BELLIED OGRE FROM NIRN
 CLASS:         Wild Yellow-bellied Ogre
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~4.2 m (height)
+SIZE:          ~13.8 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

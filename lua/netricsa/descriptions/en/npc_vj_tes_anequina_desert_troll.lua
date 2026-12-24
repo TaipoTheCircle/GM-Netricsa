@@ -1,10 +1,10 @@
 DESERT TROLL FROM ELSWEYR
 
 
-CLASS:         Troll
+CLASS:         Desert Troll
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Medium (100 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

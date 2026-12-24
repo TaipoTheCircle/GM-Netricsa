@@ -4,7 +4,7 @@ CAVE SPIDER FROM NIRN
 CLASS:         Cave Spider
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Medium (70 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

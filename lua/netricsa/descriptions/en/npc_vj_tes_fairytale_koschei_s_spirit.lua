@@ -1,10 +1,10 @@
 KOSCHEI'S SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Wraith
+CLASS:         Koschei'S Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity, aerial movement
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Moderate (85–150 HP)
 HOSTILITY:     Variable
 WEAPONS:       Spectral strikes, magic, fire magic, destruction magic, paralysis, silence, magic weakening

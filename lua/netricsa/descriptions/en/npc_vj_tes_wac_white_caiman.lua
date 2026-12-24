@@ -4,7 +4,7 @@ WHITE CAIMAN FROM NIRN
 CLASS:         White Caiman
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.3 m (height)
+SIZE:          ~1.0 ft (height)
 ENDURANCE:     Low (45 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

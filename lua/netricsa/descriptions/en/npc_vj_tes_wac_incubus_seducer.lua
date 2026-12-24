@@ -4,7 +4,7 @@ INCUBUS SEDUCER FROM OBLIVION
 CLASS:         Incubus Seducer
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

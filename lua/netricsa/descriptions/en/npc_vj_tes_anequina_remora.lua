@@ -1,10 +1,10 @@
 REMORA FROM ELSWEYR
 
 
-CLASS:         Fish
+CLASS:         Remora
 METABOLISM:    Biological
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.3 m (height)
+SIZE:          ~1.0 ft (height)
 ENDURANCE:     Very low (16 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

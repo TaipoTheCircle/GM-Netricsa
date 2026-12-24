@@ -4,7 +4,7 @@ MALE GAZELLE FROM NIRN
 CLASS:         Male Gazelle
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Low (45 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

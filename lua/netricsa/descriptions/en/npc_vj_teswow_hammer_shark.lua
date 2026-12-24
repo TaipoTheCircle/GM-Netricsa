@@ -4,7 +4,7 @@ HAMMERHEAD SHARK
 CLASS:         Hammerhead Shark
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature, aquatic movement
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Moderate (100 HP)
 HOSTILITY:     High
 WEAPONS:       Jaws

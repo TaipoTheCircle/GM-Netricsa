@@ -4,7 +4,7 @@ STEAM CENTURION FROM NIRN
 CLASS:         Steam Centurion
 METABOLISM:    Mechanical / magical
 PERCEPTION:    Construct
-SIZE:          ~2 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Moderate (150 HP)
 HOSTILITY:     High
 WEAPONS:       Mechanical fists

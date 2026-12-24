@@ -1,10 +1,10 @@
 BLACK XIVILAI LORD FROM OBLIVION
 
 
-CLASS:         Xivilai
+CLASS:         Black Xivilai Lord
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~2.3 m (height)
+SIZE:          ~7.5 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks, ranged magic

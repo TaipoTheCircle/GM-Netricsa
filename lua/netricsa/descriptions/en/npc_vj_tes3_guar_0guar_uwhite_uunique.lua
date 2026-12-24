@@ -1,10 +1,10 @@
 WHITE GUAR FROM NIRN
 
 
-CLASS:         Guar
+CLASS:         White Guar
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.2 m (height)
+SIZE:          ~7.2 ft (height)
 ENDURANCE:     Low (38 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Bite

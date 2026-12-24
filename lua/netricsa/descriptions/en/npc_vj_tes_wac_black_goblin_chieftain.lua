@@ -1,10 +1,10 @@
 BLACK GOBLIN CHIEFTAIN FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Black Goblin Chieftain
 METABOLISM:    Organic
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~2.5 m (height)
+SIZE:          ~8.2 ft (height)
 ENDURANCE:     Low (25 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

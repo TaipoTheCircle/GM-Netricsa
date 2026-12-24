@@ -1,10 +1,10 @@
 FADED WRAITH FROM THE FAIRY TALE
 
 
-CLASS:         Wraith
+CLASS:         Faded Wraith
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity, aerial movement
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Spectral strikes, magic, frost magic, silence

@@ -4,7 +4,7 @@ FROST ATRONACH FROM AXIS
 CLASS:         Frost Atronach
 METABOLISM:    Elemental energy
 PERCEPTION:    Elemental entity
-SIZE:          ~2.7 m (height)
+SIZE:          ~8.9 ft (height)
 ENDURANCE:     High (280 HP)
 HOSTILITY:     High
 WEAPONS:       Icy fists, frost magic

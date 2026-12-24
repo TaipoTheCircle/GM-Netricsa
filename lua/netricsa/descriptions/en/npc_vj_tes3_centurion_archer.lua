@@ -1,10 +1,10 @@
 CENTURION ARCHER FROM NIRN
 
 
-CLASS:         Centurion Sphere
+CLASS:         Centurion Archer
 METABOLISM:    Mechanical / magical
 PERCEPTION:    Construct
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     High (300 HP)
 HOSTILITY:     High
 WEAPONS:       Integrated crossbow, arrows

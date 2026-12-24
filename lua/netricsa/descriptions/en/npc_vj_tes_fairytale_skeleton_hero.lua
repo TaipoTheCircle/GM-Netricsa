@@ -1,10 +1,10 @@
 SKELETON HERO FROM THE FAIRY TALE
 
 
-CLASS:         Skeleton
+CLASS:         Skeleton Hero
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Low (28 HP)
 HOSTILITY:     High
 WEAPONS:       Skeletal hands

@@ -4,7 +4,7 @@ THRESHADON FROM AZEROTH
 CLASS:         Threshadon
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature, aquatic movement
-SIZE:          ~3 m (height)
+SIZE:          ~9.8 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     High
 WEAPONS:       Jaws

@@ -4,7 +4,7 @@ ALFIQ FROM ELSWEYR
 CLASS:         Alfiq
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~0.6–0.8 m (height)
+SIZE:          ~2.0–2.6 ft (height)
 ENDURANCE:     Medium (80–90 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

@@ -1,10 +1,10 @@
 GUITARFISH FROM ELSWEYR
 
 
-CLASS:         Fish
+CLASS:         Guitarfish
 METABOLISM:    Biological
 PERCEPTION:    Aquatic fauna
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Low (60 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

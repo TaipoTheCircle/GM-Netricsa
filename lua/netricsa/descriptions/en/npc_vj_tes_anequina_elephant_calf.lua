@@ -1,10 +1,10 @@
 ELEPHANT CALF FROM ELSWEYR
 
 
-CLASS:         Elephant
+CLASS:         Elephant Calf
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.3 m (height)
+SIZE:          ~4.3 ft (height)
 ENDURANCE:     Medium (80 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

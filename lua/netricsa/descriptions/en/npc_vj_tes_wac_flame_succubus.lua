@@ -4,7 +4,7 @@ FLAME SUCCUBUS FROM OBLIVION
 CLASS:         Flame Succubus
 METABOLISM:    Daedric
 PERCEPTION:    Magical entity
-SIZE:          ~1.5 m (height)
+SIZE:          ~4.9 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks, ranged magic

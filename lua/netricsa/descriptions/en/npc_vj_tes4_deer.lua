@@ -4,7 +4,7 @@ DEER FROM NIRN
 CLASS:         Deer
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.4 m (height)
+SIZE:          ~4.6 ft (height)
 ENDURANCE:     Very low (12 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

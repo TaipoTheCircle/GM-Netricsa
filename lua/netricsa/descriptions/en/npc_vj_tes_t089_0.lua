@@ -4,7 +4,7 @@ ASH GHOUL FROM NIRN
 CLASS:         Ash Ghoul
 METABOLISM:    Corprus-altered
 PERCEPTION:    Disease-altered organism
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Hands, magic, lightning, health drain

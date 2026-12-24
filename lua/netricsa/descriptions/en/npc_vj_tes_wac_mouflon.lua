@@ -4,7 +4,7 @@ MOUFLON FROM NIRN
 CLASS:         Mouflon
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2–1.4 m (height)
+SIZE:          ~3.9–4.6 ft (height)
 ENDURANCE:     Low (50–60 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

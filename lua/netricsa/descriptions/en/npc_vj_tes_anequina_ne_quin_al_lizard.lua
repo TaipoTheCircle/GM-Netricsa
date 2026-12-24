@@ -1,10 +1,10 @@
 NE-QUIN-AL LIZARD FROM ELSWEYR
 
 
-CLASS:         Desert Lizard
+CLASS:         Ne-Quin-Al Lizard
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     High (180 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

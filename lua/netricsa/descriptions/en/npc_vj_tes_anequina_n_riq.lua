@@ -1,10 +1,10 @@
 N'RIQ FROM ELSWEYR
 
 
-CLASS:         Alfiq
+CLASS:         N'Riq
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~0.6 m (height)
+SIZE:          ~2.0 ft (height)
 ENDURANCE:     Medium (90 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

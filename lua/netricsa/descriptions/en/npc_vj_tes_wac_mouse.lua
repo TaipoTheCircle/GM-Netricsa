@@ -4,7 +4,7 @@ MOUSE FROM NIRN
 CLASS:         Mouse
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.2–0.3 m (height)
+SIZE:          ~0.7–1.0 ft (height)
 ENDURANCE:     Very low (5 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

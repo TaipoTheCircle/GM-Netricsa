@@ -1,10 +1,10 @@
 PLAGUE BEAR FROM NIRN
 
 
-CLASS:         Bear
+CLASS:         Plague Bear
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.6 m (height)
+SIZE:          ~5.2 ft (height)
 ENDURANCE:     High (180 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs

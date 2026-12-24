@@ -1,10 +1,10 @@
 GREY DURZOG FROM ELSWEYR
 
 
-CLASS:         Durzog
+CLASS:         Grey Durzog
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

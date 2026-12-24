@@ -1,10 +1,10 @@
 MARIUS CARO'S STALLION FROM ELSWEYR
 
 
-CLASS:         Horse
+CLASS:         Marius Caro'S Stallion
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Very high (400 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

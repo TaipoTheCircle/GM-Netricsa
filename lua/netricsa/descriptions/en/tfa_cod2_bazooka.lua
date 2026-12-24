@@ -10,7 +10,7 @@ DESCRIPTION:
 
 This American hand-held anti-tank grenade launcher was developed in 1942. It featured a double-ended launch tube with an electrically ignited system and was primarily designed for use against armored vehicles. The M1 entered service with the US Army in 1942 and was used beginning with the North African Campaign.
 
-The grenade launcher fires 60mm rocket-propelled grenades with a shaped-charge warhead. Unlike a conventional recoilless rifle, the grenade is equipped with a rocket propellant that accelerates it as it moves along the launch tube. The maximum range was approximately 365 meters, and the effective range was approximately 135 meters.
+The grenade launcher fires 60mm rocket-propelled grenades with a shaped-charge warhead. Unlike a conventional recoilless rifle, the grenade is equipped with a rocket propellant that accelerates it as it moves along the launch tube. The maximum range was approximately 1198 ft, and the effective range was approximately 443 ft.
 
 One of the early features of the M1 was its electric ignition system. The batteries and indicator light were located inside the shoulder rest, so the system allowed for checking for electrical contact before firing.
 

@@ -1,10 +1,10 @@
 GUARDIAN SERVANT FROM NIRN
 
 
-CLASS:         Skeleton
+CLASS:         Guardian Servant
 METABOLISM:    Necromantic
 PERCEPTION:    Reanimated undead
-SIZE:          ~3.4 m (height)
+SIZE:          ~11.2 ft (height)
 ENDURANCE:     Extreme (1800 HP)
 HOSTILITY:     High
 WEAPONS:       Daedric sword and shield

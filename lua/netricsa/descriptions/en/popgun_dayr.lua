@@ -14,7 +14,7 @@ The "PopGun" uses homemade cartridges and can strike multiple targets simultaneo
 
 NOTES:
 
-- Effective range: 3 meters.
+- Effective range: 9.8 ft.
 - Area of effect: 1x3 meters.
 - Lacks armor-piercing properties.
 - Durability: 20 shots.

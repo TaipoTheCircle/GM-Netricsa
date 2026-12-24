@@ -1,10 +1,10 @@
 ANCIENT WARRIOR FROM NIRN
 
 
-CLASS:         Skeleton
+CLASS:         Ancient Warrior
 METABOLISM:    Necromantic
 PERCEPTION:    Reanimated undead
-SIZE:          ~2.0 m (height)
+SIZE:          ~6.6 ft (height)
 ENDURANCE:     Extreme (1000 HP)
 HOSTILITY:     High
 WEAPONS:       Daedric sword and shield

@@ -4,7 +4,7 @@ BOAR FROM NIRN
 CLASS:         Boar
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.6–1.9 m (height)
+SIZE:          ~5.2–6.2 ft (height)
 ENDURANCE:     High (200–250 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

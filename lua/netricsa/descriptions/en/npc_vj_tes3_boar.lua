@@ -1,10 +1,10 @@
 TUSKED BRISTLEBACK FROM NIRN
 
 
-CLASS:         Boar
+CLASS:         Tusked Bristleback
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     High (200 HP)
 HOSTILITY:     High
 WEAPONS:       Tusks, charge

@@ -1,10 +1,10 @@
 GREEN DURZOG FROM ELSWEYR
 
 
-CLASS:         Durzog
+CLASS:         Green Durzog
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1–1.2 m (height)
+SIZE:          ~3.6–3.9 ft (height)
 ENDURANCE:     Medium (20–130 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

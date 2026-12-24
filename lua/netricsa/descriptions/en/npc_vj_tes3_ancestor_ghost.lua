@@ -4,7 +4,7 @@ ANCESTOR GHOST FROM NIRN
 CLASS:         Ancestor Ghost
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~2.1 m (height)
+SIZE:          ~6.9 ft (height)
 ENDURANCE:     High (170 HP)
 HOSTILITY:     High
 WEAPONS:       Magic, frost magic, weakening magic

@@ -1,10 +1,10 @@
 SLARJEI BIRD FROM ELSWEYR
 
 
-CLASS:         Slarjei
+CLASS:         Slarjei Bird
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Medium (150 HP)
 HOSTILITY:     Low
 WEAPONS:       No active armament

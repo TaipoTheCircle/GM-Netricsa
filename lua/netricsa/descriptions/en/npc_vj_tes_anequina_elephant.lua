@@ -4,7 +4,7 @@ ELEPHANT FROM ELSWEYR
 CLASS:         Elephant
 METABOLISM:    Biological
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~3.1–3.7 m (height)
+SIZE:          ~10.2–12.1 ft (height)
 ENDURANCE:     Very high (500–650 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

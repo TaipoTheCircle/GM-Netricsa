@@ -1,10 +1,10 @@
 RAGASHA WARLORD FROM ELSWEYR
 
 
-CLASS:         Ragasha
+CLASS:         Ragasha Warlord
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.8 m (height)
+SIZE:          ~5.9 ft (height)
 ENDURANCE:     Low (30 HP)
 HOSTILITY:     High
 WEAPONS:       Self-defence

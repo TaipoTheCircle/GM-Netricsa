@@ -1,10 +1,10 @@
 NIGHT GUAR FROM THE FAIRY TALE
 
 
-CLASS:         Guar
+CLASS:         Night Guar
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Low (28 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

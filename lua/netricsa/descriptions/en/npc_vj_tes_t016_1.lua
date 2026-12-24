@@ -1,10 +1,10 @@
 YOUNG BALIWOG FROM THE SHIVERING ISLES
 
 
-CLASS:         Baliwog
+CLASS:         Young Baliwog
 METABOLISM:    Aquatic / amphibious
 PERCEPTION:    Aquatic or coastal creature
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Very low (10 HP)
 HOSTILITY:     High
 WEAPONS:       Bite, limb strikes

@@ -1,10 +1,10 @@
 MINOTAUR LORD SPIRIT FROM THE FAIRY TALE
 
 
-CLASS:         Minotaur (Spirit)
+CLASS:         Minotaur Lord Spirit
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~3.1 m (height)
+SIZE:          ~10.2 ft (height)
 ENDURANCE:     Very low (18 HP)
 HOSTILITY:     High
 WEAPONS:       Horns, fists, destruction magic

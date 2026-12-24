@@ -4,7 +4,7 @@ GHOST FROM NIRN
 CLASS:         Ghost
 METABOLISM:    Ethereal
 PERCEPTION:    Spectral entity
-SIZE:          ~1.2 m (height)
+SIZE:          ~3.9 ft (height)
 ENDURANCE:     Very low (18 HP)
 HOSTILITY:     High
 WEAPONS:       Ethereal strikes, magic, frost magic, weakening magic

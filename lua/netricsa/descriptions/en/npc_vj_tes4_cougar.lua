@@ -4,7 +4,7 @@ COUGAR FROM NIRN
 CLASS:         Cougar
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1 m (height)
+SIZE:          ~3.3 ft (height)
 ENDURANCE:     High (160 HP)
 HOSTILITY:     High
 WEAPONS:       Claws, fangs

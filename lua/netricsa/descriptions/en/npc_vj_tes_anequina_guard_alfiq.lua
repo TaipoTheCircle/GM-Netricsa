@@ -1,10 +1,10 @@
 GUARD ALFIQ FROM ELSWEYR
 
 
-CLASS:         Alfiq
+CLASS:         Guard Alfiq
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~0.8 m (height)
+SIZE:          ~2.6 ft (height)
 ENDURANCE:     Medium (90 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Melee attacks

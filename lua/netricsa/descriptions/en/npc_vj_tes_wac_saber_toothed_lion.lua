@@ -4,7 +4,7 @@ SABER-TOOTHED LION FROM NIRN
 CLASS:         Saber-toothed Lion
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     High (260 HP)
 HOSTILITY:     High
 WEAPONS:       Close-range attacks

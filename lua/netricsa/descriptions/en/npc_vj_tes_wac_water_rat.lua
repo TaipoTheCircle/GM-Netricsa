@@ -4,7 +4,7 @@ WATER RAT FROM NIRN
 CLASS:         Water Rat
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.3 m (height)
+SIZE:          ~1.0 ft (height)
 ENDURANCE:     Very low (5 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Close-range attacks

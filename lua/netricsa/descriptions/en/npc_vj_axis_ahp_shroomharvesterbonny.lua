@@ -1,10 +1,10 @@
 BONNIE FROM AXIS
 
 
-CLASS:         Rat
+CLASS:         Bonnie
 METABOLISM:    Animal
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~0.5 m (height)
+SIZE:          ~1.6 ft (height)
 ENDURANCE:     Very low (20 HP)
 HOSTILITY:     Conditional
 WEAPONS:       Incisors

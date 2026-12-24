@@ -1,10 +1,10 @@
 GOBLIN GRUNT FROM NIRN
 
 
-CLASS:         Goblin
+CLASS:         Goblin Grunt
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Moderate (80 HP)
 HOSTILITY:     High
 WEAPONS:       Simple weapons, axe, sword

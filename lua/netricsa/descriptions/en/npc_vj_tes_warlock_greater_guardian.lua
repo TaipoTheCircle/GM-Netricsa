@@ -1,10 +1,10 @@
 GREATER GUARDIAN
 
 
-CLASS:         Guardian
+CLASS:         Greater Guardian
 METABOLISM:    Artificial / magical
 PERCEPTION:    Animated construct
-SIZE:          ~3.6–11.9 m (height)
+SIZE:          ~11.8–39.0 ft (height)
 ENDURANCE:     Very high (50–350 HP)
 HOSTILITY:     Variable
 WEAPONS:       Arm strikes, destruction magic

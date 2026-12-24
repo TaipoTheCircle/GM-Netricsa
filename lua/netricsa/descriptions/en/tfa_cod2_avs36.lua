@@ -12,7 +12,7 @@ The AVS-36, Simonov automatic rifle, model 1936, was a Soviet automatic rifle an
 
 The rifle uses a gas-operated system with a short-stroke gas piston and a unique wedge locking system. It is fed from a detachable, double-row, 15-round magazine. The AVS-36 could fire in both single-shot and automatic modes, with the automatic mode initially considered more of an emergency option.
 
-The sighting range of the iron sights reached 1,500 meters. The rifle could be equipped with a bayonet, and its weight with bayonet, sight, and magazine reached approximately 6 kg. Despite its advanced design for its time, the AVS-36 was complex and suffered from a number of reliability issues, and was eventually replaced by the more successful SVT-38/40.
+The sighting range of the iron sights reached 4.921 ft. The rifle could be equipped with a bayonet, and its weight with bayonet, sight, and magazine reached approximately 6 kg. Despite its advanced design for its time, the AVS-36 was complex and suffered from a number of reliability issues, and was eventually replaced by the more successful SVT-38/40.
 
 According to various estimates, approximately 35,000-65,000 AVS-36s were produced. The weapon saw action at Khalkhin Gol, the Soviet-Finnish War, and the initial period of World War II.
 

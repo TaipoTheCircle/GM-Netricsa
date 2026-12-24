@@ -1,10 +1,10 @@
 GRUMMITE PATROL FROM THE SHIVERING ISLES
 
 
-CLASS:         Grummite
+CLASS:         Grummite Patrol
 METABOLISM:    Humanoid
 PERCEPTION:    Intelligent humanoid
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Very low (15 HP)
 HOSTILITY:     High
 WEAPONS:       Maces, blades, mace, cleaver, dagger

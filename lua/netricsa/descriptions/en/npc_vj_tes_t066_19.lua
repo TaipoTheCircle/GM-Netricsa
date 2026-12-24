@@ -1,10 +1,10 @@
 ZOMBIE (4) FROM NIRN
 
 
-CLASS:         Zombie
+CLASS:         Zombie (4)
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.7 m (height)
+SIZE:          ~5.6 ft (height)
 ENDURANCE:     Low (50 HP)
 HOSTILITY:     High
 WEAPONS:       Hands, bites

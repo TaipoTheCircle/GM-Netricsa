@@ -4,7 +4,7 @@ RAGASHA FROM ELSWEYR
 CLASS:         Ragasha
 METABOLISM:    Biological
 PERCEPTION:    Sapient being
-SIZE:          ~1.5–1.6 m (height)
+SIZE:          ~4.9–5.2 ft (height)
 ENDURANCE:     High (30–170 HP)
 HOSTILITY:     High
 WEAPONS:       Melee attacks

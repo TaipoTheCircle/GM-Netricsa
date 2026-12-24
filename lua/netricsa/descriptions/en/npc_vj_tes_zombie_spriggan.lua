@@ -4,7 +4,7 @@ INFECTED SPRIGGAN FROM NIRN
 CLASS:         Infected Spriggan
 METABOLISM:    Necromantic
 PERCEPTION:    Animated undead
-SIZE:          ~1.9 m (height)
+SIZE:          ~6.2 ft (height)
 ENDURANCE:     Very low (7 HP
 HOSTILITY:     High
 WEAPONS:       Strikes, touch magic

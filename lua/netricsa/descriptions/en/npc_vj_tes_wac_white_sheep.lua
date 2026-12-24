@@ -4,7 +4,7 @@ WHITE SHEEP FROM NIRN
 CLASS:         White Sheep
 METABOLISM:    Organic
 PERCEPTION:    Terrestrial fauna
-SIZE:          ~1.1 m (height)
+SIZE:          ~3.6 ft (height)
 ENDURANCE:     Low (40 HP)
 HOSTILITY:     Passive
 WEAPONS:       None employed

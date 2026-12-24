@@ -1,10 +1,10 @@
 ELYTRA MATRON FROM THE SHIVERING ISLES
 
 
-CLASS:         Elytra
+CLASS:         Elytra Matron
 METABOLISM:    Arthropod
 PERCEPTION:    Arthropod creature
-SIZE:          ~2.6 m (height)
+SIZE:          ~8.5 ft (height)
 ENDURANCE:     Very low (14 HP)
 HOSTILITY:     High
 WEAPONS:       Pincers, destruction magic, fatigue drain
