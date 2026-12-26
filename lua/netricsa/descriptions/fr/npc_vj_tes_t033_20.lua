@@ -13,17 +13,11 @@ MENACE:         Élevée
 
 DESCRIPTION:
 
-Les Grummites comptent parmi les peuples amphibiens des Îles trémensides. Ils établissent des communautés armées dans les marais de Shéogorath, où l’on trouve aussi leurs œufs et leurs têtards. Ces implantations leur servent donc à la fois d’habitations et de lieux de reproduction.
+Le guerrier grummite adulte protège les siens et leurs pontes. Les lames et les massues de ce peuple, rudimentaires en apparence, conviennent aux combats sur les sentiers étroits des marais.
 
-Les armuriers des îles recherchent le minerai de folie, que l’on peut récupérer auprès des Grummites ou dans les anciennes ruines. Certains de leurs chamans portent aussi des bâtons pourvus de cristaux de focalisation ; trois reliques de ce genre furent nécessaires pour rétablir les mécanismes de Xedilian. Leur équipement peut sembler rudimentaire, mais croire ce peuple totalement ignorant de la magie serait une grave erreur.
+Les mages grummites maîtrisent les sorts élémentaires et peuvent drainer la vitalité de leurs adversaires. À Xedilian, trois bâtons grummites munis de cristaux de focalisation étaient nécessaires pour restaurer les anciens mécanismes, preuve d’une magie plus élaborée que leur apparence ne le laisse croire.
 
-La magie occupe une place importante dans l’arsenal de cette variante : rester hors de portée de ses armes ne suffit pas à éviter ses attaques.
-
-Il ne se contente pas d’attaquer à distance : il peut harceler un adversaire de loin puis engager le combat au corps à corps dès que la distance se réduit.
-
-Ses capacités ne se limitent pas aux attaques décrites ci-dessus. Autres pouvoirs enregistrés : guérison, barrière de protection, barrière de gel, barrière de feu, barrière de choc, invisibilité, dissimulation.
-
-La tête inhabituellement large et les membres antérieurs puissants des Grummites leur confèrent une silhouette très différente de celle des humains. Certains se battent avec des armes rudimentaires ; d’autres maîtrisent la magie.
+Son répertoire comprend également : guérison, barrière de protection, barrière de gel, barrière de feu, barrière de choc, invisibilité, dissimulation.
 
 CONSEILS:
 

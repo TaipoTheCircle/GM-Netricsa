@@ -13,9 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Jane est chasseur d'Axis. Des incisives fortes et un corps souple aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Jane est une chasseuse de la Guilde des chasseurs de Ratville. La ville se trouve dans une vaste caverne couverte de champignons et possède ses propres rues, logements et guildes. Son organisation envoie des expéditions par portails. Contrairement à certains collègues plus agressifs, Jane n’est pas hostile sans raison.
 
 CONSEILS:
 

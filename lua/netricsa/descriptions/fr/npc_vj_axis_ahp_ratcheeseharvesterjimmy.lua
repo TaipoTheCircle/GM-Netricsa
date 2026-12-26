@@ -13,9 +13,7 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Jimmy est un collecteur de provisions d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Jimmy est un collecteur de fromage de l’Axe. Ici la nourriture habituelle des rats est une proie insolite : les morceaux de fromage bougent et s’échappent, si bien que leur récolte demande de l’agilité. Jimmy est moins robuste que les chasseurs et ne compte pas parmi les rats agressifs du labyrinthe.
 
 CONSEILS:
 

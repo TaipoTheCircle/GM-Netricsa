@@ -13,9 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Frank est un chasseur d'Axis. Des incisives fortes et un corps souple aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Frank est le compagnon de chasse de Fred, originaire de Ratville. Simon, responsable des portails, assigna ces deux chasseurs à l’escorte pour le retour dans le sombre labyrinthe et la recherche du minotaure. Au cours de cette expédition difficile, les rats intelligents se révélèrent des alliés plutôt que des ennemis.
 
 CONSEILS:
 

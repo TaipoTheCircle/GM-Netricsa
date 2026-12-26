@@ -13,11 +13,9 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Wraiths are manifestations of restless spirits, often encountered in tombs and cursed dungeons across Tamriel. The circumstances that tie them to the mortal world are not always known; necromancy and ancient tragedies are among the possible explanations.
+Gable was one of the mutineers aboard the cargo ship Emma May. Sailors who tried to stop the rebellion were imprisoned in the hold. Having lost their course, the crew sought shelter from a storm in the Mouth of the Panther, only for the ship to strike the rocks.
 
-This spirit has the appearance of a former captain and retains the ability to fight after death.
-
-A hovering spirit takes the shape of a figure hidden beneath drapery. It has no need for ordinary locomotion, and despite its ethereal appearance it is capable of using spectral weapons and magic.
+Gable now haunts the lower deck of the wreck as a malicious wraith. He retains the key to the shackles of Grantham Blakeley, one of the prisoners. Death has not deprived the traitor of his sword or his power to drain the life from others.
 
 TIPS:
 

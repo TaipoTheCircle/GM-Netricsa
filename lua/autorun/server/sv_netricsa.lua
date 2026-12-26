@@ -10,6 +10,13 @@ if SERVER then
 
     -- 🔹 ИНИЦИАЛИЗАЦИЯ
     TrackedEnemies = TrackedEnemies or {}
+    local relearn = setmetatable({}, {__mode="k"})
+    local function NetricsaClientEnabled(p)
+        return IsValid(p) and p:IsPlayer() and p:GetInfoNum("netricsa_enabled",1)~=0
+    end
+    local function MarkDiscovered(p,key)
+        if relearn[p] then relearn[p][key]=true end
+    end
 
     -- 🔹 ТАБЛИЦА АЛИАСОВ ДЛЯ СЕРВЕРА
 local NPC_ALIASES = {
@@ -367,6 +374,16 @@ end)
     -- 🔹 ФУНКЦИЯ ОТПРАВКИ NPC В КЛИЕНТ
     local function SendNPCToClient(npcClass, npcData, aliasKey, ply)
 if not npcData then return end
+if ply and not NetricsaClientEnabled(ply) then return end
+local recipients = {}
+if ply then
+    recipients[1]=ply
+else
+    for _,p in ipairs(player.GetAll()) do
+        if NetricsaClientEnabled(p) then recipients[#recipients+1]=p end
+    end
+end
+if #recipients==0 then return end
 
 -- Получаем bodygroup с учётом специальных настроек
 local bodygroups = npcData.bodygroups or {}
@@ -401,11 +418,8 @@ net.WriteUInt(bg or 0, 8)
     net.WriteFloat(npcData.scale or 1)
     -- 🔹 ОТПРАВЛЯЕМ АЛИАС
     net.WriteString(aliasKey or npcClass)
-if ply then
-    net.Send(ply)
-else
-    net.Broadcast()
-end
+net.Send(recipients)
+for _,p in ipairs(recipients) do MarkDiscovered(p,aliasKey or npcClass) end
     end
 
     -- 🔹 ТАБЛИЦА ДРУЖЕСТВЕННЫХ NPC
@@ -811,10 +825,18 @@ if not IsAliasAlreadyTracked(npcClass) then
 SendNPCToClient(npcClass, npcData, aliasKey, nil)
 print("[Netricsa] Added NPC: " .. npcClass .. " (alias: " .. aliasKey .. ")")
     end
+else
+    local data
+    for _,p in ipairs(player.GetAll()) do
+        if NetricsaClientEnabled(p) and relearn[p] and not relearn[p][aliasKey] then
+            data=data or GetNetricsaNPCData(npc)
+            if data then SendNPCToClient(npcClass,data,aliasKey,p) end
+        end
+    end
 end
 
 -- Отправка очков
-if IsValid(attacker) and attacker:IsPlayer() then
+if NetricsaClientEnabled(attacker) then
     net.Start("Netricsa_AddScoreForNPC")
 net.WriteString(npcClass)
     net.Send(attacker)
@@ -1063,7 +1085,7 @@ end)
 
 -- ✅ Отслеживание ПОДБОРА оружия игроком с карты (и любой выдачи через WeaponEquip)
 hook.Add("WeaponEquip", "NetricsaTrackPickupWeapon", function(wep, ply)
-    if not IsValid(wep) or not IsValid(ply) or not wep:GetClass() then return end
+    if not IsValid(wep) or not NetricsaClientEnabled(ply) or not wep:GetClass() then return end
 
     -- ❌ Пропускаем оружие с явным флагом-исключением
     if wep.Netricsa_IgnoreScan then return end
@@ -1407,7 +1429,7 @@ return target, tr
 
     -- 🔹 Функция проверки, может ли NPC быть отсканирован
     local function CanScanNPC(ply, npc)
-if not IsValid(ply) or not IsValid(npc) then return false end
+if not NetricsaClientEnabled(ply) or not IsValid(npc) then return false end
 if not IsValidScanTarget(npc) then return false end
 
 -- NPC уже мёртв
@@ -1415,11 +1437,12 @@ if npc:Health() <= 0 then return false end
 
 -- Тип NPC уже в базе
 local npcClass = npc:GetClass()
-if TrackedEnemies and TrackedEnemies[npcClass] then
-    return false
-end
-if IsAliasAlreadyTracked(npcClass) then
-    return false
+local aliasKey=GetNPCAlias(npcClass)
+if relearn[ply] then
+    if relearn[ply][aliasKey] then return false end
+else
+    if TrackedEnemies and TrackedEnemies[npcClass] then return false end
+    if IsAliasAlreadyTracked(npcClass) then return false end
 end
 
 -- Этот конкретный NPC уже сканировали
@@ -1442,8 +1465,22 @@ return target
 
     -- 🔹 Отправка подсказки игроку (пишем EntIndex, а не класс!)
     local lastPromptState = {} -- ply -> entIndex или nil
+    local relearnTime=setmetatable({}, {__mode="k"})
+    concommand.Add("netricsa_relearn_local",function(p)
+        if not IsValid(p) or not p:IsPlayer() then return end
+        local now=SysTime()
+        if relearnTime[p] and now-relearnTime[p]<0.5 then return end
+        relearnTime[p]=now
+        relearn[p]={}
+        ScannedNPCs[p:SteamID64()]={}
+        lastPromptState[p:SteamID64()]=nil
+    end)
 
     local function UpdateScanPrompt(ply)
+if not NetricsaClientEnabled(ply) then
+    lastPromptState[ply:SteamID64()]=nil
+    return
+end
 local npc = FindNPCToScan(ply)
 local newIdx = IsValid(npc) and npc:EntIndex() or nil
 local playerID = ply:SteamID64()
@@ -1473,7 +1510,7 @@ end
 
     -- 🔹 Обработка сканирования (клиент присылает EntIndex)
     net.Receive("Netricsa_ScanNPC", function(len, ply)
-if not IsValid(ply) then return end
+if not NetricsaClientEnabled(ply) then return end
 
 local npcIdx = net.ReadUInt(16)
 local targetNPC = Entity(npcIdx)
@@ -1511,7 +1548,7 @@ end
 ScannedNPCs[playerID][npcID] = true
 
 -- Добавляем в Netricsa
-if not (TrackedEnemies and TrackedEnemies[npcClass]) then
+if not (TrackedEnemies and TrackedEnemies[npcClass]) or (relearn[ply] and not relearn[ply][aliasKey]) then
     TrackedEnemies[npcClass] = true
 
     local npcData = GetNetricsaNPCData(targetNPC)

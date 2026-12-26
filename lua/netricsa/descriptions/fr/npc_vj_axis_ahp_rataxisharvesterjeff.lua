@@ -13,9 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Jeff est un collecteur de provisions d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Jeff est un collecteur d’échantillons de l’Axe vivant dans les appartements des chasseurs. La guilde ouvre des portails vers d’autres plans pour récupérer des matériaux magiques. Le rapport 517 confie à sa collègue Jessie la récupération de morpholithe à Yakem, un exemple de leur travail.
 
 CONSEILS:
 

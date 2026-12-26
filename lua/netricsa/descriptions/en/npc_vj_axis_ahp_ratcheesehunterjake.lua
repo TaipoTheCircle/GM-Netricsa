@@ -13,9 +13,7 @@ THREAT:        High
 
 DESCRIPTION:
 
-Jake is a hunter of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Jake is a living-cheese hunter. By Nirn’s standards his occupation is extraordinary: tracking mobile quarry that looks like ordinary food. A large rat of this kind is far more dangerous than a small gatherer and is prepared to fight.
 
 TIPS:
 

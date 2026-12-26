@@ -13,11 +13,9 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Les gobelins de Cyrodiil défendent leurs cavernes, leurs chamans et leurs totems sacrés. Ces objets revêtent parfois assez d’importance pour déclencher une guerre tribale, comme cela se produisit près de Cropsford.
+Le gobelin sauvage habitait la Mine désolée près de Cheydinhal. La Guilde des guerriers y envoya le détachement de Rienna, qui dut d'abord recevoir des armes avant de débarrasser les galeries de leurs occupants.
 
-À Cropsford, le projet de ferme de Barthel Gernand fut menacé par le passage de bandes armées. Mirisa attribua les troubles aux combats entre les cavernes du clan Mord-la-Roche et de la Main sanglante. Retirer le totem disputé ou priver la tribu assaillante de son chaman pouvait mettre fin aux raids. C'est l'un des rares cas où comprendre les coutumes tribales s'avéra plus utile que d'exterminer tous les gobelins rencontrés.
-
-Les guerriers, les chamans et les chefs gobelins occupent des rangs distincts au sein d’une tribu. Malgré leurs armes souvent rudimentaires, ces créatures sont intelligentes et se battent pour leurs semblables. Les clans rivaux n’entendent nullement partager le même territoire souterrain.
+Il ne s'agit pas d'un combattant anonyme de la guerre des totems de Cropsford. Il appartient à une bande distincte installée dans la mine, dont les sombres galeries lui servent d'abri. Il privilégie des armes de mêlée rudimentaires mais dangereuses.
 
 CONSEILS:
 

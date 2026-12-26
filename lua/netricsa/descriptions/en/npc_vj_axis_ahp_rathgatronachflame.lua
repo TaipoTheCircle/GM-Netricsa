@@ -13,11 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-A Daedric spirit holding flame in humanoid form, requiring neither blood nor conventional respiration.
-
-A magical being of Axis, found among the world’s elemental creatures and wraiths.
-
-It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
+This flame atronach is associated with Ratville’s Hunters’ Guild. Its premises contain not only intelligent rats but also beings composed of elemental power. Flames form the atronach’s mobile semblance of a body, allowing it to affect its surroundings with fire and magic.
 
 TIPS:
 

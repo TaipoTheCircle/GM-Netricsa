@@ -13,13 +13,9 @@ MENACE:         Élevée
 
 DESCRIPTION:
 
-Les Grummites comptent parmi les peuples amphibiens des Îles trémensides. Ils établissent des communautés armées dans les marais de Shéogorath, où l’on trouve aussi leurs œufs et leurs têtards. Ces implantations leur servent donc à la fois d’habitations et de lieux de reproduction.
+Le bourreau appartient aux rangs combattants les plus dangereux des grummites. Dans les passages exigus de leur repaire marécageux, ses membres puissants et ses armes laissent peu de place pour reculer.
 
-Les armuriers des îles recherchent le minerai de folie, que l’on peut récupérer auprès des Grummites ou dans les anciennes ruines. Certains de leurs chamans portent aussi des bâtons pourvus de cristaux de focalisation ; trois reliques de ce genre furent nécessaires pour rétablir les mécanismes de Xedilian. Leur équipement peut sembler rudimentaire, mais croire ce peuple totalement ignorant de la magie serait une grave erreur.
-
-Il ne se contente pas d’attaquer à distance : il peut harceler un adversaire de loin puis engager le combat au corps à corps dès que la distance se réduit.
-
-La tête inhabituellement large et les membres antérieurs puissants des Grummites leur confèrent une silhouette très différente de celle des humains. Certains se battent avec des armes rudimentaires ; d’autres maîtrisent la magie.
+Contrairement à ses semblables munis de seules armes de mêlée, ce grummite porte un arc et peut atteindre sa cible au-delà d’une mare ou d’un couloir.
 
 CONSEILS:
 

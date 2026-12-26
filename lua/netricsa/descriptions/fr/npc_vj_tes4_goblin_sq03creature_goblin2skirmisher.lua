@@ -13,13 +13,9 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Il s'agit d'un escarmouche mobile capable de frapper et de se retirer.
+Ce chef gobelin de la Mine épuisée détient une amulette de jade portant le nom de Kayleen. Elle fut dérobée lors d'une attaque contre la maison de Corrick Northwode, à Harm's Folly, au cours de laquelle il perdit son épouse.
 
-À Cropsford, le projet de ferme de Barthel Gernand fut menacé par le passage de bandes armées. Mirisa attribua les troubles aux combats entre les cavernes du clan Mord-la-Roche et de la Main sanglante. Retirer le totem disputé ou priver la tribu assaillante de son chaman pouvait mettre fin aux raids. C'est l'un des rares cas où comprendre les coutumes tribales s'avéra plus utile que d'exterminer tous les gobelins rencontrés.
-
-Les gobelins de Cyrodiil défendent leurs cavernes, leurs chamans et leurs totems sacrés. Ces objets revêtent parfois assez d’importance pour déclencher une guerre tribale, comme cela se produisit près de Cropsford.
-
-Les guerriers, les chamans et les chefs gobelins occupent des rangs distincts au sein d’une tribu. Malgré leurs armes souvent rudimentaires, ces créatures sont intelligentes et se battent pour leurs semblables. Les clans rivaux n’entendent nullement partager le même territoire souterrain.
+Le seigneur de la caverne n'est pas lié au totem disputé de Cropsford. Sa bande a sa propre histoire sanglante, et son butin témoigne de ses raids contre les villages voisins.
 
 CONSEILS:
 

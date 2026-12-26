@@ -13,9 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Lenny est un collecteur de provisions d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Lenny est un collecteur de l’Axe installé dans les appartements des chasseurs. Contrairement aux prédateurs sauvages du labyrinthe, ses semblables intelligents organisent des expéditions pour obtenir des matériaux pour Ratville. Lenny ne cherche pas les combats fortuits : on le rencontre dans les logements des rats, pas seulement dans les donjons.
 
 CONSEILS:
 

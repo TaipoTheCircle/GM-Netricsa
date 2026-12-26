@@ -13,9 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Larry est un collecteur de provisions d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Larry appartient au groupe des collecteurs de l’Axe logés dans les appartements des chasseurs. Il est plus robuste que beaucoup de ses collègues. Bien que son activité consiste à recueillir des échantillons plutôt qu’à faire la guerre, ce grand habitant de Ratville sait se défendre.
 
 CONSEILS:
 

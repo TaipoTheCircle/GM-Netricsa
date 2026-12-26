@@ -13,9 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Jerry is a provision gatherer of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Jerry is among the Axis collectors housed in Ratville’s Hunters’ Apartments. They belong to a developed rat organisation that seeks unusual materials and sends expeditions beyond the settlement. His name identifies a member of that community, not merely an animal with an unusual nickname.
 
 TIPS:
 

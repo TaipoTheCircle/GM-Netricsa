@@ -13,11 +13,7 @@ MENACE:         Très faible
 
 DESCRIPTION:
 
-Une figure inhabituelle qui ressemble à un morceau de fromage, associé au monde particulier d'Axis.
-
-Dans le labyrinthe de l'Axe, les rencontres sont rarement limitées à une seule espèce. Des êtres et des prédateurs magiques non morts et étranges errent dans ses passages; c'est l'un des dangers qui y sont enregistrés.
-
-La créature tente de fuir quand un étranger s'approche.
+Dans le labyrinthe de l’Axe se trouve une chose qui ressemble seulement à un morceau de fromage ordinaire. Tente de la retenir : elle peut t’échapper et s’enfuir dans les sombres couloirs. Les rats intelligents de Ratville connaissent bien cette particularité : ils disposent de collecteurs et de chasseurs de fromage. Après en avoir capturé un, un voyageur perdit connaissance et se réveilla sur une île jaune étrange.
 
 CONSEILS:
 

@@ -3,6 +3,12 @@ if CLIENT then
     -- 1. ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ
     -- ============================================================
     NetricsaData = NetricsaData or {}
+    -- Archived, per-player userinfo. Keep the public database API loaded even when disabled.
+    CreateClientConVar("netricsa_enabled", "1", true, true, "Enable NETRICSA interface and discovery")
+    function NetricsaIsEnabled()
+        local cv = GetConVar("netricsa_enabled")
+        return not cv or cv:GetBool()
+    end
     
     NetricsaData.PROGRESS_FILE = "netricsa_progress.json"
     NetricsaData.BACKUP_FILE = "netricsa_progress_backup.json"
@@ -154,6 +160,7 @@ if CLIENT then
 
     -- 🔹 Функция воспроизведения звука с учётом настройки
     function PlayNetricsaSound()
+        if not NetricsaIsEnabled() then return end
         local useKirill = GetConVar("netricsa_sound_kirill"):GetBool()
         local soundName = useKirill and "netricsa/Info2.wav" or "netricsa/Info.wav"
         surface.PlaySound(soundName)
@@ -219,18 +226,20 @@ if CLIENT then
     local is_loading_process = true
     local continueCampaign = false
     local hasStarted = false
+    local suppressCurrentMap = false
 
     -- ============================================================
     -- 5. ФУНКЦИЯ СОХРАНЕНИЯ
     -- ============================================================
-    SaveProgress = function()
+    SaveProgress = function(force, skipMap)
+        if not force and not NetricsaIsEnabled() then return false end
         SAVED_MAPS = SAVED_MAPS or {}
         ENEMIES = ENEMIES or {}
         WEAPONS = WEAPONS or {}
         READ_STATUS = READ_STATUS or { maps = {}, enemies = {}, weapons = {} }
 
         local currentMap = game.GetMap()
-        if currentMap and currentMap ~= "" then
+        if not skipMap and not suppressCurrentMap and NetricsaIsEnabled() and currentMap and currentMap ~= "" then
             SAVED_MAPS[currentMap] = true
         end
 
@@ -252,16 +261,20 @@ if CLIENT then
         if json then
             file.Write(NetricsaData.PROGRESS_FILE, json)
             file.Write(NetricsaData.BACKUP_FILE, json)
+            local saved = not force or file.Read(NetricsaData.PROGRESS_FILE, "DATA") == json
             print("[Netricsa] ✅ Saved:", table.Count(ENEMIES), "enemies,", table.Count(WEAPONS), "weapons,", table.Count(SAVED_MAPS), "maps, Score:", stats_total_score or 0)
+            return saved
         else
             print("[Netricsa] ❌ Failed to save!")
         end
+        return false
     end
 
     -- ============================================================
     -- 6. NET.RECEIVE
     -- ============================================================
     net.Receive("Netricsa_AddEnemy", function()
+        if not NetricsaIsEnabled() then return end
         local npcClass = net.ReadString()
         local mdl = net.ReadString()
         local skin = net.ReadUInt(8)
@@ -311,6 +324,7 @@ if CLIENT then
     end)
 
 net.Receive("Netricsa_AddWeapon", function()
+        if not NetricsaIsEnabled() then return end
     local class = net.ReadString()
     
     -- 🔹 [ИСПРАВЛЕНО] Читаем mdl, но если его нет — используем стандартное
@@ -343,6 +357,7 @@ net.Receive("Netricsa_AddWeapon", function()
 end)
 
     net.Receive("Netricsa_UpdateScore", function()
+        if not NetricsaIsEnabled() then return end
         local points = net.ReadUInt(16) or 0
         stats_total_score = (stats_total_score or 0) + points
         SaveProgress()
@@ -350,6 +365,7 @@ end)
     end)
 
     net.Receive("Netricsa_UpdateStats", function()
+        if not NetricsaIsEnabled() then return end
         local kills = net.ReadUInt(16) or 0
         local total = net.ReadUInt(16) or 0
         local startTime = net.ReadFloat() or CurTime()
@@ -406,7 +422,7 @@ end)
     print("[Netricsa] Current time:", currentTime)
     print("[Netricsa] Time difference:", timeDiff, "seconds")
     
-    if exitTime > 0 and timeDiff >= 600 then
+    if NetricsaIsEnabled() and exitTime > 0 and timeDiff >= 600 then
         print("[Netricsa] 🔥 TIMEOUT! Resetting campaign in LoadProgress!")
         
         -- СБРАСЫВАЕМ ВСЁ!
@@ -476,7 +492,7 @@ end)
         if not READ_STATUS.weapons then READ_STATUS.weapons = {} end
 
         local currentMap = game.GetMap()
-        if currentMap and currentMap ~= "" then
+        if NetricsaIsEnabled() and not suppressCurrentMap and currentMap and currentMap ~= "" then
             SAVED_MAPS[currentMap] = true
         end
 
@@ -556,7 +572,7 @@ end)
         if not READ_STATUS.weapons then READ_STATUS.weapons = {} end
 
         local currentMap = game.GetMap()
-        if not SAVED_MAPS[currentMap] then
+        if NetricsaIsEnabled() and not suppressCurrentMap and currentMap and currentMap ~= "" and not SAVED_MAPS[currentMap] then
             SAVED_MAPS[currentMap] = true
         end
         return true
@@ -568,6 +584,7 @@ local function GetTotalScore()
 
     -- 🔹 [ДОБАВИТЬ] Функция добавления очков
     function AddScore(points)
+        if not NetricsaIsEnabled() then return end
         if not points or points <= 0 then return end
         stats_total_score = (stats_total_score or 0) + points
         SaveProgress()
@@ -577,6 +594,11 @@ local function GetTotalScore()
 local function OnStart()
     if hasStarted then return end
     hasStarted = true
+    if not NetricsaIsEnabled() then
+        LoadProgress()
+        is_loading_process = false
+        return
+    end
 
     local currentMap = game.GetMap()
     print("[Netricsa] ==================================================")
@@ -659,7 +681,7 @@ local function OnStart()
     print("[Netricsa] ==================================================")
 
     timer.Simple(3, function()
-        RunConsoleCommand("netricsa_check")
+        if NetricsaIsEnabled() then RunConsoleCommand("netricsa_check") end
     end)
 end
     -- ============================================================
@@ -688,13 +710,14 @@ end
     hook.Add("InitPostEntity", "Netricsa_AddCurrentMap", function()
         NetricsaData.OnStart()
         local currentMap = game.GetMap()
-        if not SAVED_MAPS[currentMap] then
+        if NetricsaIsEnabled() and not suppressCurrentMap and currentMap and currentMap ~= "" and not SAVED_MAPS[currentMap] then
             SAVED_MAPS[currentMap] = true
             SaveProgress()
         end
     end)
 
     hook.Add("ShutDown", "Netricsa_SaveExitTime", function()
+        if not NetricsaIsEnabled() then return end
         file.Write(NetricsaData.EXIT_TIME_FILE, tostring(os.time()))
         SaveProgress()
     end)
@@ -708,6 +731,59 @@ end)
     -- ============================================================
     -- 9. ЭКСПОРТ В NetricsaData
     -- ============================================================
+    local function UtilityRefresh()
+        NetricsaData.showScan = false
+        if NetricsaMain and NetricsaMain.RefreshInterface then NetricsaMain.RefreshInterface() end
+    end
+    function NetricsaData.ReadAllMessages()
+        if is_loading_process then return false end
+        local prior = READ_STATUS
+        READ_STATUS = {maps={}, enemies={}, weapons={}}
+        for tab,entries in pairs({maps=SAVED_MAPS,enemies=ENEMIES,weapons=WEAPONS}) do
+            for key in pairs(entries) do READ_STATUS[tab][key] = true end
+        end
+        if not SaveProgress(true,true) then
+            READ_STATUS = prior; NetricsaData.READ_STATUS = prior
+            return false
+        end
+        UtilityRefresh()
+        return true
+    end
+    function NetricsaData.ClearMessages()
+        if is_loading_process then return false end
+        -- Take a verified, separate backup before changing the local discovered-message lists.
+        if not SaveProgress(true,true) then return false end
+        local raw = file.Read(NetricsaData.PROGRESS_FILE, "DATA")
+        if not raw or raw=="" then return false end
+        local prefix = "netricsa_before_clear_"..tostring(os.time())
+        local backup = prefix..".json"
+        local n=0
+        while file.Exists(backup,"DATA") and n<999 do n=n+1; backup=prefix.."_"..n..".json" end
+        if file.Exists(backup,"DATA") then return false end
+        file.Write(backup,raw)
+        if file.Read(backup,"DATA")~=raw then return false end
+        local oldMaps,oldEnemies,oldWeapons,oldRead,oldSuppress=SAVED_MAPS,ENEMIES,WEAPONS,READ_STATUS,suppressCurrentMap
+        SAVED_MAPS,ENEMIES,WEAPONS,READ_STATUS={},{},{},{maps={},enemies={},weapons={}}
+        suppressCurrentMap=true
+        if not SaveProgress(true,true) then
+            SAVED_MAPS,ENEMIES,WEAPONS,READ_STATUS,suppressCurrentMap=oldMaps,oldEnemies,oldWeapons,oldRead,oldSuppress
+            NetricsaData.SAVED_MAPS,NetricsaData.ENEMIES,NetricsaData.WEAPONS,NetricsaData.READ_STATUS=oldMaps,oldEnemies,oldWeapons,oldRead
+            file.Write(NetricsaData.PROGRESS_FILE,raw)
+            return false
+        end
+        RunConsoleCommand("netricsa_relearn_local")
+        UtilityRefresh()
+        return true,backup
+    end
+    function NetricsaData.ResumeDiscovery()
+        if is_loading_process or not NetricsaIsEnabled() then return end
+        local currentMap=game.GetMap()
+        if not suppressCurrentMap and currentMap and currentMap~="" then SAVED_MAPS[currentMap]=true end
+        SaveProgress()
+        SaveExitTime()
+        RunConsoleCommand("netricsa_relearn_local")
+    end
+
     NetricsaData.ENEMIES = ENEMIES
     NetricsaData.WEAPONS = WEAPONS
     NetricsaData.SAVED_MAPS = SAVED_MAPS
@@ -734,13 +810,13 @@ end)
     -- 10. ТАЙМЕРЫ
     -- ============================================================
     timer.Create("Netricsa_AutoSave", 120, 0, function()
-        if not is_loading_process and (table.Count(ENEMIES) > 0 or table.Count(WEAPONS) > 0) then
+        if NetricsaIsEnabled() and not is_loading_process and (table.Count(ENEMIES) > 0 or table.Count(WEAPONS) > 0) then
             SaveProgress()
         end
     end)
 
     timer.Create("Netricsa_ActivityPulse", 30, 0, function()
-        if not is_loading_process then
+        if NetricsaIsEnabled() and not is_loading_process then
             RunConsoleCommand("netricsa_campaign_time", tostring(os.time()))
         end
     end)
@@ -749,7 +825,7 @@ timer.Simple(0.5, function()
     local exitTime = LoadExitTime()
     local timeDiff = exitTime > 0 and (os.time() - exitTime) or 0
     
-    if exitTime > 0 and timeDiff >= 600 then
+    if NetricsaIsEnabled() and exitTime > 0 and timeDiff >= 600 then
         print("[Netricsa] 🔥 TIMEOUT detected on startup! Resetting...")
         NetricsaData.OnStart()
     else

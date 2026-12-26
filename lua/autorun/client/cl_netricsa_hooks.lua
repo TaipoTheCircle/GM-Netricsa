@@ -80,6 +80,7 @@ if not NetricsaMain then
 end
 
 net.Receive("Netricsa_AddScoreForNPC", function()
+    if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
     if not NetricsaData then 
         print("[Netricsa] NetricsaData not ready yet")
         return 
@@ -95,6 +96,7 @@ end)
 
 -- 🔹 Проверка, открыт ли интерфейс Netricsa или скрыт HUD
 local function IsNetricsaHidden()
+    if NetricsaIsEnabled and not NetricsaIsEnabled() then return true end
     return (IsValid(NetricsaFrame) and NetricsaFrame:IsVisible()) 
            or not GetConVar("cl_drawhud"):GetBool()
 end
@@ -191,6 +193,7 @@ hook.Add("InitPostEntity", "NetricsaAutoOpen", function()
         if not NetricsaData then return end
 
         timer.Simple(0.2, function()
+            if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
             local cvar = GetConVar("netricsa_auto_open")
             local shouldOpen = (not cvar) or cvar:GetBool()
 
@@ -212,6 +215,7 @@ end)
 local SamVoicePlayed = false
 
 hook.Add("OnNetricsaClosed", "SAM_MAP_VOICES_ClientTrigger", function()
+    if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
     if SamVoicePlayed then
         print("[Sam Map Voices] Звук уже был воспроизведён ранее - пропуск.")
         return

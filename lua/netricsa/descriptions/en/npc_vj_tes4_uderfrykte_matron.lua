@@ -13,9 +13,9 @@ THREAT:        Very high
 
 DESCRIPTION:
 
-The Uderfrykte Matron is connected to stories of the monster of northern Solstheim. In Cyrodiil a journal left at Dive Rock describes a fatal encounter involving a family of hunters. Her spectral appearance in this recreation recalls that tragedy.
+The Uderfrykte Matron is the mother of the creature which once attacked the mead hall of Thirsk on Solstheim. Agnar the Unwavering and his wife Svenja pursued her to Dive Rock, where locals knew the beast as the Horror of Dive Rock.
 
-A spectral Uderfrykte matron whose blue glow conceals a powerful body retaining the reach and strength of a troll-like beast.
+Agnar's journal recounts their fatal encounter: Svenja was killed and her Frostwyrm Bow proved useless against a creature of cold. Agnar never returned when he set out to confront it again. The matron's ghostly outline, powerful arms and immense strength distinguish her from an ordinary troll. Fire would be especially valuable to a hunter.
 
 TIPS:
 

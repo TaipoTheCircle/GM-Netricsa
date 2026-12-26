@@ -13,11 +13,7 @@ THREAT:        Very high
 
 DESCRIPTION:
 
-A Daedric entity whose electrical energy holds stone fragments in humanoid form. Its body breaks apart on death.
-
-A magical being of Axis, found among the world’s elemental creatures and wraiths.
-
-It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
+This storm atronach is found in Ratville’s Hunters’ Guild alongside other magical inhabitants of the Axis. Its body consists of fragments of stone bound together by storm energy. When the power holding them together dissipates, the stones fall apart. Until then, the atronach can wield its heavy limbs and lightning.
 
 TIPS:
 

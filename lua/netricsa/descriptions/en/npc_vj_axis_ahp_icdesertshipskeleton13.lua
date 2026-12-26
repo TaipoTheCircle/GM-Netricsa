@@ -13,9 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-A skeleton held together and animated by magic has no need for muscles or internal organs. It can fight despite the complete absence of a circulatory system.
-
-The shipboard skeletons of Axis include pirates and merchants who retain the recognisable roles of their former crew.
+The pirate skeleton is one of the animated sets of bones associated with the shipboard group in the Axis desert. Unlike its captain, it was an ordinary member of the pirate crew. The presence of pirates and merchants among the same undead hints at a maritime past, but the precise fate of their crews is unknown.
 
 TIPS:
 

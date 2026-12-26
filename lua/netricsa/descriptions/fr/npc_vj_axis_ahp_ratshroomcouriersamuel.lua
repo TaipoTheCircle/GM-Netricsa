@@ -13,9 +13,7 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Samuel est un messager d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Samuel est un coursier de champignons de la Guilde des mages de Ratville. La caverne où la ville a été bâtie regorge de champignons, et les rats intelligents disposent de cueilleurs et de coursiers. Samuel relie les cueilleurs à ceux qui ont besoin des ressources récoltées.
 
 CONSEILS:
 

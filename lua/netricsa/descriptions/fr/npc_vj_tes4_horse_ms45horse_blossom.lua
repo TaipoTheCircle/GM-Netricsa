@@ -13,11 +13,9 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Sans les chevaux, les déplacements entre les villes et villages dispersés de Cyrodiil seraient beaucoup plus lents. Les écuries situées hors des remparts fournissent des montures aux voyageurs et marchands ; le cheval joue donc un rôle essentiel dans la vie quotidienne de la province.
+Blossom est la jument bien-aimée de Dar-Ma, jeune Argonienne et fille de Seed-Neeus, marchande de Chorrol. Dar-Ma disparut en portant des marchandises à Hackdirt. Sa jument fut retrouvée derrière la boutique de Moslin, alors que les habitants affirmaient que la jeune femme n'était jamais arrivée.
 
-Il ne considère pas nécessairement les passants comme des proies. La situation change s’il est attaqué ou se sent menacé.
-
-Une monture faite pour les déplacements rapides plutôt que le combat. Elle laisse généralement les autres créatures tranquilles, mais une attaque directe peut valoir à l’agresseur un coup de sabot.
+Le lien qui l'unit à sa maîtresse fait de cette monture apparemment ordinaire un indice important dans le mystère de Hackdirt. Elle n'est pas destinée au combat et ne présente aucun danger si on la laisse tranquille.
 
 CONSEILS:
 

@@ -13,9 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Johnny is a provision gatherer of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Johnny gathers cheese. In the Axis this occupation can turn into a real chase: one traveller saw a piece slip free and flee while rats gave chase. Johnny is a gatherer rather than a formidable fighter; his work matters to the rat community.
 
 TIPS:
 

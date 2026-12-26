@@ -13,9 +13,7 @@ MENACE:         Élevée
 
 DESCRIPTION:
 
-Jack est un chasseur d'Axis. Des incisives fortes et un corps souple aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Jack est un chasseur de fromage de l’Axe. Ce métier ne semble étrange que jusqu’à la rencontre d’un fromage vivant capable de s’échapper et de courir dans le labyrinthe. Jack est bien plus fort que les simples collecteurs. Ses mâchoires menacent bien plus que sa proie insolite.
 
 CONSEILS:
 

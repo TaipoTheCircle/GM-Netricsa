@@ -13,9 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-A skeleton held together and animated by magic has no need for muscles or internal organs. It can fight despite the complete absence of a circulatory system.
-
-This Axis undead is associated with inhabitants referred to in local records as lunatics.
+The lunatic's remains are found among the strange visions of the Axis, in dreamlike spaces, an abandoned mansion and a lunatic's dwelling. Even travellers' bodies and doubles become part of the baffling world. These are not the remains of an incidental traveller in an ordinary tomb of Nirn; their true origin is unknown.
 
 TIPS:
 

@@ -13,9 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Jimmy is a provision gatherer of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Jimmy is an Axis cheese gatherer. Here the rats’ familiar food is extraordinary quarry: pieces of cheese move and escape, so collecting them requires agility. Jimmy is less hardy than the hunters and is not one of the aggressive rats of the labyrinth.
 
 TIPS:
 

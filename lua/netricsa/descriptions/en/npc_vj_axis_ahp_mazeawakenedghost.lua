@@ -13,13 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-A translucent manifestation of the dead that lacks a normal physical body and attacks through magic.
-
-In the labyrinth of Axis, encounters are rarely limited to a single species. Undead, strange magical beings and predators wander its passages; this is one of the dangers recorded there.
-
-The apparition retains the outline of its former body, but the laws of living anatomy no longer apply to it.
-
-It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
+The lunatic ghost dwells in a hall of the dark Axis labyrinth. Travellers described encounters with their own doubles and even discoveries of their dead bodies. Dream and waking reality intermingle so closely that the laws of Nirn cannot explain everything here. The figure can affect the living through magic; its former identity is unknown.
 
 TIPS:
 

@@ -13,9 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Un squelette maintenu et animé par la magie n’a besoin ni de muscles ni d’organes internes. Il peut combattre malgré l’absence totale de système circulatoire.
-
-Les squelettes de bord d'Axis comprennent des pirates et des marchands qui conservent les rôles reconnaissables de leur ancien équipage.
+Le squelette marchand appartient aux morts-vivants des navires du désert de l’Axe, mais contrairement aux pirates voisins il porte le nom d’un métier pacifique. Les marchands voyagent d’ordinaire entre les villes pour leurs marchandises et leurs profits ; ici il ne subsiste que des os animés. On ignore s’ils furent victimes des pirates ou d’un autre sort.
 
 CONSEILS:
 

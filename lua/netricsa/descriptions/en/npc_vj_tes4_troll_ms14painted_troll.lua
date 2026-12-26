@@ -13,11 +13,9 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Trolls inhabit Tamriel's forests, caves and mountains. Three eyes and remarkable resilience distinguish them. Hunters' tales frequently mention the troll's capacity to recover from wounds.
+The painted troll is no ordinary inhabitant of Cyrodiil's forests. The magical Brush of Truepaint can bring paintings to life. A thief stole the brush from Rythe Lythandas, a painter of Cheydinhal, fled into a painting and painted trolls to protect himself. The beasts turned on their creator, killed him and left the brush on his body.
 
-This troll has an unusual appearance unlike ordinary woodland variants.
-
-A large shaggy creature with long arms and powerful claws, dangerous in prolonged close combat.
+In the strange woodland beyond the canvas, even the predators are made of living paint. Their three eyes, claws and regenerative nature resemble those of real trolls, but these creatures began on canvas rather than in the natural world. Turpentine can dissolve the enchanted pigment.
 
 TIPS:
 

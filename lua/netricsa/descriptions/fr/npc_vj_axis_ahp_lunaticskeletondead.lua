@@ -13,9 +13,7 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Un squelette maintenu et animé par la magie n’a besoin ni de muscles ni d’organes internes. Il peut combattre malgré l’absence totale de système circulatoire.
-
-Ce non-mort de l'Axe est associé aux habitants mentionnés dans les registres locaux comme des lunatiques.
+Les restes du lunatique se rencontrent parmi les visions de l’Axe, dans des espaces oniriques, un manoir abandonné et la demeure d’un lunatique. Même les corps et les doubles des voyageurs font partie de ce monde incompréhensible. Il ne s’agit pas de restes trouvés dans une tombe ordinaire de Nirn ; leur origine demeure inconnue.
 
 CONSEILS:
 

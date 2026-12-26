@@ -13,13 +13,7 @@ MENACE:         Élevée
 
 DESCRIPTION:
 
-Un esprit flottant adopte la forme d’un personnage dissimulé sous une draperie. Il n’a pas besoin de locomotion ordinaire et, malgré son apparence éthérée, il est capable de manier des armes spectrales et la magie.
-
-Un être magique d'Axis, trouvé parmi les créatures élémentaires du monde.
-
-L’apparition conserve la silhouette de son ancien corps, mais les lois de l’anatomie des êtres vivants ne s’appliquent plus à elle.
-
-Il ne se contente pas d’attaquer à distance : il peut harceler un adversaire de loin puis engager le combat au corps à corps dès que la distance se réduit.
+Le spectre estompé compte parmi les êtres insolites de la Guilde des chasseurs de Ratville. D’autres morts-vivants et créatures élémentaires occupent la même institution, tandis que d’autres fantômes ont envahi les conduits de ventilation de la ville. Sa silhouette presque effacée cache une menace magique ; son origine dans l’Axe demeure incertaine.
 
 CONSEILS:
 

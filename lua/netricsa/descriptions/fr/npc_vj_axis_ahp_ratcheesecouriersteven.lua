@@ -13,9 +13,7 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Steven est un messager d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Steven est le coursier de fromage de Ratville, présent à la Guilde des mages, l’une des institutions des rats intelligents liées à l’exploration de l’Axe. Son métier consiste à livrer le fromage récolté, qui dans ce monde peut même s’enfuir devant ses poursuivants.
 
 CONSEILS:
 

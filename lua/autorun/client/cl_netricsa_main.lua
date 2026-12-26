@@ -3,6 +3,7 @@ if CLIENT then
     local contentPanel
 
 function OpenNetricsa()
+    if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
     if IsValid(NetricsaFrame) then
         NetricsaFrame:SetVisible(true)
         
@@ -36,6 +37,7 @@ function OpenNetricsa()
     end
 
     NetricsaFrame = vgui.Create("DFrame")
+    _G.NetricsaFrame = NetricsaFrame
     NetricsaFrame:SetSize(ScrW(), ScrH())
     NetricsaFrame:SetPos(0, 0)
     NetricsaFrame:ShowCloseButton(false)
@@ -339,6 +341,20 @@ end
     -- Expose
     NetricsaMain = {
         OpenNetricsa = OpenNetricsa,
+        CloseInterface = function()
+            if IsValid(NetricsaFrame) then
+                local visible=NetricsaFrame:IsVisible()
+                NetricsaFrame:Remove()
+                NetricsaFrame=nil
+                _G.NetricsaFrame=nil
+                if visible then gui.EnableScreenClicker(false) end
+            end
+        end,
+        RefreshInterface = function()
+            if IsValid(NetricsaFrame) and NetricsaFrame:IsVisible() and NetricsaTabs then
+                NetricsaTabs.SwitchTab(_G.NetricsaCurrentTab or L("tabs","strategic"))
+            end
+        end,
         contentPanel = contentPanel,
         UpdateCurrentTab = UpdateCurrentTab
     }

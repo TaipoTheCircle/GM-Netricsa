@@ -13,9 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Bobby is a provision gatherer of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Bobby is a mushroom gatherer found among Ratville’s buildings. The city revolves not only around hunts in the labyrinth but also around local resources. Mushrooms are harvested and passed on by dedicated workers. Rats like Bobby allow the residents to specialise in different occupations.
 
 TIPS:
 

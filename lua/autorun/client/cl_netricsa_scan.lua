@@ -5,9 +5,12 @@ if CLIENT then
 
     -- Net handlers
     net.Receive("Netricsa_ShowScanPrompt", function()
+        if NetricsaIsEnabled and not NetricsaIsEnabled() then scanPromptNPC=nil return end
         local entIndex = net.ReadUInt(16)
         local ent = Entity(entIndex)
         if not IsValid(ent) then return end
+        local key = GetNPCAliasKey and GetNPCAliasKey(ent:GetClass()) or ent:GetClass()
+        if NetricsaData and NetricsaData.ENEMIES and NetricsaData.ENEMIES[key] then scanPromptNPC=nil return end
         scanPromptNPC = ent
         scanPromptTime = CurTime()
     end)
@@ -25,6 +28,7 @@ if CLIENT then
 
     -- Отрисовка подсказки (только когда смотрим на NPC)
     hook.Add("HUDPaint", "Netricsa_ScanPrompt", function()
+        if NetricsaIsEnabled and not NetricsaIsEnabled() then scanPromptNPC=nil return end
         if IsValid(NetricsaFrame) and NetricsaFrame:IsVisible() then
             return
         end
@@ -52,6 +56,7 @@ if CLIENT then
 
     -- Обработка нажатия клавиши сканирования
     hook.Add("Think", "Netricsa_ScanInput", function()
+        if NetricsaIsEnabled and not NetricsaIsEnabled() then scanPromptNPC=nil return end
         if IsValid(NetricsaFrame) and NetricsaFrame:IsVisible() then
             return
         end

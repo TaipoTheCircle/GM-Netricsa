@@ -13,13 +13,9 @@ MENACE:         Élevée
 
 DESCRIPTION:
 
-On trouve des Durzogs à Morrowind, y compris les passages souterrains de Mournhold. Les gobelins apprivoisent les Durzogs comme des bêtes de guerre, renforçant leurs bandes. Les personnes sauvages sont également dangereuses pour les voyageurs méfiants. Dans cette récréation de Cyrodiil, il appartient à son propre clan gobelin et le défend pendant la guerre intertribale.
+Ce prédateur trapu est un durzog de guerre tribal, et non un animal errant. Les gobelins dressent depuis longtemps ces bêtes, notamment celles de l’armée sous Mournhold. Fidèle à son clan, il protège ses gobelins et attaque leurs ennemis, y compris les bêtes des tribus rivales.
 
-La force militaire des gobelins sous Mournhold gardait des durzogs entraînés dans ses rangs. L'association entre ces bêtes et ces gobelins était bien connue de Fedris Hler, qui a étudié le danger pour la ville. Un durzog rencontré près d'un campement de gobelins ne doit donc pas être un simple animal errant.
-
-Cette guerre durezog appartient à la tribu Rock Biter, protégeant ses propres gobelins et combattant avec eux contre d'autres tribus.
-
-Un prédateur quadrupède basculant qui chasse indépendamment ou qui sert de bête de guerre de gobelins.
+Le clan Mord-la-Roche vit en Cyrodiil ; son repaire connu est la grotte de Timberscar. Une querelle avec le clan Main sanglante au sujet d’un totem sacré a entraîné des raids près de Cropsford.
 
 CONSEILS:
 

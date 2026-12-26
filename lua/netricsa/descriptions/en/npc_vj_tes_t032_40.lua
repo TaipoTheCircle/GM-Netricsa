@@ -13,17 +13,11 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Cyrodiil's goblin clans guard their caves, shamans and sacred totems. Entire tribes have gone to war over such objects; the theft of a totem near Cropsford is a particularly notorious example. This individual belongs to one of the peoples involved in those rivalries.
+The shaman preserves tribal rites and wields combat magic. Its staff and sacred totems are part of goblin spiritual life. During tribal conflicts, the loss of a shaman can alter the fate of the entire tribe. Remaining beyond weapon reach does not protect against its spells.
 
-In Cropsford, the planned farmstead of Barthel Gernand came under threat when war parties passed through it. Mirisa traced the trouble to the fighting between the caves of the Rock Biters and Bloody Hand clan. Removing the disputed totem or depriving the attacking tribe of its shaman could end the raids. This is a rare case in which understanding tribal customs proved more useful than exterminating every goblin in sight.
+The Rock Biter clan dwells in Cyrodiil; its known lair is Timberscar Hollow. A feud with the Bloody Hand over a sacred totem brought their war bands near Cropsford.
 
-A member of the Rock Biter tribe, allied with its own goblins and war durzogs.
-
-It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
-
-Its abilities are not limited to the attacks described above. Further recorded powers: healing, fire barrier, summoning.
-
-Goblin warriors, shamans and chiefs form distinct ranks in a tribe. Although their weapons are often simple, these creatures possess intelligence and fight for their own kind. The rival clans have no intention of sharing the same underground territory.
+Its repertoire also includes: healing, fire barrier, summoning.
 
 TIPS:
 

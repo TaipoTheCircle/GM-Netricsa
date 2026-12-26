@@ -13,9 +13,9 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-La nécromancie peut rendre le mouvement à un cadavre sans lui rendre la vie. Les zombies de Cyrodiil se rencontrent souvent près des praticiens de cet art ou dans des sépultures oubliées. Le degré de décomposition ne détermine pas nécessairement si le corps est encore capable de se mouvoir.
+Dans les profondeurs des ruines ayléides de Miscarcand rôdent des gardes zombies, protecteurs du domaine d'une cité depuis longtemps disparue. Parmi ses reliques repose la Grande Pierre de Welkynd, artefact rare requis pour un ancien rituel.
 
-La mort n’a guère amélioré l’apparence de cette créature. Sa chair se décompose, mais la magie qui anime le cadavre lui permet encore de se mouvoir malgré des blessures qui immobiliseraient un adversaire vivant.
+La nécromancie a préservé ces sentinelles au cours des siècles qui ont suivi la chute des Ayléides. Leurs dépouilles en décomposition n'ont besoin d'aucun repos et accueillent les intrus à coups et morsures.
 
 CONSEILS:
 

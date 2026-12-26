@@ -13,9 +13,7 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Un squelette maintenu et animé par la magie n’a besoin ni de muscles ni d’organes internes. Il peut combattre malgré l’absence totale de système circulatoire.
-
-Dans le labyrinthe de l'Axe, les rencontres sont rarement limitées à une seule espèce. Des êtres et des prédateurs magiques non morts et étranges errent dans ses passages; c'est l'un des dangers qui y sont enregistrés.
+Les squelettes de lunatiques hantent une salle du labyrinthe de l’Axe où la limite entre rêve, mort et réalité s’estompe. Des récits parlent de doubles et de voyageurs découvrant leurs propres corps. Les restes peuvent se mouvoir et frapper sans muscles ni organes, mais la cause de leur animation demeure incertaine.
 
 CONSEILS:
 

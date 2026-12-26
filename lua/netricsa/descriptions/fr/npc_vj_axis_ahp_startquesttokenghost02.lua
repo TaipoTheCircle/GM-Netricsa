@@ -13,13 +13,7 @@ MENACE:         Élevée
 
 DESCRIPTION:
 
-Un esprit flottant adopte la forme d’un personnage dissimulé sous une draperie. Il n’a pas besoin de locomotion ordinaire et, malgré son apparence éthérée, il est capable de manier des armes spectrales et la magie.
-
-Cet esprit est l'un des mystérieux habitants d'Axis.
-
-L’apparition conserve la silhouette de son ancien corps, mais les lois de l’anatomie des êtres vivants ne s’appliquent plus à elle.
-
-Il ne considère pas nécessairement les passants comme des proies. La situation change s’il est attaqué ou se sent menacé.
+Cet esprit apparaît dans un espace de l’Axe nommé Hibernation. Plusieurs êtres spectraux semblables habitent cette vision, et l’on y trouve du fromage insolite. Leur présence ne relève pas d’une histoire ordinaire de tombe : l’Axe remet en question la frontière du rêve et de la réalité, et leur origine demeure mystérieuse.
 
 CONSEILS:
 

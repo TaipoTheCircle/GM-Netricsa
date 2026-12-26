@@ -13,9 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Frank is a hunter of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Frank is Fred's fellow hunter from Ratville. Simon, responsible for the portals, assigned the two hunters as escorts for the return to the dark labyrinth and the search for the minotaur. During the difficult expedition the intelligent rats proved to be allies rather than enemies.
 
 TIPS:
 

@@ -13,9 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Samuel is a courier of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Samuel is a mushroom courier found in Ratville’s Mages’ Guild. The city’s cavern abounds in mushrooms, and the intelligent rats have designated gatherers and couriers. Samuel links the gatherers with those who require the harvested resources.
 
 TIPS:
 

@@ -13,9 +13,7 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Bonnie est un collecteur de provisions d'Axis. Des incisives fortes et un corps souple aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Bonnie récolte des champignons à Ratville. Son travail concerne les champignons qui poussent autour de la ville, non la recherche du minotaure ou d’autres créatures dangereuses du labyrinthe. Ce métier distingue les habitants de Ratville d’une meute sauvage : ils ont des logements, des professions et des coursiers.
 
 CONSEILS:
 

@@ -13,11 +13,9 @@ THREAT:        Low
 
 DESCRIPTION:
 
-A necromancer can turn skeletal remains into a guardian without bringing the deceased back to life. The undead warriors that haunt Tamriel's tombs and ruins have no need of food or rest.
+The Dark Guardian is a skeleton stationed in the Dark Brotherhood Sanctuary of Cheydinhal. The magic animating his bones allows him to guard the assassins' secret refuge without the rest a living sentry would require.
 
-Dark coloration makes this specimen harder to detect in dim surroundings.
-
-A skeleton held together and animated by magic has no need for muscles or internal organs. It can fight despite the complete absence of a circulatory system.
+His presence recalls the Brotherhood's close association with the rites of death. This is not wandering undead: the sanctuary is his permanent post, and strangers are treated as a threat.
 
 TIPS:
 

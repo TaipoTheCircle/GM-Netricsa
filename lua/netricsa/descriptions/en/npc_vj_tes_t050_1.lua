@@ -13,9 +13,9 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Scamps are lesser Daedra familiar to Tamrielic conjurers and travellers in Oblivion. They can be magically summoned, and despite their small stature they can cast fire spells and attack in groups.
+Everscamps are bound to the cursed Daedric Staff of the Everscamp. When Rosentia Gallenus of Leyawiin attempted to study it, these small Daedra appeared around her. They followed the staff's owner everywhere, and the cursed object could not be discarded by ordinary means.
 
-A small humanoid Daedra with thin arms and a long tail, compensating for limited strength with magic and mobility.
+Their persistence is part of Sheogorath's curse. The curse could finally be ended by returning the staff to Darkfathom Cave, at the Mad God's shrine. Everscamps resemble ordinary scamps, but their origin is chiefly associated with this artefact.
 
 TIPS:
 

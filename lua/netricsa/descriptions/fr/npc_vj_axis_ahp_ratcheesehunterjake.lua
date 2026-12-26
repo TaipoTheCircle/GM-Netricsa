@@ -13,9 +13,7 @@ MENACE:         Élevée
 
 DESCRIPTION:
 
-Jake est un chasseur d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Jake est un chasseur de fromage vivant. Son métier est insolite selon les usages de Nirn : traquer une proie mobile qui ressemble à de la nourriture ordinaire. Un grand rat de ce genre est bien plus dangereux qu’un petit collecteur et prêt à combattre.
 
 CONSEILS:
 

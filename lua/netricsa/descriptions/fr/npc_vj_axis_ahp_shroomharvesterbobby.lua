@@ -13,9 +13,7 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Bobby est un collecteur de provisions d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Bobby est un cueilleur de champignons présent parmi les bâtiments de Ratville. La vie de la cité repose non seulement sur les chasses dans le labyrinthe, mais aussi sur les ressources locales. Des travailleurs récoltent et transmettent les champignons. Des rats comme Bobby permettent aux habitants de se spécialiser.
 
 CONSEILS:
 

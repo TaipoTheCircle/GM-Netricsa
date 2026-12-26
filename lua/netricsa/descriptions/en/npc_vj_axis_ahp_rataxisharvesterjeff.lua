@@ -13,9 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Jeff is a provision gatherer of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Jeff is an Axis sample collector living in the Hunters' Apartments. The guild opens portals to other planes to recover magical materials. Report 517 assigns Jeff’s colleague Jessie to retrieve morpholith from distant Yakem, an example of the group's work.
 
 TIPS:
 

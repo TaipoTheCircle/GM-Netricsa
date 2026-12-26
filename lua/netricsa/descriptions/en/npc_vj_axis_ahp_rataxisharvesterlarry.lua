@@ -13,9 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Larry is a provision gatherer of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Larry belongs to the group of Axis collectors housed in the Hunters’ Apartments. He is notably hardier than many of his colleagues. Although his work involves gathering samples rather than warfare, this large inhabitant of Ratville can defend himself if attacked.
 
 TIPS:
 

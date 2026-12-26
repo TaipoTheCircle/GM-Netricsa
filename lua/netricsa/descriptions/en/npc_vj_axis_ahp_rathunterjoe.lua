@@ -13,9 +13,7 @@ THREAT:        High
 
 DESCRIPTION:
 
-Joe is a hunter of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Joe is a Ratville guild hunter. His guild organises expeditions through portals beyond the city, where the rats encounter the strange creatures of the Axis. Joe is a large, powerful hunter; experience of dangerous expeditions does not make him friendly to every stranger.
 
 TIPS:
 

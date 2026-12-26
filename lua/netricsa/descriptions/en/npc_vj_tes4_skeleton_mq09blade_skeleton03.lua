@@ -13,9 +13,9 @@ THREAT:        Low
 
 DESCRIPTION:
 
-A necromancer can turn skeletal remains into a guardian without bringing the deceased back to life. The undead warriors that haunt Tamriel's tombs and ruins have no need of food or rest.
+Four Blades once guarded the sanctuary of Tiber Septim in the catacombs of Sancre Tor. The Underking cursed them, binding their souls to their animated remains and condemning them to guard the desecrated relic.
 
-A skeleton held together and animated by magic has no need for muscles or internal organs. It can fight despite the complete absence of a circulatory system.
+Unlike nameless skeletons, these warriors have not lost their former duty. When the cursed body is destroyed, the soul is freed. The four liberated spirits can unite to undo the enchantment barring the way to Tiber Septim's armour.
 
 TIPS:
 

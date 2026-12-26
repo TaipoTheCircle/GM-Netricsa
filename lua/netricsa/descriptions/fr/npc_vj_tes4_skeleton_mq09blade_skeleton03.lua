@@ -13,9 +13,9 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Un nécromant peut transformer des restes squelettiques en un tuteur sans ramener le défunt à la vie. Les guerriers morts qui hantent les tombes et les ruines de Tamriel n'ont pas besoin de nourriture ou de repos.
+Quatre Lames gardaient autrefois le sanctuaire de Tiber Septim dans les catacombes de Sancre Tor. Le Roi des Tréfonds les maudit, liant leurs âmes à leurs dépouilles animées et les condamnant à garder la relique profanée.
 
-Un squelette maintenu et animé par la magie n’a besoin ni de muscles ni d’organes internes. Il peut combattre malgré l’absence totale de système circulatoire.
+Contrairement aux squelettes anonymes, ces guerriers n'ont pas oublié leur ancien devoir. Lorsque le corps maudit est détruit, l'âme est libérée. Les quatre esprits affranchis peuvent unir leurs forces pour dissiper le sort qui interdit l'accès à l'armure de Tiber Septim.
 
 CONSEILS:
 

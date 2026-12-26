@@ -13,9 +13,9 @@ MENACE:         Très élevée
 
 DESCRIPTION:
 
-Un grand humanoïde à tête de taureau, pourvu de cornes et d’un torse puissant, qui privilégie les coups lourds isolés.
+Le minotaure de l’Axe habite le sombre labyrinthe et manie un marteau enchanté qui peut renverser même un voyageur prudent. Ratville affecta les chasseurs Fred et Frank à l’escorte d’une expédition.
 
-Dans le labyrinthe de l'Axe, les rencontres sont rarement limitées à une seule espèce. Des êtres et des prédateurs magiques non morts et étranges errent dans ses passages; c'est l'un des dangers qui y sont enregistrés.
+Ce marteau est bien plus qu’une arme lourde. Simon, gardien des portails, expliqua qu’il pouvait agir sur le courant au centre de l’Axe. La rencontre touche donc au mystère de cet espace.
 
 CONSEILS:
 

@@ -13,9 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Bonnie is a provision gatherer of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Bonnie gathers mushrooms in Ratville. Her work concerns the mushroom growth surrounding the city rather than the search for the minotaur and other dangerous creatures of the labyrinth. Such an occupation distinguishes Ratville’s residents from a wild pack: they have dwellings, professions and couriers.
 
 TIPS:
 

@@ -13,11 +13,9 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Les Ogres sont de grandes créatures humanoïdes de la nature sauvage de Tamriel. À Cyrodiil, ils habitent des terrains rocheux et des grottes loin des villes. Leur taille rend le combat étroit particulièrement périlleux.
+Le chef ogre a établi son repaire dans la grotte de la Vallée des Rougegardes, à l'ouest de Chorrol. C'est lui qui détenait la Lame d'honneur de Chorrol, relique précieuse liée à un secret du passé de la famille Jemane.
 
-Toutes les rencontres avec les ogres ne se soldent pas par une attaque contre des voyageurs isolés. Près de l’auberge de Faregyl, l’un d’eux fut découvert en possession d’une réserve entière de pommes de terre énormes volées à S’jirra, qui en avait besoin pour son fameux pain de pommes de terre. On peut se demander si l’ogre avait le goût de la boulangerie ou simplement un appétit démesuré.
-
-Un grand humanoïde massif aux bras disproportionnée. Même ses frappes simples ont une force énorme.
+Contrairement à un ogre forestier solitaire, cette brute dirige les habitants de la grotte. Elle compte sur une force physique prodigieuse plutôt que sur l'escrime ; l'épée dérobée n'est pour elle qu'un butin.
 
 CONSEILS:
 

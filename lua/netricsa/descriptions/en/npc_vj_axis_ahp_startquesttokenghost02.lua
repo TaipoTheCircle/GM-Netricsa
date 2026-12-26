@@ -13,13 +13,7 @@ THREAT:        High
 
 DESCRIPTION:
 
-A hovering spirit takes the shape of a figure hidden beneath drapery. It has no need for ordinary locomotion, and despite its ethereal appearance it is capable of using spectral weapons and magic.
-
-This spirit is one of the mysterious inhabitants of Axis.
-
-The apparition retains the outline of its former body, but the laws of living anatomy no longer apply to it.
-
-It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
+This spirit appears in an Axis space known as Hibernation. Several similar ghostly beings inhabit the strange vision, and unusual cheese can be found nearby. Their presence is not a typical story of a tomb: the Axis challenges the boundary between dreams and reality, and their origin remains part of its mystery.
 
 TIPS:
 

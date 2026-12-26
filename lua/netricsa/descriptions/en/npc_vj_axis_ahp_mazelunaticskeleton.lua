@@ -13,9 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-A skeleton held together and animated by magic has no need for muscles or internal organs. It can fight despite the complete absence of a circulatory system.
-
-In the labyrinth of Axis, encounters are rarely limited to a single species. Undead, strange magical beings and predators wander its passages; this is one of the dangers recorded there.
+Lunatic skeletons haunt a hall of the Axis labyrinth where the boundary between dream, death and waking grows indistinct. Accounts speak of doubles and travellers discovering their own bodies. The lunatic's remains can move and strike without muscles or internal organs, but precisely what animated them remains uncertain.
 
 TIPS:
 

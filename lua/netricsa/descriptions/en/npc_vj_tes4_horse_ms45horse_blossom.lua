@@ -13,11 +13,9 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Without horses, travel between the scattered towns and villages of Cyrodiil would be a much slower affair. Stables outside the city walls supply mounts for travellers and merchants, making the horse an important part of everyday life in the province.
+Blossom is the beloved horse of Dar-Ma, the young Argonian daughter of Chorrol merchant Seed-Neeus. Dar-Ma disappeared while delivering goods to Hackdirt. Blossom was found behind Moslin's Dry Goods even though the villagers denied that her mistress had ever arrived.
 
-It does not necessarily regard a passer-by as prey. The situation changes if it is attacked or feels threatened.
-
-A mount built for swift travel rather than battle. It usually leaves other creatures alone, but a direct attack may earn the aggressor a blow from its hooves.
+Her bond with her owner made this otherwise ordinary horse an important clue in the mystery of Hackdirt. She is not bred for battle and poses no threat when left alone.
 
 TIPS:
 

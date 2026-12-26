@@ -13,9 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Jessie is a provision gatherer of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Jessie is an Axis sample collector living in Ratville's Hunters' Apartments. Report 517 assigns her to retrieve crystallised morpholith from the Yakem sector of the plane of Doht. The stone was located in Armand's upstairs warehouse, and the Hunters' Guild opened a portal for the expedition. Assignments like this show that the rats explore other worlds for more than food.
 
 TIPS:
 

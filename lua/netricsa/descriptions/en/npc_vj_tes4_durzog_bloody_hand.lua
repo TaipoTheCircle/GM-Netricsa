@@ -13,13 +13,9 @@ THREAT:        High
 
 DESCRIPTION:
 
-Durzogs are found in Morrowind, including the underground passages of Mournhold. Goblins tame durzogs as war beasts, strengthening their bands. Wild individuals are likewise dangerous to unwary travellers. In this recreation of Cyrodiil, it belongs to its own goblin clan and defends it during intertribal warfare.
+This stocky predator is a tribal war durzog rather than a wandering animal. Goblins have long trained such beasts, including those serving in the army beneath Mournhold. Loyal to its own clan, a durzog defends its goblins and attacks their enemies, including the beasts of rival tribes.
 
-The military force of goblins beneath Mournhold kept trained durzogs in its ranks. The association between these beasts and goblins was well known to Fedris Hler, who investigated the danger to the city. A durzog encountered near a goblin encampment thus need not be a mere wandering animal.
-
-This war durzog belongs to the Bloody Hand tribe, protecting its own goblins and fighting alongside them against other tribes.
-
-A stocky quadrupedal predator that hunts independently or serves as a goblin war beast.
+The Bloody Hand clan dwells in Cyrodiil; its known lair is Cracked Wood Hollow. A feud with the Rock Biters over a sacred totem brought their war bands near Cropsford.
 
 TIPS:
 

@@ -13,9 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Lenny is a provision gatherer of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Lenny is an Axis collector residing in the Hunters’ Apartments. Unlike the wild predators of the labyrinth, his intelligent kin organise expeditions to obtain materials for Ratville. Lenny does not seek random battles; he can be encountered among the rats’ dwellings rather than only in dangerous dungeons.
 
 TIPS:
 

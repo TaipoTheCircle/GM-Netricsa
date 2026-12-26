@@ -13,9 +13,7 @@ MENACE:         Élevée
 
 DESCRIPTION:
 
-Jervis est chasseur d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Jervis est un chasseur de la Guilde des chasseurs de Ratville. La société des rats possède des groupes spécialisés dans les expéditions dangereuses et l’exploration de l’Axe. Plus agressif que les collecteurs ordinaires, il oppose aux intrus les mâchoires d’un chasseur aguerri.
 
 CONSEILS:
 

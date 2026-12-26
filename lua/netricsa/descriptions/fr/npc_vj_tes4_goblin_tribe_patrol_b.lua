@@ -13,13 +13,9 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Les clans gobelins de Cyrodiil protègent leurs cavernes, leurs chamans et leurs totems sacrés. Des tribus entières sont entrées en guerre pour de tels objets ; le vol d’un totem près de Cropsford en est un exemple célèbre. Cet individu appartient à l’un des peuples engagés dans ces rivalités.
+Ce fantassin appartient aux bandes mobiles de la tribu. Armé pour les escarmouches dans les tunnels et les patrouilles hors du repaire, il profite des passages étroits et du nombre face aux adversaires plus imposants.
 
-À Cropsford, le projet de ferme de Barthel Gernand fut menacé par le passage de bandes armées. Mirisa attribua les troubles aux combats entre les cavernes du clan Mord-la-Roche et de la Main sanglante. Retirer le totem disputé ou priver la tribu assaillante de son chaman pouvait mettre fin aux raids. C'est l'un des rares cas où comprendre les coutumes tribales s'avéra plus utile que d'exterminer tous les gobelins rencontrés.
-
-Un membre de la tribu Rock Biter, allié avec ses propres gobelins et des durzogs de guerre.
-
-Les guerriers, les chamans et les chefs gobelins occupent des rangs distincts au sein d’une tribu. Malgré leurs armes souvent rudimentaires, ces créatures sont intelligentes et se battent pour leurs semblables. Les clans rivaux n’entendent nullement partager le même territoire souterrain.
+Le clan Mord-la-Roche vit en Cyrodiil ; son repaire connu est la grotte de Timberscar. Une querelle avec le clan Main sanglante au sujet d’un totem sacré a entraîné des raids près de Cropsford.
 
 CONSEILS:
 

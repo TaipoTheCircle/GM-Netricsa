@@ -13,9 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Jessie est un collecteur de provisions d'Axis. Des incisives fortes et un corps souple aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Jessie est une collectrice d’échantillons de l’Axe qui vit dans les appartements des chasseurs de Ratville. Le rapport 517 lui confie la récupération d’un morpholithe cristallisé dans le secteur Yakem du plan de Doht. La pierre se trouvait à l’étage de l’entrepôt d’Armand, et la Guilde des chasseurs ouvrit un portail pour l’expédition. Les rats explorent donc les autres mondes pour bien plus que de la nourriture.
 
 CONSEILS:
 

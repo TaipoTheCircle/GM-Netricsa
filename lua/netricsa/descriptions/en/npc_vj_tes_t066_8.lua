@@ -13,11 +13,9 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Necromancy can restore movement to a corpse without restoring life itself. The zombies of Cyrodiil are often encountered around practitioners of this art and in forgotten burial places. The extent of decay does not necessarily determine whether the body can still move.
+Uncle Leo is an unusual inhabitant of the Shivering Isles who was found upstairs in Muurine's house in New Sheoth. Unlike nameless undead lurking in abandoned catacombs, this animated corpse has a name and a place among the city's inhabitants.
 
-Uncle Leo stands apart from nameless undead through his recognizable appearance and behavior.
-
-Death has done little to improve the appearance of this creature. Its flesh is decaying, but the magic imposed upon the corpse still allows it to move after suffering injuries that would cripple a living opponent.
+Such an eccentric coexistence of the living and the dead suits Sheogorath's realm. Yet Leo's decaying body does not make him harmless: his limbs can still deliver blows.
 
 TIPS:
 

@@ -13,9 +13,9 @@ MENACE:         Très élevée
 
 DESCRIPTION:
 
-L'Uderfrykte Matron est relié aux histoires du monstre du nord de Solstheim. À Cyrodiil, un journal laissé à Dive Rock décrit une rencontre fatale impliquant une famille de chasseurs. Son apparence spectrale dans cette récréation rappelle cette tragédie.
+La Matrone Uderfrykte est la mère de la créature qui attaqua autrefois la salle d'hydromel de Thirsk, sur Solstheim. Agnar l'Inébranlable et son épouse Svenja la poursuivirent jusqu'au Rocher du Plongeon, où les habitants la surnommaient l'Horreur du Rocher.
 
-Un spectral Uderfrykte matron dont la lueur bleue cache un corps puissant conservant la portée et la force d'une bête semblable à un troll.
+Le journal d'Agnar relate leur rencontre fatale : Svenja mourut, et son arc du Wyrm de givre fut inefficace contre cette créature de froid. Agnar ne revint jamais lorsqu'il repartit l'affronter. La silhouette spectrale de la matronne, ses bras puissants et sa force immense la distinguent d'un troll ordinaire. Le feu serait particulièrement précieux au chasseur.
 
 CONSEILS:
 

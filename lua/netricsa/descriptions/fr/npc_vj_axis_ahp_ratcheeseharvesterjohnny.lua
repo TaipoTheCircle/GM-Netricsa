@@ -13,9 +13,7 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Johnny est un collecteur de provisions d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Johnny récolte du fromage. Dans l’Axe, ce métier peut se transformer en véritable poursuite : un voyageur vit un morceau lui échapper et fuir tandis que des rats se lançaient à sa suite. Johnny est un collecteur, non un combattant redoutable ; son travail importe à la communauté.
 
 CONSEILS:
 

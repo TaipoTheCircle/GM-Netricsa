@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+ "$basetexture" "tespack/shivering_isles/ambient/sebutterflies01_1"
+ "$model" "1"
+ "$alphatest" "1"
+ "$alphatestreference" "0.24"
+ "$nocull" "1"
+}

@@ -13,9 +13,7 @@ MENACE:         Très faible
 
 DESCRIPTION:
 
-Une variété spectrale inhabituelle du fromage vivant trouvé dans le labyrinthe d'Axis. Cet habitant conserve le contour d'une roue de fromage et évite d'approcher les voyageurs.
-
-Aucun armement actif n'est enregistré pour cet échantillon. N'assimilez pas cette observation à une inoffensibilité totale.
+Une variété spectrale du fromage vivant qui s’enfuit à travers le labyrinthe de l’Axe. La créature matérielle est chassée par les rats intelligents de Ratville, et la recherche du fromage est liée aux mystères de cet espace. Le fromage fantôme conserve sa silhouette, mais possède une enveloppe translucide et tente d’échapper à ses poursuivants plutôt que de combattre.
 
 CONSEILS:
 

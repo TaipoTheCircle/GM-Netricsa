@@ -13,9 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Un squelette maintenu et animé par la magie n’a besoin ni de muscles ni d’organes internes. Il peut combattre malgré l’absence totale de système circulatoire.
-
-Les squelettes de bord d'Axis comprennent des pirates et des marchands qui conservent les rôles reconnaissables de leur ancien équipage.
+Le squelette pirate fait partie des ossements animés associés au groupe des navires dans le désert de l’Axe. Contrairement au capitaine, il était un simple membre de l’équipage. La présence de pirates et de marchands parmi ces morts-vivants évoque un passé maritime, mais le sort exact des équipages demeure inconnu.
 
 CONSEILS:
 

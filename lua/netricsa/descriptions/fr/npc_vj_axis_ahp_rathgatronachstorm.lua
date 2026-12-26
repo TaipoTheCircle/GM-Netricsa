@@ -13,11 +13,7 @@ MENACE:         Très élevée
 
 DESCRIPTION:
 
-Une entité Daedric dont l'énergie électrique contient des fragments de pierre sous forme humanoïde. Son corps se sépare de la mort.
-
-Un être magique d'Axis, trouvé parmi les créatures élémentaires du monde.
-
-Il ne se contente pas d’attaquer à distance : il peut harceler un adversaire de loin puis engager le combat au corps à corps dès que la distance se réduit.
+Cet atronach de tempête se trouve dans la Guilde des chasseurs de Ratville, parmi d’autres habitants magiques de l’Axe. Son corps est formé de fragments de pierre liés par l’énergie de la tempête. Lorsque cette force se dissipe, les pierres se dispersent. Jusque-là, il peut employer ses membres lourds et la foudre.
 
 CONSEILS:
 

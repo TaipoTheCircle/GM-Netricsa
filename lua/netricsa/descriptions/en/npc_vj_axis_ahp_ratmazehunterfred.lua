@@ -13,9 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Fred is a hunter of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Fred is one of the Ratville hunters whom portal warden Simon assigned to accompany a traveller returning to the dark labyrinth. Alongside Frank he ventured into the domain of the minotaur bearing an enchanted hammer. The two intelligent rats became allies in a place where a lone wanderer could hardly find the way.
 
 TIPS:
 

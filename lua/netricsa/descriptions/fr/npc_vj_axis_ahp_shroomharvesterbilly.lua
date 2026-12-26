@@ -13,9 +13,7 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Billy est un collecteur de provisions d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Billy est un cueilleur de champignons dans les rues de Ratville. La ville se trouve dans une vaste caverne couverte de champignons ; les rats ont donc consacré un métier à leur récolte. Billy fait partie des cueilleurs, tandis que d’autres habitants livrent les ressources.
 
 CONSEILS:
 

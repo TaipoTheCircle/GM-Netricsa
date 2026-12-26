@@ -13,9 +13,7 @@ THREAT:        High
 
 DESCRIPTION:
 
-Jack is a hunter of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Jack is an Axis cheese hunter. The occupation sounds strange until one encounters living cheese able to slip free and run through the labyrinth. Jack is much stronger than ordinary gatherers. His powerful jaws are dangerous to more than his unusual quarry.
 
 TIPS:
 

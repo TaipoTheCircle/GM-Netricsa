@@ -13,9 +13,9 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-galopins sont moins Daedra familier avec les conjureurs tamarien et les voyageurs à Oblivion. Ils peuvent être convoqués par magie, et malgré leur petite taille, ils peuvent lancer des sorts de feu et attaquer en groupes.
+Les scamps éternels sont liés au Bâton maudit du scamp éternel, un artefact daedrique. Lorsque Rosentia Gallenus de Leyawiin tenta de l'étudier, ces petits Daedra apparurent autour d'elle. Ils suivaient partout le détenteur du bâton, dont il était impossible de se débarrasser par des moyens ordinaires.
 
-Une petite Daedra humanoïde avec bras fins et une longue queue, compensant pour une force limitée avec la magie et la mobilité.
+Leur obstination fait partie de la malédiction de Shéogorath. Seul le retour du bâton au sanctuaire du Dieu fou, dans la grotte de Darkfathom, pouvait lever définitivement la malédiction. Ils ressemblent aux scamps ordinaires, mais leur origine tient surtout à cet artefact.
 
 CONSEILS:
 

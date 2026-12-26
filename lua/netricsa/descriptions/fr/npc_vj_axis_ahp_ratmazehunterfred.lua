@@ -13,9 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Fred est chasseur d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Fred est l’un des chasseurs de Ratville que Simon, gardien des portails, assigna à l’escorte d’un voyageur retournant dans le sombre labyrinthe. Avec Frank il s’aventura dans le domaine du minotaure au marteau enchanté. Ces deux rats intelligents devinrent des alliés là où un voyageur solitaire peinait à trouver son chemin.
 
 CONSEILS:
 

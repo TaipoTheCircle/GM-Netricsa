@@ -13,11 +13,7 @@ THREAT:        Very low
 
 DESCRIPTION:
 
-An unusual figure resembling a piece of cheese, associated with the peculiar world of Axis.
-
-In the labyrinth of Axis, encounters are rarely limited to a single species. Undead, strange magical beings and predators wander its passages; this is one of the dangers recorded there.
-
-The creature attempts to flee when a stranger approaches.
+In the Axis labyrinth one finds something that only looks like an ordinary piece of cheese. Attempt to hold it and it may slip free and flee through the dark passages. The intelligent rats of Ratville know this peculiarity well: they have dedicated cheese gatherers and hunters. After capturing living cheese, one traveller lost consciousness and awoke on a strange yellow island.
 
 TIPS:
 

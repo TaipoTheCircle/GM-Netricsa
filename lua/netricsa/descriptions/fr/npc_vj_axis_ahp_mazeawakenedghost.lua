@@ -13,13 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Une manifestation translucide des morts qui manque d'un corps physique normal et attaque par la magie.
-
-Dans le labyrinthe de l'Axe, les rencontres sont rarement limitées à une seule espèce. Des êtres et des prédateurs magiques non morts et étranges errent dans ses passages; c'est l'un des dangers qui y sont enregistrés.
-
-L’apparition conserve la silhouette de son ancien corps, mais les lois de l’anatomie des êtres vivants ne s’appliquent plus à elle.
-
-Il ne se contente pas d’attaquer à distance : il peut harceler un adversaire de loin puis engager le combat au corps à corps dès que la distance se réduit.
+Le fantôme du lunatique habite une salle du sombre labyrinthe de l’Axe. Des voyageurs ont décrit des rencontres avec leurs propres doubles et même la découverte de leurs cadavres. Rêve et réalité s’y mêlent si étroitement que les lois de Nirn n’expliquent pas tout. Cette figure agit sur les vivants par la magie ; son identité passée demeure inconnue.
 
 CONSEILS:
 

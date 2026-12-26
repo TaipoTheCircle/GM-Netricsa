@@ -13,11 +13,9 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-La nécromancie peut rendre le mouvement à un cadavre sans lui rendre la vie. Les zombies de Cyrodiil se rencontrent souvent près des praticiens de cet art ou dans des sépultures oubliées. Le degré de décomposition ne détermine pas nécessairement si le corps est encore capable de se mouvoir.
+L'oncle Leo est un habitant insolite des Îles Trémensantes, que l'on pouvait trouver à l'étage de la maison de Muurine à New Sheoth. Contrairement aux morts-vivants anonymes des catacombes abandonnées, ce cadavre animé possède un nom et une place parmi les habitants de la cité.
 
-Oncle Leo se démarque de l'innommé mort par son apparence et son comportement reconnaissables.
-
-La mort n’a guère amélioré l’apparence de cette créature. Sa chair se décompose, mais la magie qui anime le cadavre lui permet encore de se mouvoir malgré des blessures qui immobiliseraient un adversaire vivant.
+Cette étrange coexistence des vivants et des morts convient parfaitement au royaume de Shéogorath. Mais le corps en décomposition de Leo ne le rend pas inoffensif : ses membres peuvent encore frapper.
 
 CONSEILS:
 

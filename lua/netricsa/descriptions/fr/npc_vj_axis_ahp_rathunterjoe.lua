@@ -13,9 +13,7 @@ MENACE:         Élevée
 
 DESCRIPTION:
 
-Joe est un chasseur d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Joe est un chasseur de la guilde de Ratville. Celle-ci organise des expéditions par portails au-delà de la cité, où les rats rencontrent les créatures étranges de l’Axe. Joe est imposant et puissant ; l’expérience des expéditions dangereuses ne le rend pas amical envers tout inconnu.
 
 CONSEILS:
 

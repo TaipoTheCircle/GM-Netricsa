@@ -13,11 +13,9 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-The goblins of Cyrodiil defend their caverns, shamans and sacred totems. These objects can be important enough to start a war between tribes, as happened near Cropsford.
+This goblin leader in the Exhausted Mine possesses a jade amulet bearing Kayleen's name. It was taken during a goblin attack on the home of Corrick Northwode in Harm's Folly, during which he lost his wife.
 
-In Cropsford, the planned farmstead of Barthel Gernand came under threat when war parties passed through it. Mirisa traced the trouble to the fighting between the caves of the Rock Biters and Bloody Hand clan. Removing the disputed totem or depriving the attacking tribe of its shaman could end the raids. This is a rare case in which understanding tribal customs proved more useful than exterminating every goblin in sight.
-
-Goblin warriors, shamans and chiefs form distinct ranks in a tribe. Although their weapons are often simple, these creatures possess intelligence and fight for their own kind. The rival clans have no intention of sharing the same underground territory.
+The cave lord is not connected to the disputed totem of Cropsford. His band has its own violent history, and its plunder bears witness to raids on nearby settlements.
 
 TIPS:
 

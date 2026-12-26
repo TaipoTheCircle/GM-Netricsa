@@ -13,9 +13,7 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-La mort n’a guère amélioré l’apparence de cette créature. Sa chair se décompose, mais la magie qui anime le cadavre lui permet encore de se mouvoir malgré des blessures qui immobiliseraient un adversaire vivant.
-
-Dans le labyrinthe de l'Axe, les rencontres sont rarement limitées à une seule espèce. Des êtres et des prédateurs magiques non morts et étranges errent dans ses passages; c'est l'un des dangers qui y sont enregistrés.
+Le zombie lunatique compte parmi les morts-vivants d’une salle du labyrinthe de l’Axe. Un voyage peut mener à la rencontre d’un double ou de son propre corps, signe que la mort obéit ici à des lois étranges. Contrairement aux lunatiques squelettiques, ce cadavre conserve de la chair et la capacité d’attaquer les intrus.
 
 CONSEILS:
 

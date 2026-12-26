@@ -13,9 +13,9 @@ THREAT:        Very high
 
 DESCRIPTION:
 
-A large humanoid with a bull's head, horns and powerful torso, favoring heavy single blows.
+The Axis minotaur inhabits the dark labyrinth and wields an enchanted hammer capable of knocking even a cautious traveller off their feet. Ratville assigned the hunters Fred and Frank to accompany an expedition there.
 
-In the labyrinth of Axis, encounters are rarely limited to a single species. Undead, strange magical beings and predators wander its passages; this is one of the dangers recorded there.
+The hammer is more than a heavy weapon. Simon, the portal warden, explained that it could affect the stream at the centre of the Axis. The encounter is therefore tied to the mystery of the space itself.
 
 TIPS:
 

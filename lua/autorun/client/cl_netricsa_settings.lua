@@ -44,6 +44,7 @@ if CLIENT then
 
     -- 🔹 Отслеживание кастомной клавиши открытия
     hook.Add("Think", "Netricsa_CustomOpenKey", function()
+        if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
         if vgui.CursorVisible() then return end
         local key = StringToKey(GetConVar(cvar_name):GetString())
         if input.IsKeyDown(key) then
@@ -125,4 +126,39 @@ if CLIENT then
             end
         )
     end)
+    local utilityText={
+        en={title="NETRICSA",enabled="Enable NETRICSA",help="Disable HUD, scanner and new discoveries. The description database stays available to other addons.",read="Mark all messages as read",clear="Clear discovered messages",confirm="Clear discovered maps, enemies and weapons? Score and source descriptions stay intact. A recovery backup will be saved.",yes="Clear",no="Cancel",done="Messages updated.",failed="Could not save changes. Try again after loading finishes."},
+        ru={title="ИНЕРТАН",enabled="Включить ИНЕРТАН",help="Отключает HUD, сканирование и новые сообщения. База описаний остаётся доступной другим аддонам.",read="Прочитать все сообщения",clear="Очистить сообщения",confirm="Очистить обнаруженные карты, врагов и оружие? Очки и исходные описания сохранятся. Будет создана резервная копия.",yes="Очистить",no="Отмена",done="Сообщения обновлены.",failed="Не удалось сохранить изменения. Попробуйте после загрузки."},
+        fr={title="NETRICSA",enabled="Activer NETRICSA",help="Désactive le HUD, le scanner et les nouvelles découvertes. Les descriptions restent accessibles aux autres addons.",read="Marquer tous les messages comme lus",clear="Effacer les messages découverts",confirm="Effacer les cartes, ennemis et armes découverts ? Le score et les descriptions restent intacts. Une sauvegarde sera créée.",yes="Effacer",no="Annuler",done="Messages mis à jour.",failed="Impossible d’enregistrer. Réessayez après le chargement."}
+    }
+    local function UT() return utilityText[CurrentLang or "en"] or utilityText.en end
+    local function utilityAction(fn)
+        local ok = NetricsaData and NetricsaData[fn] and NetricsaData[fn]()
+        notification.AddLegacy(ok and UT().done or UT().failed,ok and NOTIFY_GENERIC or NOTIFY_ERROR,4)
+    end
+    hook.Add("PopulateToolMenu","Netricsa_UtilityControls",function()
+        spawnmenu.AddToolMenuOption("Netricsa","Settings","NetricsaUtilities",UT().title,"","",function(panel)
+            panel:ClearControls()
+            panel:CheckBox(UT().enabled,"netricsa_enabled")
+            panel:Help(UT().help)
+            local read=panel:Button(UT().read)
+            read.DoClick=function() utilityAction("ReadAllMessages") end
+            local clear=panel:Button(UT().clear)
+            clear.DoClick=function()
+                local t=UT()
+                Derma_Query(t.confirm,t.title,t.yes,function() utilityAction("ClearMessages") end,t.no,function()end)
+            end
+        end)
+    end)
+    cvars.RemoveChangeCallback("netricsa_enabled","Netricsa_EnableSwitch")
+    cvars.AddChangeCallback("netricsa_enabled",function(_,old,new)
+        if old==new then return end
+        if tonumber(new)==0 then
+            if NetricsaData then NetricsaData.showScan=false end
+            if NetricsaMain and NetricsaMain.CloseInterface then NetricsaMain.CloseInterface() end
+        elseif NetricsaData and NetricsaData.ResumeDiscovery then
+            NetricsaData.ResumeDiscovery()
+        end
+    end,"Netricsa_EnableSwitch")
+
 end

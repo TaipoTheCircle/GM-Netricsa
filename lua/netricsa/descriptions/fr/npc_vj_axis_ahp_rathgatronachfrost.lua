@@ -13,13 +13,7 @@ MENACE:         Très élevée
 
 DESCRIPTION:
 
-Une entité Daedric enfermée dans des cristaux de glace, utilisant son corps blindé et des armes lourdes dans un combat rapproché.
-
-Un être magique d'Axis, trouvé parmi les créatures élémentaires du monde.
-
-Il ne se contente pas d’attaquer à distance : il peut harceler un adversaire de loin puis engager le combat au corps à corps dès que la distance se réduit.
-
-Outre ses capacités offensives, il peut se soigner par des moyens magiques.
+Des atronachs de givre se trouvent dans la Guilde des chasseurs de Ratville parmi les êtres extraordinaires de l’Axe. La magie forme un corps massif de glace, transformant ses membres en armes lourdes. La glace n’est pas seulement une armure : elle constitue le fondement de sa forme.
 
 CONSEILS:
 

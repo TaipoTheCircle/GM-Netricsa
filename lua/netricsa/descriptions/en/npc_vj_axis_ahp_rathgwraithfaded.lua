@@ -13,13 +13,7 @@ THREAT:        High
 
 DESCRIPTION:
 
-A hovering spirit takes the shape of a figure hidden beneath drapery. It has no need for ordinary locomotion, and despite its ethereal appearance it is capable of using spectral weapons and magic.
-
-A magical being of Axis, found among the world’s elemental creatures and wraiths.
-
-The apparition retains the outline of its former body, but the laws of living anatomy no longer apply to it.
-
-It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
+The faded wraith is among the unusual beings found in Ratville’s Hunters’ Guild. Other undead and elemental beings occur in the same institution, while other ghosts even invaded the city’s ventilation passages. Its nearly vanishing outline conceals a magical threat; the spirit’s origin within the Axis remains unclear.
 
 TIPS:
 

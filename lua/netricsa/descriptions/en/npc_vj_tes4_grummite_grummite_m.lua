@@ -13,13 +13,9 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-The Grummites belong to the amphibious peoples of the Shivering Isles. They establish armed settlements in Sheogorath's marshlands, where their eggs and tadpoles can also be found. A settlement is therefore both a place of habitation and a breeding ground.
+Grummites are an amphibious people of the Shivering Isles inhabiting marsh settlements and ancient ruins. Broad heads and strong forelimbs suit life near the water, and their own weapons allow them to guard eggs and dwellings.
 
-The armourers of the Isles value madness ore, which can be recovered from Grummites as well as from old ruins. Some of their shamans also carry staffs fitted with focusing crystals; three such relics were needed to restore the mechanisms of Xedilian. Their equipment may appear crude, but dismissing these people as creatures entirely ignorant of magic would be a serious mistake.
-
-In addition to its offensive abilities, it can restore its own health by magical means.
-
-The unusually broad head and powerful forelimbs give a Grummite a silhouette quite unlike that of a human. Some fight with crude weapons; others have mastered spellcraft.
+This variant can wield lightning magic, setting it apart from an ordinary armed grummite.
 
 TIPS:
 

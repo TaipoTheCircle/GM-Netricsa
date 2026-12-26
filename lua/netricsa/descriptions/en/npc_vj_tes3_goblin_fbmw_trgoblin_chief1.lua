@@ -13,7 +13,7 @@ THREAT:        Very high
 
 DESCRIPTION:
 
-The  is a chief responsible for his subordinates.
+The chief durgok is a chief responsible for his subordinates.
 
 Fedris Hler, who investigated the goblin forces in Mournhold, reported a considerable range of body sizes and abilities among them. Reports from Godsreach described their presence in the sewers, and the same forces kept trained durzogs. Their appearance beneath the capital was more serious than an accidental infestation.
 

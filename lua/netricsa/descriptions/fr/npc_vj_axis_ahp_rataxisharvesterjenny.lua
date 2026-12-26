@@ -13,9 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Jenny est un collecteur de provisions d'Axis. Des incisives fortes et un corps flexible aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Jenny vit parmi les collecteurs de l’Axe dans les appartements des chasseurs de Ratville. Ces rats intelligents ont des logements et des métiers, tandis que la guilde organise des expéditions par portails. Il ne faut pas la confondre avec les rats sauvages du labyrinthe.
 
 CONSEILS:
 

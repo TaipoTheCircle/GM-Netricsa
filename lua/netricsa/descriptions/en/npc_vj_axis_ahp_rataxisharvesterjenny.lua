@@ -13,9 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Jenny is a provision gatherer of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Jenny lives among the Axis collectors in Ratville's Hunters' Apartments. These intelligent rats have homes and occupations, while the guild organises expeditions through portals. Jenny should not be confused with the wild rats roaming the labyrinth.
 
 TIPS:
 

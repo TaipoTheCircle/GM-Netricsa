@@ -13,11 +13,9 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Les Wraiths sont des manifestations d'esprits agités, souvent rencontrés dans des tombes et des donjons maudits à travers Tamriel. Les circonstances qui les lient au monde mortel ne sont pas toujours connues; la nécromance et les tragédies anciennes sont parmi les explications possibles.
+Gable fut l'un des mutins du navire de transport Emma May. Les marins qui tentèrent d'empêcher la rébellion furent enfermés dans la cale. Ayant perdu leur cap, les mutins cherchèrent un abri contre la tempête dans la Gueule de la Panthère, mais le navire heurta les rochers.
 
-Cet esprit a l'apparence d'un ancien capitaine et conserve la capacité de combattre après la mort.
-
-Un esprit flottant adopte la forme d’un personnage dissimulé sous une draperie. Il n’a pas besoin de locomotion ordinaire et, malgré son apparence éthérée, il est capable de manier des armes spectrales et la magie.
+Gable hante désormais le pont inférieur de l'épave sous la forme d'un spectre malveillant. Il détient toujours la clef des chaînes de Grantham Blakeley, l'un des prisonniers. La mort ne l'a privé ni de son épée ni de son pouvoir de dérober la force vitale.
 
 CONSEILS:
 

@@ -13,9 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Steven is a courier of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Steven is Ratville’s cheese courier, found in the Mages’ Guild, one of the intelligent rats’ institutions associated with the exploration of the Axis. His job involves delivering gathered cheese, which in this realm can even flee its pursuers on its own.
 
 TIPS:
 

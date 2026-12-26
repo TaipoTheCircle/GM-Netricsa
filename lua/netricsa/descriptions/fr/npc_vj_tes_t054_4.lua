@@ -13,11 +13,9 @@ MENACE:         Faible
 
 DESCRIPTION:
 
-Un nécromant peut transformer des restes squelettiques en un tuteur sans ramener le défunt à la vie. Les guerriers morts qui hantent les tombes et les ruines de Tamriel n'ont pas besoin de nourriture ou de repos.
+Le Gardien noir est un squelette posté dans le sanctuaire de la Confrérie noire à Cheydinhal. La magie qui anime ses os lui permet de protéger sans repos le refuge secret des assassins, là où une sentinelle vivante devrait dormir.
 
-La coloration foncée rend ce spécimen plus difficile à détecter dans un environnement sombre.
-
-Un squelette maintenu et animé par la magie n’a besoin ni de muscles ni d’organes internes. Il peut combattre malgré l’absence totale de système circulatoire.
+Sa présence rappelle les liens étroits de la Confrérie avec les rites de la mort. Ce n'est pas un mort-vivant errant : le sanctuaire est son poste permanent, et les intrus représentent une menace.
 
 CONSEILS:
 

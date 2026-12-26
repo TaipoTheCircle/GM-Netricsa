@@ -13,13 +13,7 @@ THREAT:        Very high
 
 DESCRIPTION:
 
-A Daedric entity enclosed in ice crystals, using its armored body and heavy arms in close combat.
-
-A magical being of Axis, found among the world’s elemental creatures and wraiths.
-
-It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
-
-In addition to its offensive abilities, it can restore its own health by magical means.
+Frost atronachs are found within Ratville’s Hunters’ Guild among the extraordinary inhabitants of the Axis. Magic forms a massive body of ice, turning the atronach’s limbs into heavy weapons. Ice is more than armour: it is the foundation of its form.
 
 TIPS:
 

@@ -13,9 +13,7 @@ THREAT:        Very low
 
 DESCRIPTION:
 
-An unusual spectral variety of the living cheese found in the labyrinth of Axis. This inhabitant retains the outline of a cheese wheel and evades approaching travellers.
-
-No active armament is recorded for this specimen. Do not equate that observation with complete harmlessness.
+A spectral variety of the living cheese that flees through the Axis labyrinth. The material creature is hunted by the intelligent rats of Ratville, and the search for cheese is bound up with the mysteries of the unusual space. Ghost cheese retains its counterpart's outline but has a translucent shell and tries to elude pursuers rather than fight.
 
 TIPS:
 

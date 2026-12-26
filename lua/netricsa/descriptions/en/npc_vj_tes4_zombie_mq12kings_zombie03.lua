@@ -13,9 +13,9 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Necromancy can restore movement to a corpse without restoring life itself. The zombies of Cyrodiil are often encountered around practitioners of this art and in forgotten burial places. The extent of decay does not necessarily determine whether the body can still move.
+Deep in the Ayleid ruins of Miscarcand dwell zombie guards, protecting the domain of the long-vanished city. Among its relics lies the Great Welkynd Stone, a rare artefact required for an ancient ritual.
 
-Death has done little to improve the appearance of this creature. Its flesh is decaying, but the magic imposed upon the corpse still allows it to move after suffering injuries that would cripple a living opponent.
+Necromancy preserved these sentinels through the centuries following the fall of the Ayleids. Their decaying remains have no need for rest, and they meet intruders not with words but with blows and bites.
 
 TIPS:
 

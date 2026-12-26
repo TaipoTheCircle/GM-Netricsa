@@ -13,11 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Un esprit Daedric tenant la flamme sous forme humanoïde, ne nécessitant ni sang ni respiration conventionnelle.
-
-Un être magique d'Axis, trouvé parmi les créatures élémentaires du monde.
-
-Il ne se contente pas d’attaquer à distance : il peut harceler un adversaire de loin puis engager le combat au corps à corps dès que la distance se réduit.
+Cet atronach de flamme est lié à la Guilde des chasseurs de Ratville. Ses locaux abritent non seulement des rats intelligents, mais aussi des êtres constitués d’énergie élémentaire. Les flammes forment son semblant de corps mobile, lui permettant d’agir sur son environnement par le feu et la magie.
 
 CONSEILS:
 

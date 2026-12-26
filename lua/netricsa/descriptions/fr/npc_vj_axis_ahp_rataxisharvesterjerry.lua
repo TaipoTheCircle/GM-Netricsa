@@ -13,9 +13,7 @@ MENACE:         Modérée
 
 DESCRIPTION:
 
-Jerry est un collecteur de provisions d'Axis. Des incisives fortes et un corps souple aident ce rat à remplir ses devoirs et à se défendre lorsqu'il est menacé.
-
-À très courte portée, le danger provient de la gueule. La créature doit mettre son arme naturelle directement en contact avec son adversaire.
+Jerry compte parmi les collecteurs de l’Axe logés dans les appartements des chasseurs de Ratville. Ils appartiennent à une organisation de rats qui recherche des matériaux insolites et mène des expéditions au-delà de la ville. Son nom désigne un membre de cette communauté, et non un simple animal au surnom étrange.
 
 CONSEILS:
 

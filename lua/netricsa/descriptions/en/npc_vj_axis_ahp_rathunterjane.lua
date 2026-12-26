@@ -13,9 +13,7 @@ THREAT:        Moderate
 
 DESCRIPTION:
 
-Jane is a hunter of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Jane is a hunter of Ratville’s Hunters’ Guild. The city lies in a vast mushroom-filled cavern with its own streets, dwellings and guilds. Her organisation sends expeditions beyond the settlement through portals. Unlike some more aggressive colleagues, Jane is not hostile without cause.
 
 TIPS:
 

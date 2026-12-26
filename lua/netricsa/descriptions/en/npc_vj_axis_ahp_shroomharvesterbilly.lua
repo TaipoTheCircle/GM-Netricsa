@@ -13,9 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Billy is a provision gatherer of Axis. Strong incisors and a flexible body help this rat fulfil its duties and defend itself when threatened.
-
-The danger comes from the mouth at very close range. The creature must bring its natural weapon directly into contact with its opponent.
+Billy is a mushroom gatherer on Ratville’s streets. The settlement lies in a vast mushroom-filled cavern, so the rats devote an occupation to harvesting this resource. Billy belongs to the gatherers, while other residents deliver what they collect.
 
 TIPS:
 

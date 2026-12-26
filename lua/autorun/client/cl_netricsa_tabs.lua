@@ -459,10 +459,20 @@ local function OpenEnemy(npcClass)
         entData.bodygroups = {}
     end
     
-    modelPanel:SetModel(entData.mdl or "models/props_c17/oildrum001.mdl")
+    local displayModel = entData.mdl or "models/props_c17/oildrum001.mdl"
+    local butterflyPreview = (npcClass == "npc_tes_si_butterfly" or keyToCheck == "npc_tes_si_butterfly")
+        and file.Exists("models/netricsa/tes_si_butterfly_preview.mdl", "GAME")
+    if butterflyPreview then
+        displayModel = "models/netricsa/tes_si_butterfly_preview.mdl"
+    end
+    modelPanel:SetModel(displayModel)
     local ent = modelPanel:GetEntity()
     if IsValid(ent) then
         NetricsaUtils.FitModel(ent, modelPanel)
+        if butterflyPreview then
+            modelPanel:SetCamPos(Vector(25, 16, 43))
+            modelPanel:SetLookAt(Vector(0, 0, 1))
+        end
         ent:SetSkin(entData.skin or 0)
         
         -- 🔹 ДЛЯ ТУРЕЛЕЙ - ПРИНУДИТЕЛЬНО ПОКАЗЫВАЕМ

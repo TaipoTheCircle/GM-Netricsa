@@ -13,17 +13,11 @@ THREAT:        High
 
 DESCRIPTION:
 
-The Grummites belong to the amphibious peoples of the Shivering Isles. They establish armed settlements in Sheogorath's marshlands, where their eggs and tadpoles can also be found. A settlement is therefore both a place of habitation and a breeding ground.
+The tormentor is a formidable grummite variant. Its physical strength and fighting equipment are especially dangerous where marshes and ruins restrict manoeuvring.
 
-The armourers of the Isles value madness ore, which can be recovered from Grummites as well as from old ruins. Some of their shamans also carry staffs fitted with focusing crystals; three such relics were needed to restore the mechanisms of Xedilian. Their equipment may appear crude, but dismissing these people as creatures entirely ignorant of magic would be a serious mistake.
+Grummite magi command elemental spells and can drain their enemies’ vitality. At Xedilian, three grummite staves containing focusing crystals were required to restore the ancient mechanisms, evidence that their magic is more sophisticated than their appearance suggests.
 
-Magic forms an important part of this variant's arsenal; remaining out of weapon reach is not enough to avoid its attacks.
-
-It does not rely on distance alone: it can harass an opponent from afar and turn to close combat when the gap disappears.
-
-Its abilities are not limited to the attacks described above. Further recorded powers: healing, protective barrier, frost barrier, fire barrier, shock barrier, invisibility, concealment.
-
-The unusually broad head and powerful forelimbs give a Grummite a silhouette quite unlike that of a human. Some fight with crude weapons; others have mastered spellcraft.
+Its repertoire also includes: healing, protective barrier, frost barrier, fire barrier, shock barrier, invisibility, concealment.
 
 TIPS:
 

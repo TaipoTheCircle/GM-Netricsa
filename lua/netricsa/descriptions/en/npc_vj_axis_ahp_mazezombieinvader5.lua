@@ -13,9 +13,7 @@ THREAT:        Low
 
 DESCRIPTION:
 
-Death has done little to improve the appearance of this creature. Its flesh is decaying, but the magic imposed upon the corpse still allows it to move after suffering injuries that would cripple a living opponent.
-
-In the labyrinth of Axis, encounters are rarely limited to a single species. Undead, strange magical beings and predators wander its passages; this is one of the dangers recorded there.
+The lunatic zombie is one of the undead found in a hall of the Axis labyrinth. A journey here can lead to an encounter with a double or one's own body, suggesting death obeys strange laws in this space. Unlike skeletal lunatics, this corpse retains some flesh and the ability to attack intruders.
 
 TIPS:
 
