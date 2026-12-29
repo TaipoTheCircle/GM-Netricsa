@@ -1,4 +1,4 @@
-NICW
+NICW (APRÈS LA RÉVOLUTION)
 
 
 ARME:   NICW
@@ -8,6 +8,8 @@ CADENCE DE TIR:     ~500 tirs/min (estimée)
 DESCRIPTION:
 
 Un système combinant un fusil automatique et un lance-grenades. Le tir secondaire puise dans une réserve de grenades distincte.
+
+La finition post-révolutionnaire distingue ce modèle de l’ancienne version employée en territoire étranger.
 
 REMARQUES:
 

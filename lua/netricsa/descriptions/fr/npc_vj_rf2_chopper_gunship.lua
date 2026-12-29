@@ -1,10 +1,10 @@
-AÉRONEF DE COMBAT ENNEMI
+HÉLICOPTÈRE DE COMBAT
 
 
-CLASSE:        Aéronef de combat ennemi
+CLASSE:        Hélicoptère de combat
 METABOLISME:  Mécanique
 PERCEPTION:   Unité de combat aérienne
-TAILLE:       11,94 pi de haut, 9,89 × 22,15 pi
+TAILLE:       ~32,1 × 22,0 × 11,8 pi (L × l × H)
 ENDURANCE:    Très élevée (3000 PV)
 HOSTILITE:    Élevée
 ARMES:        Arme montée

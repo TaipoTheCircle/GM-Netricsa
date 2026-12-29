@@ -1132,6 +1132,7 @@ end)
 
     -- Список "особых" NPC, которых нужно сразу показывать
     local SpecialInstantEnemies = {
+["npc_bs_ghoul"] = true, -- Basic Swords Ghoul: discover on spawn using existing dedup path.
 ["monster_tentacle"] = true,
 ["monster_osprey"] = true,
 ["monster_bigmomma_strong"] = true,

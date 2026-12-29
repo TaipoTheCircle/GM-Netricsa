@@ -1,10 +1,10 @@
-ENEMY GUNSHIP
+GUNSHIP
 
 
-CLASS:        Enemy Gunship
+CLASS:        Gunship
 METABOLISM:   Mechanical
 PERCEPTION:   Flying combat unit
-SIZE:         11.94 ft high, 9.89 × 22.15 ft
+SIZE:       ~32.1 × 22.0 × 11.8 ft (L × W × H)
 ENDURANCE:    Very high (3000 HP)
 HOSTILITY:    High
 WEAPONS:      Mounted gun

@@ -26,7 +26,7 @@ if CLIENT then
         btn.Paint = function(self, w, h)
             local style = NetricsaStyle or STYLES.Revolution
             local col = self.HoveredColor or style.color
-            draw.SimpleText(self:GetText(), "NetricsaText", w/2, h/2, col, TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
+            draw.SimpleText(self:GetText(), (NetricsaClassic and NetricsaClassic.Font("text") or "NetricsaText"), w/2, h/2, col, TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
         end
 
         return btn
@@ -61,7 +61,7 @@ function EnhanceButton(btn)
         btn.Paint = function(self, w, h)
             local style = NetricsaStyle or STYLES.Revolution
             local col = self._hovered and Color(255,255,255) or style.color
-            draw.SimpleText(self:GetText(), "NetricsaText", w/2, h/2, col, TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
+            draw.SimpleText(self:GetText(), (NetricsaClassic and NetricsaClassic.Font("text") or "NetricsaText"), w/2, h/2, col, TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
             if oldPaint and oldPaint ~= DButton.Paint then
                 oldPaint(self, w, h)
             end
@@ -78,6 +78,8 @@ end
 
     local function SetAnimatedText(rt, text, step, speed)
         if not IsValid(rt) then return end
+        if NetricsaBFE and NetricsaBFE.AnimateText(rt,text) then return end
+        if NetricsaClassic and NetricsaClassic.AnimateText(rt,text) then return end
         rt:SetText("")
         local c = NetricsaStyle.color or Color(255, 255, 0)
         rt:InsertColorChange(c.r, c.g, c.b, c.a or 255)

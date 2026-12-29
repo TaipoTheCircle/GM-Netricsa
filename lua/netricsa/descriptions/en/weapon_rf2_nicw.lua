@@ -1,4 +1,4 @@
-NICW
+NICW (POST-REVOLUTION)
 
 
 WEAPON:   NICW
@@ -8,6 +8,8 @@ RATE:     ~500 rounds / min (estimated)
 DESCRIPTION:
 
 A combined automatic rifle and grenade launcher system. Alternate fire consumes a separate grenade reserve.
+
+The familiar post-revolution finish distinguishes this issue from the earlier Foreign Lands version.
 
 NOTES:
 

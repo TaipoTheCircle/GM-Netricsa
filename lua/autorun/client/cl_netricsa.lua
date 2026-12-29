@@ -8,6 +8,7 @@ if CLIENT then
     include("cl_netricsa_data.lua")
     
     -- 🔹 ПОТОМ МОДУЛИ С ЗАВИСИМОСТЯМИ
+    include("cl_netricsa_classic.lua")
     include("cl_netricsa_utils.lua")
     include("cl_netricsa_special_anims.lua")
     

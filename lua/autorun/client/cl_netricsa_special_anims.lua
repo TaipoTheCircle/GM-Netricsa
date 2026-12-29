@@ -1,5 +1,19 @@
 -- netricsa_special_anims.lua
 SPECIAL_ANIMATIONS = {
+    -- Basic Swords Ghoul is a stock player model with HL2MP activities, not
+    -- the generic ACT_WALK/ACT_RUN sequence IDs used for ordinary NPCs.
+    ["npc_bs_ghoul"] = {
+        sequence = "walk_all",
+        fallback = "idle_all_scared",
+        allowZero = true
+    },
+    -- Before's blue soldier uses the same native HECU walk1, at sequence 0.
+    -- Its ACT_FLY is a rappelling sequence, not appropriate for this viewer.
+    ["npc_vj_hlrbfr_blue_soldier"] = {
+        sequence = "walk1",
+        fallback = "run",
+        allowZero = true
+    },
     ["npc_vj_ssc_grunt"] = {
         sequence = "Idle_Patrol", 
         fallback = "Idle"          

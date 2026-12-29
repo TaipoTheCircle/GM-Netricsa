@@ -16,6 +16,8 @@ function AddSounds(btn)
     end
 end
     local function SwitchTab(tabName)
+        -- No new controls / card changes after a Classic close request.
+        if IsValid(_G.NetricsaFrame) and (_G.NetricsaFrame._classicClosing or _G.NetricsaFrame._bfeClosing) then return end
         print("[Netricsa] SwitchTab called with:", tabName)
         local contentPanel = NetricsaMain.contentPanel or _G.NetricsaContentPanel
         print("[Netricsa] contentPanel:", contentPanel and "valid" or "nil")
@@ -23,8 +25,11 @@ end
             print("[Netricsa] ERROR: contentPanel is nil!")
             return
         end
+        if NetricsaBFE.IsActive() and _G.NetricsaCurrentTab~=tabName then NetricsaBFE.DismissMenu(_G.NetricsaFrame) end
+        _G.NetricsaCurrentTab = tabName
         print("[Netricsa] Clearing contentPanel")
         contentPanel:Clear()
+        contentPanel._hdList=nil;contentPanel._hdBottom=nil
 
         if tabName == L("tabs","tactical") then
             print("[Netricsa] Creating tactical tab content")
@@ -38,27 +43,33 @@ end
             NetricsaUtils.NoBG(listPanel)
             listPanel:Dock(TOP)
             listPanel:SetTall(200)
+            NetricsaBFE.TopPanel(listPanel)
             local upMat = Material(NetricsaStyle.up or "netricsa/up_bg.png", "noclamp smooth")
             listPanel.Paint = function(self, w, h)
-                surface.SetDrawColor(255, 255, 255, 255)
-                surface.SetMaterial(upMat)
-                surface.DrawTexturedRect(0, 0, w, h)
-                draw.SimpleText(L("ui","welcome"), "NetricsaTitle", 20, 10, style.color, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
+                if not NetricsaBFE.Panel(self,w,h,false) then
+                    surface.SetDrawColor(255, 255, 255, 255)
+                    surface.SetMaterial(upMat)
+                    surface.DrawTexturedRect(0, 0, w, h)
+                end
+                draw.SimpleText(L("ui","welcome"), NetricsaBFE.Font("title"), 20, 10, style.color, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
             end
 
             local scroll = vgui.Create("DScrollPanel", listPanel)
             scroll:Dock(FILL)
+            NetricsaBFE.StyleScroll(scroll)
 
             -- НИЗ: слева картинка bg_netricsa, справа описание
             local bottomPanel = vgui.Create("DPanel", contentPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then contentPanel._hdBottom=bottomPanel end
             NetricsaUtils.NoBG(bottomPanel)
             bottomPanel:Dock(FILL)
             bottomPanel:DockMargin(0, 10, 0, 0)
 
             -- слева bg_netricsa
             local imgPanel = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdVisual=imgPanel end
             imgPanel:Dock(LEFT)
-            imgPanel:SetWide(math.floor(contentPanel:GetWide() * 0.4))
+            imgPanel:SetWide(NetricsaClassic.PanelWidth(contentPanel))
             imgPanel.Paint = function(self, w, h)
                 surface.SetDrawColor(255,255,255,255)
                 surface.SetMaterial(bgMatTac)
@@ -67,20 +78,22 @@ end
 
             -- справа текстовое описание
             local textPanel = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdText=textPanel end
             NetricsaUtils.NoBG(textPanel)
             textPanel:Dock(FILL)
             textPanel:DockMargin(10, 0, 0, 0)
             textPanel.Paint = function(self, w, h)
+                if NetricsaBFE.Panel(self,w,h,false) then return end
                 surface.SetDrawColor(255,255,255,255)
                 surface.SetMaterial(bgMatText)
                 surface.DrawTexturedRect(0, 0, w, h)
             end
 
-            local descBox = vgui.Create("RichText", textPanel)
+            local descBox = NetricsaBFE.CreateDescription(textPanel)
             descBox:Dock(FILL)
             descBox:SetVerticalScrollbarEnabled(true)
             function descBox:PerformLayout()
-                self:SetFontInternal("NetricsaText")
+                self:SetFontInternal(NetricsaBFE.Font("text"))
                 self:SetFGColor(style.color or Color(255,255,0))
             end
             descBox:SetText("Tactical overview will be here...")
@@ -103,8 +116,10 @@ end
             NetricsaUtils.NoBG(mapListPanel)
             mapListPanel:Dock(TOP)
             mapListPanel:SetTall(200)
+            NetricsaBFE.TopPanel(mapListPanel)
             local upMat = Material(NetricsaStyle.up or "netricsa/up_bg.png", "noclamp smooth")
             mapListPanel.Paint = function(self, w, h)
+                if NetricsaBFE.Panel(self,w,h,false) then return end
                 surface.SetDrawColor(255, 255, 255, 255)
                 surface.SetMaterial(upMat)
                 surface.DrawTexturedRect(0, 0, w, h)
@@ -112,19 +127,25 @@ end
 
             local mapScroll = vgui.Create("DScrollPanel", mapListPanel)
             mapScroll:Dock(FILL)
+            NetricsaBFE.StyleScroll(mapScroll)
             mapScroll:DockMargin(8, 8, 8, 8)
 
             -- низ: картинка уровня + описание
             local bottomPanel = vgui.Create("DPanel", contentPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then contentPanel._hdBottom=bottomPanel end
             NetricsaUtils.NoBG(bottomPanel)
             bottomPanel:Dock(FILL)
             bottomPanel:DockMargin(0, 10, 0, 0)
 
             local mapBackground = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdVisual=mapBackground end
             mapBackground:Dock(LEFT)
-            mapBackground:SetWide(math.floor(contentPanel:GetWide() * 0.4))
+            mapBackground:SetWide(NetricsaClassic.PanelWidth(contentPanel))
             mapBackground.Paint = function(self, w, h)
                 local mapToShow = bottomPanel.CurrentMap or game.GetMap()
+                if NetricsaBFE.IsActive() and NetricsaBFEStrategy then
+                    NetricsaBFEStrategy.Paint(self, w, h, mapToShow); return
+                end
                 local levelImagePath = "levels/" .. mapToShow .. ".png"
                 if file.Exists("materials/" .. levelImagePath, "GAME") then
                     surface.SetDrawColor(255,255,255,255)
@@ -133,26 +154,28 @@ end
                 else
                     surface.SetDrawColor(255,0,0,255)
                     surface.DrawRect(0, 0, w, h)
-                    draw.SimpleText("No Level Image","NetricsaText", w/2, h/2,
+                    draw.SimpleText("No Level Image",NetricsaBFE.Font("text"), w/2, h/2,
                         Color(255,255,255), TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
                 end
             end
 
             local textPanel = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdText=textPanel end
             NetricsaUtils.NoBG(textPanel)
             textPanel:Dock(FILL)
             textPanel:DockMargin(10, 0, 0, 0)
             textPanel.Paint = function(self, w, h)
+                if NetricsaBFE.Panel(self,w,h,false) then return end
                 surface.SetDrawColor(255,255,255,255)
                 surface.SetMaterial(bgMatText)
                 surface.DrawTexturedRect(0, 0, w, h)
             end
 
-            local descBox = vgui.Create("RichText", textPanel)
+            local descBox = NetricsaBFE.CreateDescription(textPanel)
             descBox:Dock(FILL)
             descBox:SetVerticalScrollbarEnabled(true)
             function descBox:PerformLayout()
-                self:SetFontInternal("NetricsaText")
+                self:SetFontInternal(NetricsaBFE.Font("text"))
                 self:SetFGColor(style.color or Color(255,255,0))
             end
             descBox:SetText("Выберите карту сверху.")
@@ -160,6 +183,8 @@ end
             -- функция открытия карты
             local function OpenMap(mapName)
                 bottomPanel.CurrentMap = mapName
+    contentPanel.CurrentMap = mapName
+    NetricsaClassic.Record("strategic",mapName)
                 NetricsaData.READ_STATUS.maps[mapName] = true
                 NetricsaData.SaveProgress()
                 local desc = NetricsaData.LoadDescription(mapName) or "No data available."
@@ -173,7 +198,7 @@ end
                 local btn = vgui.Create("DButton", mapScroll)
                 btn:Dock(TOP)
                 btn:DockMargin(5, 2, 5, 2)
-                btn:SetTall(30)
+                btn:SetTall(NetricsaBFE.ListRow())
                 btn:SetText("")
                 btn.Paint = function(self, w, h)
                     local color
@@ -184,9 +209,10 @@ end
                     else
                         color = style.color
                     end
-                    draw.SimpleText(displayName, "NetricsaText", 5, h/2, color,
+                    draw.SimpleText(displayName, NetricsaBFE.Font("text"), 5, h/2, NetricsaBFE.ListColor(color,bottomPanel.CurrentMap==mapName,self:IsHovered()),
                         TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
                 end
+                btn._hdEntryKey=mapName
                 btn.DoClick = function() OpenMap(mapName) end
                 AddSounds(btn)
             end
@@ -200,13 +226,14 @@ end
                 local btn = vgui.Create("DButton", mapScroll)
                 btn:Dock(TOP)
                 btn:DockMargin(5, 2, 5, 2)
-                btn:SetTall(30)
+                btn:SetTall(NetricsaBFE.ListRow())
                 btn:SetText("")
                 local displayName = NetricsaData.GetEnemyDisplayName(currentMap) or currentMap
                 btn.Paint = function(self, w, h)
-                    draw.SimpleText(displayName, "NetricsaText", 5, h/2, style.color,
+                    draw.SimpleText(displayName, NetricsaBFE.Font("text"), 5, h/2, style.color,
                         TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
                 end
+                btn._hdEntryKey=currentMap
                 btn.DoClick = function() OpenMap(currentMap) end
                 AddSounds(btn)
 
@@ -214,7 +241,10 @@ end
             else
                 -- всегда открываем текущую карту
                 local currentMap = game.GetMap()
-                if NetricsaData.SAVED_MAPS[currentMap] then
+                local prior = NetricsaClassic.Take("strategic")
+                if prior and NetricsaData.SAVED_MAPS[prior] then
+                    OpenMap(prior)
+                elseif NetricsaData.SAVED_MAPS[currentMap] then
                     OpenMap(currentMap)
                 else
                     -- если текущей карты нет в списке, открываем первую из списка
@@ -232,8 +262,10 @@ end
             NetricsaUtils.NoBG(enemyListPanel)
             enemyListPanel:Dock(TOP)
             enemyListPanel:SetTall(200)
+            NetricsaBFE.TopPanel(enemyListPanel)
             local upMat = Material(NetricsaStyle.up or "netricsa/up_bg.png", "noclamp smooth")
             enemyListPanel.Paint = function(self, w, h)
+                if NetricsaBFE.Panel(self,w,h,false) then return end
                 surface.SetDrawColor(255, 255, 255, 255)
                 surface.SetMaterial(upMat)
                 surface.DrawTexturedRect(0, 0, w, h)
@@ -241,16 +273,20 @@ end
 
             local enemyScroll = vgui.Create("DScrollPanel", enemyListPanel)
             enemyScroll:Dock(FILL)
+            NetricsaBFE.StyleScroll(enemyScroll)
 
             local bottomPanel = vgui.Create("DPanel", contentPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then contentPanel._hdBottom=bottomPanel end
             NetricsaUtils.NoBG(bottomPanel)
             bottomPanel:Dock(FILL)
             bottomPanel:DockMargin(0, 10, 0, 0)
 
             local modelBackground = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdVisual=modelBackground end
             modelBackground:Dock(LEFT)
-            modelBackground:SetWide(contentPanel:GetWide() * 0.4)
+            modelBackground:SetWide(NetricsaClassic.PanelWidth(contentPanel))
             modelBackground.Paint = function(self, w, h)
+                if NetricsaBFE.Panel(self,w,h,true) then return end
                 surface.SetDrawColor(255, 255, 255, 255)
                 surface.SetMaterial(Material(NetricsaStyle.model, "noclamp smooth"))
                 surface.DrawTexturedRect(0, 0, w, h)
@@ -420,29 +456,34 @@ function modelPanel:Think()
 end
 
             local textPanel = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdText=textPanel end
             NetricsaUtils.NoBG(textPanel)
             textPanel:Dock(FILL)
             textPanel:DockMargin(10, 0, 0, 0)
             textPanel.Paint = function(self, w, h)
+                if NetricsaBFE.Panel(self,w,h,false) then return end
                 surface.SetDrawColor(255,255,255,255)
                 surface.SetMaterial(bgMatText)
                 surface.DrawTexturedRect(0, 0, w, h)
             end
 
-            local descBox = vgui.Create("RichText", textPanel)
+            local descBox = NetricsaBFE.CreateDescription(textPanel)
             descBox:Dock(FILL)
             descBox:SetVerticalScrollbarEnabled(true)
             function descBox:PerformLayout()
-                self:SetFontInternal("NetricsaText")
-                self:SetFGColor(Color(255, 255, 0))
+                self:SetFontInternal(NetricsaBFE.Font("text"))
+                self:SetFGColor(NetricsaBFE.UseMeasuredModel() and NetricsaStyle.color or Color(255, 255, 0))
             end
             descBox:SetText(L("ui","select_enemy"))
 
+NetricsaBFE.InstallModel(modelPanel,"npc")
 local function OpenEnemy(npcClass)
     local aliasKey = NetricsaData.GetNPCAliasKey(npcClass)
     local keyToCheck = aliasKey or npcClass
     
     bottomPanel.CurrentEnemy = keyToCheck
+    contentPanel.CurrentEnemy = keyToCheck
+    NetricsaClassic.Record("enemies",keyToCheck)
     NetricsaData.READ_STATUS.enemies[keyToCheck] = true
     NetricsaData.SaveProgress()
     
@@ -468,10 +509,13 @@ local function OpenEnemy(npcClass)
     modelPanel:SetModel(displayModel)
     local ent = modelPanel:GetEntity()
     if IsValid(ent) then
-        NetricsaUtils.FitModel(ent, modelPanel)
-        if butterflyPreview then
-            modelPanel:SetCamPos(Vector(25, 16, 43))
-            modelPanel:SetLookAt(Vector(0, 0, 1))
+        -- Old generic camera remains unchanged for every other edition.
+        if not NetricsaBFE.UseMeasuredModel() then
+            NetricsaUtils.FitModel(ent, modelPanel)
+            if butterflyPreview then
+                modelPanel:SetCamPos(Vector(25, 16, 43))
+                modelPanel:SetLookAt(Vector(0, 0, 1))
+            end
         end
         ent:SetSkin(entData.skin or 0)
         
@@ -505,12 +549,23 @@ local function OpenEnemy(npcClass)
         -- Анимации
         local specialAnim = SPECIAL_ANIMATIONS[keyToCheck]
         local seq = -1
+        local specialZero = false
         
         if specialAnim then
-            seq = ent:LookupSequence(specialAnim.sequence) or ent:LookupSequence(specialAnim.fallback)
+            if specialAnim.allowZero then
+                -- Scoped opt-in: zero is a valid native sequence index.
+                seq = ent:LookupSequence(specialAnim.sequence)
+                if type(seq) ~= "number" or seq < 0 then
+                    seq = ent:LookupSequence(specialAnim.fallback)
+                end
+                if type(seq) ~= "number" then seq = -1 end
+                specialZero = seq == 0
+            else
+                seq = ent:LookupSequence(specialAnim.sequence) or ent:LookupSequence(specialAnim.fallback)
+            end
         end
         
-        if seq <= 0 then
+        if seq <= 0 and not specialZero then
             seq = ent:SelectWeightedSequence(ACT_FLY) or ent:LookupSequence("fly")
             if seq <= 0 then
                 seq = ent:SelectWeightedSequence(ACT_WALK) or ent:LookupSequence("walk")
@@ -523,7 +578,7 @@ local function OpenEnemy(npcClass)
             end
         end
         
-        if seq > 0 then
+        if seq > 0 or specialZero then
             ent:ResetSequence(seq)
         else
             local ragdollSeq = ent:LookupSequence("ragdoll")
@@ -540,6 +595,7 @@ local function OpenEnemy(npcClass)
         end
     end
     
+    if IsValid(ent) and NetricsaBFE.UseMeasuredModel() then NetricsaBFE.BeginModel(modelPanel,ent,npcClass) end
     local desc = NetricsaData.LoadDescription(keyToCheck) or "No data available."
     NetricsaUtils.SetAnimatedText(descBox, desc, 10, 0.005)
 end
@@ -549,7 +605,7 @@ end
                 local btn = vgui.Create("DButton", enemyScroll)
                 btn:Dock(TOP)
                 btn:DockMargin(5, 2, 5, 2)
-                btn:SetTall(30)
+                btn:SetTall(NetricsaBFE.ListRow())
                 btn:SetText("")
                 btn.Paint = function(self, w, h)
                     local color
@@ -560,14 +616,16 @@ end
                     else
                         color = NetricsaStyle.color
                     end
-                    draw.SimpleText(displayName, "NetricsaText", 5, h/2, color,
+                    draw.SimpleText(displayName, NetricsaBFE.Font("text"), 5, h/2, NetricsaBFE.ListColor(color,bottomPanel.CurrentEnemy==npcClass,self:IsHovered()),
                         TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
                 end
-                btn.DoClick = function() OpenEnemy(npcClass) end
-                AddSounds(btn)
+                btn._bfeEntryKey="npc:"..npcClass
+                 btn.DoClick = function() OpenEnemy(npcClass) end
+                NetricsaBFE.EntryButtonSounds(btn)
             end
 
-            NetricsaData.OpenFirstUnread(L("tabs","enemies"), OpenEnemy)
+            local prior = NetricsaClassic.Take("enemies")
+            if prior and NetricsaData.ENEMIES[prior] then OpenEnemy(prior) else NetricsaData.OpenFirstUnread(L("tabs","enemies"), OpenEnemy) end
 
         elseif tabName == L("tabs","fractions") then
             local bgMatText = Material(NetricsaStyle.text, "noclamp smooth")
@@ -577,8 +635,10 @@ end
             NetricsaUtils.NoBG(fracListPanel)
             fracListPanel:Dock(TOP)
             fracListPanel:SetTall(200)
+            NetricsaBFE.TopPanel(fracListPanel)
             local upMat = Material(NetricsaStyle.up or "netricsa/up_bg.png", "noclamp smooth")
             fracListPanel.Paint = function(self, w, h)
+                if NetricsaBFE.Panel(self,w,h,false) then return end
                 surface.SetDrawColor(255,255,255,255)
                 surface.SetMaterial(upMat)
                 surface.DrawTexturedRect(0, 0, w, h)
@@ -586,52 +646,63 @@ end
 
             local fracScroll = vgui.Create("DScrollPanel", fracListPanel)
             fracScroll:Dock(FILL)
+            NetricsaBFE.StyleScroll(fracScroll)
 
             -- Низ: картинка + описание
             local bottomPanel = vgui.Create("DPanel", contentPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then contentPanel._hdBottom=bottomPanel end
             NetricsaUtils.NoBG(bottomPanel)
             bottomPanel:Dock(FILL)
             bottomPanel:DockMargin(0, 10, 0, 0)
 
             local imgPanel = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdVisual=imgPanel end
             imgPanel:Dock(LEFT)
-            imgPanel:SetWide(contentPanel:GetWide() * 0.4)
+            imgPanel:SetWide(NetricsaClassic.PanelWidth(contentPanel))
             imgPanel.Paint = function(self, w, h)
+                NetricsaBFE.ImageTick(self)
                 local frac = bottomPanel.CurrentFrac
                 if frac then
                     local imgPath = "ssfractions/" .. frac .. ".png"
                     if file.Exists("materials/"..imgPath,"GAME") then
                         surface.SetDrawColor(255,255,255,255)
-                        surface.SetMaterial(Material(imgPath,"noclamp smooth"))
-                        surface.DrawTexturedRect(0,0,w,h)
+                        local mat=Material(imgPath,"noclamp smooth")
+                        if NetricsaHD and NetricsaHD.IsActive() then NetricsaHD.DrawImage(imgPath,mat,w,h)
+                        elseif NetricsaBFE.IsActive() and not mat:IsError() then NetricsaBFE.DrawScanImage(self,imgPath,mat,w,h)
+                        else surface.SetMaterial(mat);surface.DrawTexturedRect(0,0,w,h) end
                     else
-                        draw.SimpleText("No Image", "NetricsaText", w/2, h/2, Color(255,0,0), TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
+                        draw.SimpleText("No Image", NetricsaBFE.Font("text"), w/2, h/2, Color(255,0,0), TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
                     end
                 end
             end
 
             local textPanel = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdText=textPanel end
             NetricsaUtils.NoBG(textPanel)
             textPanel:Dock(FILL)
             textPanel:DockMargin(10,0,0,0)
             textPanel.Paint = function(self, w, h)
+                if NetricsaBFE.Panel(self,w,h,false) then return end
                 surface.SetDrawColor(255,255,255,255)
                 surface.SetMaterial(bgMatText)
                 surface.DrawTexturedRect(0,0,w,h)
             end
 
-            local descBox = vgui.Create("RichText", textPanel)
+            local descBox = NetricsaBFE.CreateDescription(textPanel)
             descBox:Dock(FILL)
             descBox:SetVerticalScrollbarEnabled(true)
             function descBox:PerformLayout()
-                self:SetFontInternal("NetricsaText")
+                self:SetFontInternal(NetricsaBFE.Font("text"))
                 self:SetFGColor(NetricsaStyle.color or Color(255,255,0))
             end
             descBox:SetText(L("ui","no_data"))
 
             -- функция открытия
             local function OpenFraction(name)
+                NetricsaBFE.BeginImage(imgPanel,textPanel)
                 bottomPanel.CurrentFrac = name
+    contentPanel.CurrentFrac = name
+    NetricsaClassic.Record("fractions",name)
                 local desc = NetricsaData.LoadDescription(name) or "No data available."
                 NetricsaUtils.SetAnimatedText(descBox, desc, 10, 0.005) -- быстрее печать
             end
@@ -645,19 +716,21 @@ end
                 local btn = vgui.Create("DButton", fracScroll)
                 btn:Dock(TOP)
                 btn:DockMargin(5,2,5,2)
-                btn:SetTall(30)
+                btn:SetTall(NetricsaBFE.ListRow())
                 btn:SetText("")
                 btn.Paint = function(self,w,h)
-                    draw.SimpleText(displayName or fracName,"NetricsaText",5,h/2,NetricsaStyle.color,TEXT_ALIGN_LEFT,TEXT_ALIGN_CENTER)
+                    draw.SimpleText(displayName or fracName,NetricsaBFE.Font("text"),5,h/2,NetricsaBFE.ListColor(NetricsaStyle.color,bottomPanel.CurrentFrac==fracName,self:IsHovered()),TEXT_ALIGN_LEFT,TEXT_ALIGN_CENTER)
                 end
-                btn.DoClick = function() OpenFraction(fracName) end
-                AddSounds(btn)
+                btn._bfeEntryKey="faction:"..fracName
+                 btn.DoClick = function() OpenFraction(fracName) end
+                NetricsaBFE.EntryButtonSounds(btn)
             end
 
             -- открыть первую фракцию по умолчанию
             if files and #files > 0 then
                 local firstFrac = string.StripExtension(files[1])
-                OpenFraction(firstFrac)
+                local prior=NetricsaClassic.Take("fractions")
+                if prior and table.HasValue(files,prior..".lua") then OpenFraction(prior) else OpenFraction(firstFrac) end
             end
 
 elseif tabName == L("tabs","planets") then
@@ -668,8 +741,10 @@ elseif tabName == L("tabs","planets") then
     NetricsaUtils.NoBG(planetListPanel)
     planetListPanel:Dock(TOP)
     planetListPanel:SetTall(200)
+            NetricsaBFE.TopPanel(planetListPanel)
     local upMat = Material(NetricsaStyle.up or "netricsa/up_bg.png", "noclamp smooth")
     planetListPanel.Paint = function(self, w, h)
+        if NetricsaBFE.Panel(self,w,h,false) then return end
         surface.SetDrawColor(255,255,255,255)
         surface.SetMaterial(upMat)
         surface.DrawTexturedRect(0, 0, w, h)
@@ -677,17 +752,21 @@ elseif tabName == L("tabs","planets") then
 
     local planetScroll = vgui.Create("DScrollPanel", planetListPanel)
     planetScroll:Dock(FILL)
+            NetricsaBFE.StyleScroll(planetScroll)
 
     -- Низ: картинка + описание
     local bottomPanel = vgui.Create("DPanel", contentPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then contentPanel._hdBottom=bottomPanel end
     NetricsaUtils.NoBG(bottomPanel)
     bottomPanel:Dock(FILL)
     bottomPanel:DockMargin(0, 10, 0, 0)
 
     local imgPanel = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdVisual=imgPanel end
     imgPanel:Dock(LEFT)
-    imgPanel:SetWide(contentPanel:GetWide() * 0.4)
+    imgPanel:SetWide(NetricsaClassic.PanelWidth(contentPanel))
     imgPanel.Paint = function(self, w, h)
+        NetricsaBFE.ImageTick(self)
         local planet = bottomPanel.CurrentPlanet
         if planet then
             -- Используем полное имя файла (ss_planet_earth.png)
@@ -700,19 +779,23 @@ elseif tabName == L("tabs","planets") then
                 if mat and not mat:IsError() then
                     surface.SetDrawColor(255,255,255,255)
                     surface.SetMaterial(mat)
-                    surface.DrawTexturedRect(0,0,w,h)
+                    if NetricsaHD and NetricsaHD.IsActive() then
+                        NetricsaHD.DrawImage(imgPath,mat,w,h)
+                    elseif NetricsaBFE.IsActive() then
+                        NetricsaBFE.DrawScanImage(self,imgPath,mat,w,h)
+                    else surface.DrawTexturedRect(0,0,w,h) end
                 else
                     -- Заглушка если материал не создался
                     surface.SetDrawColor(50,50,50,255)
                     surface.DrawRect(0,0,w,h)
-                    draw.SimpleText("Material Error", "NetricsaText", w/2, h/2, 
+                    draw.SimpleText("Material Error", NetricsaBFE.Font("text"), w/2, h/2, 
                         Color(255,0,0), TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
                 end
             else
                 -- Заглушка если нет изображения
                 surface.SetDrawColor(50,50,50,255)
                 surface.DrawRect(0,0,w,h)
-                draw.SimpleText("No Image", "NetricsaText", w/2, h/2, 
+                draw.SimpleText("No Image", NetricsaBFE.Font("text"), w/2, h/2, 
                     Color(255,0,0), TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
             end
         else
@@ -724,20 +807,22 @@ elseif tabName == L("tabs","planets") then
     end
 
     local textPanel = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdText=textPanel end
     NetricsaUtils.NoBG(textPanel)
     textPanel:Dock(FILL)
     textPanel:DockMargin(10,0,0,0)
     textPanel.Paint = function(self, w, h)
+        if NetricsaBFE.Panel(self,w,h,false) then return end
         surface.SetDrawColor(255,255,255,255)
         surface.SetMaterial(bgMatText)
         surface.DrawTexturedRect(0,0,w,h)
     end
 
-    local descBox = vgui.Create("RichText", textPanel)
+    local descBox = NetricsaBFE.CreateDescription(textPanel)
     descBox:Dock(FILL)
     descBox:SetVerticalScrollbarEnabled(true)
     function descBox:PerformLayout()
-        self:SetFontInternal("NetricsaText")
+        self:SetFontInternal(NetricsaBFE.Font("text"))
         self:SetFGColor(NetricsaStyle.color or Color(255,255,0))
     end
     descBox:SetText("") -- Пустой текст при создании
@@ -745,7 +830,10 @@ elseif tabName == L("tabs","planets") then
     -- Функция открытия планеты
     local function OpenPlanet(name)
         print("[Netricsa] Opening planet: " .. name)
+        NetricsaBFE.BeginImage(imgPanel,textPanel)
         bottomPanel.CurrentPlanet = name
+    contentPanel.CurrentPlanet = name
+    NetricsaClassic.Record("planets",name)
         
         -- Отмечаем как прочитанное (опционально)
         if not NetricsaData.READ_STATUS.planets then
@@ -770,10 +858,10 @@ elseif tabName == L("tabs","planets") then
         local btn = vgui.Create("DButton", planetScroll)
         btn:Dock(TOP)
         btn:DockMargin(5,2,5,2)
-        btn:SetTall(30)
+        btn:SetTall(NetricsaBFE.ListRow())
         btn:SetText("")
         btn.Paint = function(self,w,h)
-            draw.SimpleText("No planets data found","NetricsaText",5,h/2,
+            draw.SimpleText("No planets data found",NetricsaBFE.Font("text"),5,h/2,
                 Color(150,150,150), TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
         end
     else
@@ -795,7 +883,7 @@ elseif tabName == L("tabs","planets") then
             local btn = vgui.Create("DButton", planetScroll)
             btn:Dock(TOP)
             btn:DockMargin(5,2,5,2)
-            btn:SetTall(30)
+            btn:SetTall(NetricsaBFE.ListRow())
             btn:SetText("")
             btn.Paint = function(self,w,h)
                 local color
@@ -806,17 +894,19 @@ elseif tabName == L("tabs","planets") then
                 else
                     color = NetricsaStyle.color
                 end
-                draw.SimpleText(displayName,"NetricsaText",5,h/2,color,
+                draw.SimpleText(displayName,NetricsaBFE.Font("text"),5,h/2,NetricsaBFE.ListColor(color,bottomPanel.CurrentPlanet==planetName,self:IsHovered()),
                     TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
             end
-            btn.DoClick = function() OpenPlanet(planetName) end
-            AddSounds(btn)
+            btn._bfeEntryKey="planet:"..planetName
+                 btn.DoClick = function() OpenPlanet(planetName) end
+            NetricsaBFE.EntryButtonSounds(btn)
         end
         
         -- Открываем первую планету НЕМЕДЛЕННО (без timer.Simple)
         if firstPlanet then
             print("[Netricsa] Opening first planet immediately: " .. firstPlanet)
-            OpenPlanet(firstPlanet)
+            local prior=NetricsaClassic.Take("planets")
+            if prior and table.HasValue(files,prior..".lua") then OpenPlanet(prior) else OpenPlanet(firstPlanet) end
         end
     end
 
@@ -827,8 +917,10 @@ elseif tabName == L("tabs","planets") then
             NetricsaUtils.NoBG(weaponListPanel)
             weaponListPanel:Dock(TOP)
             weaponListPanel:SetTall(200)
+            NetricsaBFE.TopPanel(weaponListPanel)
             local upMat = Material(NetricsaStyle.up or "netricsa/up_bg.png", "noclamp smooth")
             weaponListPanel.Paint = function(self, w, h)
+                if NetricsaBFE.Panel(self,w,h,false) then return end
                 surface.SetDrawColor(255, 255, 255, 255)
                 surface.SetMaterial(upMat)
                 surface.DrawTexturedRect(0, 0, w, h)
@@ -836,16 +928,20 @@ elseif tabName == L("tabs","planets") then
 
             local weaponScroll = vgui.Create("DScrollPanel", weaponListPanel)
             weaponScroll:Dock(FILL)
+            NetricsaBFE.StyleScroll(weaponScroll)
 
             local bottomPanel = vgui.Create("DPanel", contentPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then contentPanel._hdBottom=bottomPanel end
             NetricsaUtils.NoBG(bottomPanel)
             bottomPanel:Dock(FILL)
             bottomPanel:DockMargin(0, 10, 0, 0)
 
             local modelBackground = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdVisual=modelBackground end
             modelBackground:Dock(LEFT)
-            modelBackground:SetWide(contentPanel:GetWide() * 0.4)
+            modelBackground:SetWide(NetricsaClassic.PanelWidth(contentPanel))
             modelBackground.Paint = function(self, w, h)
+                if NetricsaBFE.Panel(self,w,h,true) then return end
                 surface.SetDrawColor(255,255,255,255)
                 surface.SetMaterial(Material(NetricsaStyle.model, "noclamp smooth"))
                 surface.DrawTexturedRect(0, 0, w, h)
@@ -996,33 +1092,45 @@ function modelPanel:Think()
     end
 end
             local textPanel = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdText=textPanel end
             NetricsaUtils.NoBG(textPanel)
             textPanel:Dock(FILL)
             textPanel:DockMargin(10, 0, 0, 0)
             textPanel.Paint = function(self, w, h)
+                if NetricsaBFE.Panel(self,w,h,false) then return end
                 surface.SetDrawColor(255,255,255,255)
                 surface.SetMaterial(bgMatText)
                 surface.DrawTexturedRect(0, 0, w, h)
             end
 
-            local descBox = vgui.Create("RichText", textPanel)
+            local descBox = NetricsaBFE.CreateDescription(textPanel)
             descBox:Dock(FILL)
             descBox:SetVerticalScrollbarEnabled(true)
             function descBox:PerformLayout()
-                self:SetFontInternal("NetricsaText")
-                self:SetFGColor(Color(255, 255, 0))
+                self:SetFontInternal(NetricsaBFE.Font("text"))
+                self:SetFGColor(NetricsaBFE.UseMeasuredModel() and NetricsaStyle.color or Color(255, 255, 0))
             end
             descBox:SetText("Выберите оружие сверху.")
 
+            NetricsaBFE.InstallModel(modelPanel,"weapon")
             local function OpenWeapon(class)
                 bottomPanel.CurrentWeapon = class
+    contentPanel.CurrentWeapon = class
+    NetricsaClassic.Record("weapons",class)
                 NetricsaData.READ_STATUS.weapons[class] = true
                 NetricsaData.SaveProgress()
                 local data = NetricsaData.WEAPONS[class]
-                modelPanel:SetModel(data.mdl or "models/weapons/w_pistol.mdl")
+                if NetricsaBFE.IsActive() then
+                    local mdl=NetricsaBFE.WeaponModel(class,data.mdl)
+                    if mdl then modelPanel:SetModel(mdl) else NetricsaBFE.BeginEmpty(modelPanel,class) end
+                else modelPanel:SetModel(data.mdl or "models/weapons/w_pistol.mdl") end
                 local ent = modelPanel:GetEntity()
                 if IsValid(ent) then
-                    NetricsaUtils.FitModel(ent, modelPanel)
+                    if NetricsaBFE.UseMeasuredModel() then
+                        NetricsaBFE.BeginModel(modelPanel,ent,class)
+                    else
+                        NetricsaUtils.FitModel(ent, modelPanel)
+                    end
                 end
                 local desc = NetricsaData.LoadDescription(class) or "No data available."
                 NetricsaUtils.SetAnimatedText(descBox, desc, 10, 0.005) -- быстрее печать
@@ -1033,7 +1141,7 @@ end
                 local btn = vgui.Create("DButton", weaponScroll)
                 btn:Dock(TOP)
                 btn:DockMargin(5, 2, 5, 2)
-                btn:SetTall(30)
+                btn:SetTall(NetricsaBFE.ListRow())
                 btn:SetText("")
                 btn.Paint = function(self, w, h)
                     local color
@@ -1044,13 +1152,15 @@ end
                     else
                         color = NetricsaStyle.color
                     end
-                    draw.SimpleText(displayName, "NetricsaText", 5, h/2, color, TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
+                    draw.SimpleText(displayName, NetricsaBFE.Font("text"), 5, h/2, NetricsaBFE.ListColor(color,bottomPanel.CurrentWeapon==class,self:IsHovered()), TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
                 end
-                btn.DoClick = function() OpenWeapon(class) end
-                AddSounds(btn)
+                btn._bfeEntryKey="weapon:"..class
+                 btn.DoClick = function() OpenWeapon(class) end
+                NetricsaBFE.EntryButtonSounds(btn)
             end
 
-            NetricsaData.OpenFirstUnread(L("tabs","weapons"), OpenWeapon)
+            local prior = NetricsaClassic.Take("weapons")
+            if prior and NetricsaData.WEAPONS[prior] then OpenWeapon(prior) else NetricsaData.OpenFirstUnread(L("tabs","weapons"), OpenWeapon) end
 
         elseif tabName == L("tabs","statistics") then
             local style = NetricsaStyle or STYLES.Revolution
@@ -1061,29 +1171,38 @@ end
             NetricsaUtils.NoBG(headerPanel)
             headerPanel:Dock(TOP)
             headerPanel:SetTall(200)
+            NetricsaBFE.TopPanel(headerPanel)
             local upMat = Material(NetricsaStyle.up or "netricsa/up_bg.png", "noclamp smooth")
             headerPanel.Paint = function(self, w, h)
-                surface.SetDrawColor(255,255,255,255)
-                surface.SetMaterial(upMat)
-                surface.DrawTexturedRect(0, 0, w, h)
+                if not NetricsaBFE.Panel(self,w,h,false) then
+                    surface.SetDrawColor(255,255,255,255)
+                    surface.SetMaterial(upMat)
+                    surface.DrawTexturedRect(0, 0, w, h)
+                end
 
                 local mapName = game.GetMap()
-                local desc = NetricsaData.LoadDescription(mapName)
-                local firstLine = desc and string.match(desc, "([^\n\r]+)") or mapName
-                draw.SimpleText(firstLine, "NetricsaTitle", 20, 10, style.color,
+                if self._netricsaMap~=mapName then
+                    self._netricsaMap=mapName
+                    local desc=NetricsaData.LoadDescription(mapName)
+                    self._netricsaTitle=desc and string.match(desc,"([^\n\r]+)") or mapName
+                end
+                local firstLine=self._netricsaTitle or mapName
+                draw.SimpleText(firstLine, NetricsaBFE.Font("title"), 20, 10, style.color,
                     TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
             end
 
             -- НИЗ: слева картинка уровня, справа статистика
             local bottomPanel = vgui.Create("DPanel", contentPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then contentPanel._hdBottom=bottomPanel end
             NetricsaUtils.NoBG(bottomPanel)
             bottomPanel:Dock(FILL)
             bottomPanel:DockMargin(0, 10, 0, 0)
 
             -- слева картинка карты
             local mapImagePanel = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdVisual=mapImagePanel end
             mapImagePanel:Dock(LEFT)
-            mapImagePanel:SetWide(math.floor(contentPanel:GetWide() * 0.4))
+            mapImagePanel:SetWide(NetricsaClassic.PanelWidth(contentPanel))
             mapImagePanel.Paint = function(self, w, h)
                 local mapToShow = game.GetMap()
                 local levelImagePath = "levels/" .. mapToShow .. ".png"
@@ -1094,13 +1213,14 @@ end
                 else
                     surface.SetDrawColor(100,100,100,255)
                     surface.DrawRect(0, 0, w, h)
-                    draw.SimpleText("No Level Image","NetricsaText", w/2, h/2,
+                    draw.SimpleText("No Level Image",NetricsaBFE.Font("text"), w/2, h/2,
                         Color(255,255,255), TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
                 end
             end
 
             -- справа текст статистики (СДЕЛАЕМ ЕГО ОБНОВЛЯЕМЫМ)
             local statsPanel = vgui.Create("DPanel", bottomPanel)
+            if NetricsaHD and NetricsaHD.IsActive() then bottomPanel._hdText=statsPanel end
             NetricsaUtils.NoBG(statsPanel)
             statsPanel:Dock(FILL)
             statsPanel:DockMargin(10, 0, 0, 0)
@@ -1119,9 +1239,11 @@ end
 -- Обновляем функцию отрисовки статистики:
 
 statsPanel.Paint = function(self, w, h)
-    surface.SetDrawColor(255,255,255,255)
-    surface.SetMaterial(bgMatText)
-    surface.DrawTexturedRect(0, 0, w, h)
+    if not NetricsaBFE.Panel(self,w,h,false) then
+        surface.SetDrawColor(255,255,255,255)
+        surface.SetMaterial(bgMatText)
+        surface.DrawTexturedRect(0, 0, w, h)
+    end
 
     -- СТАТИСТИКА
     local killedEnemies = stats_kills or 0
@@ -1145,11 +1267,11 @@ statsPanel.Paint = function(self, w, h)
     local timeText = L("ui","game_time") .. ": " .. playTime
 
     -- рисуем текст
-    draw.SimpleText(L("ui","total"), "NetricsaTitle", 20, 20, style.color, TEXT_ALIGN_LEFT)
-    draw.SimpleText(scoreText, "NetricsaText", 20, 60, style.color, TEXT_ALIGN_LEFT) -- ПЕРВЫЙ
-    draw.SimpleText(killsText, "NetricsaText", 20, 90, style.color, TEXT_ALIGN_LEFT)
-    draw.SimpleText(secretsText, "NetricsaText", 20, 120, style.color, TEXT_ALIGN_LEFT)
-    draw.SimpleText(timeText, "NetricsaText", 20, 150, style.color, TEXT_ALIGN_LEFT)
+    draw.SimpleText(L("ui","total"), NetricsaBFE.Font("title"), 20, 20, style.color, TEXT_ALIGN_LEFT)
+    draw.SimpleText(scoreText, NetricsaBFE.Font("text"), 20, 60, style.color, TEXT_ALIGN_LEFT) -- ПЕРВЫЙ
+    draw.SimpleText(killsText, NetricsaBFE.Font("text"), 20, 90, style.color, TEXT_ALIGN_LEFT)
+    draw.SimpleText(secretsText, NetricsaBFE.Font("text"), 20, 120, style.color, TEXT_ALIGN_LEFT)
+    draw.SimpleText(timeText, NetricsaBFE.Font("text"), 20, 150, style.color, TEXT_ALIGN_LEFT)
 end
             
             -- 🔹 ПРИ СОЗДАНИИ ВКЛАДКИ СРАЗУ ЗАПРАШИВАЕМ АКТУАЛЬНУЮ СТАТИСТИКУ
@@ -1160,6 +1282,7 @@ end
                 end
             end)
         end
+        NetricsaBFE.LayoutTab(contentPanel,tabName)
     end
 
     -- Expose function

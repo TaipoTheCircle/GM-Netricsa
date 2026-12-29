@@ -3,76 +3,95 @@ if CLIENT then
 NetricsaCursorMaterial = nil
 NetricsaCursorSize = 32
 
--- 🔹 Функция загрузки курсора
-local function LoadNetricsaCursor()
-    if not NetricsaStyle or not NetricsaStyle.cursor then 
-        NetricsaCursorMaterial = nil
-        print("[Netricsa] No cursor defined in current style")
-        return
+-- Own the cursor only over the visible NETRICSA frame and its children.
+-- Other popups, game menus, console and other addons keep their own cursors.
+hook.Remove("DrawOverlay", "Netricsa_CustomCursor")
+hook.Remove("DrawOverlay", "Netricsa_DebugOverlay")
+hook.Remove("InitPostEntity", "Netricsa_InitCursor")
+local previous, previousCursor, lastPath
+local function materialForStyle()
+    local path = NetricsaStyle and NetricsaStyle.cursor
+    if NetricsaClassic and NetricsaClassic.IsActive() then path = NetricsaClassic.Cursor() end
+    if path ~= lastPath then
+        lastPath = path
+        NetricsaCursorMaterial = path and Material(path, "noclamp smooth") or nil
     end
-    
-    print("[Netricsa] Loading cursor: " .. NetricsaStyle.cursor)
-    NetricsaCursorMaterial = Material(NetricsaStyle.cursor, "noclamp smooth")
-    
-    if not NetricsaCursorMaterial or NetricsaCursorMaterial:IsError() then
-        print("[Netricsa] FAILED to load cursor: " .. NetricsaStyle.cursor)
-        NetricsaCursorMaterial = nil
-    else
-        print("[Netricsa] Cursor loaded successfully: " .. 
-              NetricsaStyle.cursor .. " (" .. 
-              (NetricsaCursorMaterial:Width() or 0) .. "x" .. 
-              (NetricsaCursorMaterial:Height() or 0) .. ")")
+    return NetricsaCursorMaterial and not NetricsaCursorMaterial:IsError()
+end
+local function nativeCursor(p)
+    if p.GetCursor then
+        local c = p:GetCursor()
+        if type(c) == "string" and c ~= "" then return c end
+    end
+    if p.isDragging ~= nil then return p.isDragging and "sizeall" or "arrow" end
+    local name = p:GetName()
+    if name == "DTextEntry" then return "beam" end
+    if name == "DButton" then return "hand" end
+    return "arrow"
+end
+local function restore()
+    if IsValid(previous) then
+        -- A model preview may have changed its native cursor during drag.
+        local c = nativeCursor(previous)
+        if previous.isDragging ~= nil then
+            c = previous.isDragging and "sizeall" or "arrow"
+        elseif not previous.GetCursor or c == "blank" then
+            c = previousCursor or "arrow"
+        end
+        previous:SetCursor(c)
+    end
+    previous, previousCursor = nil, nil
+end
+local function ownedPanel()
+    -- BFE uses the operating-system cursor; prepare() restores any previous
+    -- Classic cursor ownership immediately on a hot style switch.
+    if (NetricsaBFE and NetricsaBFE.IsActive()) or (NetricsaHD and NetricsaHD.IsActive()) then return end
+    if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
+    if not IsValid(NetricsaFrame) or not NetricsaFrame:IsVisible() then return end
+    if gui.IsGameUIVisible() or gui.IsConsoleVisible() or not materialForStyle() then return end
+    local hovered = vgui.GetHoveredPanel()
+    if not IsValid(hovered) or (not vgui.CursorVisible() and hovered ~= previous) then return end
+    if hovered:GetName() == "DTextEntry" then return end
+    local p = hovered
+    for i=1,64 do
+        if not IsValid(p) or not p:IsVisible() then return end
+        if p == NetricsaFrame then return hovered end
+        p = p:GetParent()
     end
 end
-
--- 🔹 Рисуем кастомный курсор поверх VGUI
-hook.Add("DrawOverlay", "Netricsa_CustomCursor", function()
-    if not IsValid(NetricsaFrame) or not NetricsaFrame:IsVisible() then return end
-    if not NetricsaCursorMaterial then return end
-    if NetricsaCursorMaterial:IsError() then return end
-    
-    local x, y = input.GetCursorPos()
+local function prepare()
+    local panel = ownedPanel()
+    if panel ~= previous then
+        restore()
+        if IsValid(panel) then
+            previous, previousCursor = panel, nativeCursor(panel)
+        end
+    end
+    if not IsValid(previous) then return false end
+    local c = nativeCursor(previous)
+    if previous.GetCursor and c ~= "blank" then previousCursor = c end
+    previous:SetCursor("blank")
+    return true
+end
+hook.Add("Think", "Netricsa_CustomCursor", function() prepare() end)
+hook.Add("PostRenderVGUI", "Netricsa_CustomCursor", function()
+    if not prepare() then return end
+    local x,y = input.GetCursorPos()
+    if x < 0 or y < 0 or x >= ScrW() or y >= ScrH() then return end
     local size = NetricsaCursorSize
-    local half = size / 2
-    
     surface.SetMaterial(NetricsaCursorMaterial)
-    surface.SetDrawColor(255, 255, 255, 255)
-    surface.DrawTexturedRect(x - half, y - half, size, size)
-end)
-
--- Загружаем при старте
-hook.Add("InitPostEntity", "Netricsa_InitCursor", function()
-    timer.Simple(2, function()
-        LoadNetricsaCursor()
-    end)
-end)
-
--- Перезагружаем при смене стиля
-local originalSetNetricsaStyle = SetNetricsaStyle
-function SetNetricsaStyle(name)
-    originalSetNetricsaStyle(name)
-    
-    timer.Simple(0.1, function()
-        LoadNetricsaCursor()
-    end)
-end
-
--- Отладка: рисуем большой красный квадрат, чтобы проверить, работает ли DrawOverlay
-hook.Add("DrawOverlay", "Netricsa_DebugOverlay", function()
-    if not IsValid(NetricsaFrame) or not NetricsaFrame:IsVisible() then return end
-    
-    -- Красный квадрат в левом верхнем углу - если видите его, значит DrawOverlay работает
-    surface.SetDrawColor(255, 0, 0, 255)
-    surface.DrawRect(10, 10, 50, 50)
-    
-    -- Информация о курсоре
-    if NetricsaCursorMaterial then
-        draw.SimpleText("Cursor LOADED", "NetricsaText", 70, 20, Color(0, 255, 0))
-        draw.SimpleText("Size: " .. NetricsaCursorSize, "NetricsaText", 70, 45, Color(0, 255, 0))
+    surface.SetDrawColor(255,255,255,255)
+    if NetricsaClassic and NetricsaClassic.IsActive() then
+        -- Original pointer atlas uses the TIP, not its center, as the hotspot.
+        surface.DrawTexturedRect(x,y,size,size)
     else
-        draw.SimpleText("Cursor NOT LOADED", "NetricsaText", 70, 20, Color(255, 0, 0))
+        surface.DrawTexturedRect(x-size/2,y-size/2,size,size)
     end
 end)
+hook.Add("OnNetricsaClosed", "Netricsa_CursorRestore", restore)
+hook.Add("InitPostEntity", "Netricsa_CursorRestore", restore)
+hook.Add("PostCleanupMap", "Netricsa_CursorRestore", restore)
+hook.Add("ShutDown", "Netricsa_CursorRestore", restore)
 
 if not NetricsaMain then
     NetricsaMain = {}

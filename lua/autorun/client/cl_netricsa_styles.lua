@@ -348,6 +348,16 @@ STYLES = {
      },
 }
 
+-- HD remasters are separate selectable presentations. Inherit non-interface
+-- assets (score/mail/background icons) so the user's existing HUD is preserved.
+local function HDStyle(base,c)
+    local out={};for k,v in pairs(base)do out[k]=v end
+    out.color=c;return out
+end
+STYLES["TFE-HD"]=HDStyle(STYLES.TFE,Color(92,235,77))
+STYLES["TSE-HD"]=HDStyle(STYLES.TSE,Color(145,188,207))
+STYLES["NE-HD"].color=Color(207,133,187)
+
 local STYLE_FILE = "netricsa_style.txt"
 
 local function SaveNetricsaStyle(name)

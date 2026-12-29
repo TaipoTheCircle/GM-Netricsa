@@ -43,11 +43,47 @@ if CLIENT then
     end
 
     -- 🔹 Отслеживание кастомной клавиши открытия
+    -- Edge-trigger Classic toggle, including when its popup owns the cursor. Track release
+    -- while closing so holding N cannot immediately reopen after the animation.
+    local classicKeyDown=false
+    local middleDown=false
+    local middleEnabled=CreateClientConVar("netricsa_middle_mouse","1",true,false,"Optional middle mouse button opens/closes NETRICSA alongside the configured keyboard key")
     hook.Add("Think", "Netricsa_CustomOpenKey", function()
-        if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
-        if vgui.CursorVisible() then return end
         local key = StringToKey(GetConVar(cvar_name):GetString())
-        if input.IsKeyDown(key) then
+        local down = input.IsKeyDown(key)
+        local pressed = down and not classicKeyDown
+        classicKeyDown=down
+        -- MOUSE_MIDDLE press is not a wheel scroll; track its release even while disabled.
+        local rawMiddle=input.IsMouseDown and input.IsMouseDown(MOUSE_MIDDLE) or false
+        local middlePressed=middleEnabled:GetBool() and rawMiddle and not middleDown
+        middleDown=rawMiddle
+        pressed=pressed or middlePressed
+        if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
+        local frame=_G.NetricsaFrame
+        local classic=(NetricsaClassic and NetricsaClassic.IsActive()) or (NetricsaBFE and NetricsaBFE.IsActive()) or (IsValid(frame) and (frame._classicNativeClose~=nil or frame._bfeNativeClose~=nil))
+        if classic or middlePressed then
+            if IsValid(frame) and (frame._classicClosing or frame._bfeClosing) then return end
+            if not pressed then return end
+            if gui.IsGameUIVisible() or gui.IsConsoleVisible() then return end
+            if IsValid(frame) and frame:IsVisible() and (frame._classicNativeClose or frame._bfeNativeClose or middlePressed) then
+                local focus=vgui.GetKeyboardFocus()
+                if IsValid(focus) and focus:GetName()=="DTextEntry" then return end
+                Netricsa_LastPress=CurTime()
+                -- Classic/BFE fire their close event when the animation finishes.
+                if middlePressed and not frame._classicNativeClose and not frame._bfeNativeClose then hook.Run("OnNetricsaClosed") end
+                frame:Close()
+                return
+            end
+            if vgui.CursorVisible() then return end
+            if not Netricsa_LastPress or CurTime()-Netricsa_LastPress>.5 then
+                Netricsa_LastPress=CurTime()
+                if OpenNetricsa then OpenNetricsa() end
+            end
+            return
+        end
+        -- Non-Classic behavior remains unchanged.
+        if vgui.CursorVisible() then return end
+        if down then
             if not Netricsa_LastPress or CurTime() - Netricsa_LastPress > 0.5 then
                 Netricsa_LastPress = CurTime()
                 if OpenNetricsa then
@@ -72,6 +108,23 @@ if CLIENT then
                 -- 🔹 Чекбокс для авто-вращения
                 panel:Help(L("ui", "auto_rotate_help"))
                 panel:CheckBox(L("ui", "auto_rotate_label"), "netricsa_auto_rotate")
+                local classicLabels = ({
+                    ru={"Оригинальный интерфейс Classic","Анимации Classic","Тени моделей Classic","После смены классического интерфейса откройте ИНЕРТАН заново."},
+                    en={"Original Classic interface","Classic animations","Classic model shadows","Reopen NETRICSA after changing the Classic interface."},
+                    fr={"Interface Classic originale","Animations Classic","Ombres des modèles Classic","Rouvrez NETRICSA après le changement d'interface."},
+                    de={"Originale Classic-Oberfläche","Classic-Animationen","Classic-Modellschatten","NETRICSA nach dem Wechsel erneut öffnen."}
+                })[CurrentLang or "en"]
+                classicLabels=classicLabels or {"Original Classic interface","Classic animations","Classic model shadows","Reopen NETRICSA after changing the Classic interface."}
+                panel:CheckBox(classicLabels[1],"netricsa_classic_native")
+                panel:CheckBox(classicLabels[2],"netricsa_classic_animations")
+                panel:CheckBox(classicLabels[3],"netricsa_classic_shadows")
+                panel:Help(classicLabels[4])
+                local bfeLabels=({ru={"Оригинальный интерфейс BFE","Автовращение моделей BFE"},en={"Original BFE interface","BFE preview auto-rotation"},fr={"Interface BFE originale","Rotation automatique BFE"},de={"Originale BFE-Oberfläche","Automatische BFE-Drehung"}})[CurrentLang or "en"]
+                panel:CheckBox(CurrentLang=="ru" and "Средняя кнопка мыши открывает и закрывает ИНЕРТАН" or "Middle mouse opens/closes NETRICSA","netricsa_middle_mouse")
+                panel:CheckBox((bfeLabels or {"Original BFE interface"})[1],"netricsa_bfe_native")
+                panel:CheckBox((bfeLabels or {"","BFE preview auto-rotation"})[2],"netricsa_bfe_rotate")
+                panel:CheckBox(CurrentLang=="ru" and "Локальная музыка BFE" or "Local BFE ambience","netricsa_bfe_local_ambient")
+
 
                 -- 🔹 Чекбокс для звука "Анализ из Серьёзного Кирилла"
                 panel:Help("Включить звук 'Анализ' из Серьёзного Кирилла\nвместо стандартного звука при обнаружении новых врагов/оружия.")
