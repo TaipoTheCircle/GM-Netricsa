@@ -1,4 +1,4 @@
-BARNACLE
+BARNACLE DE XEN
 
 
 CLASSE:        Barnacle

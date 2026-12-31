@@ -1,4 +1,4 @@
-KAMIKAZE REPOSÉ
+KAMIKAZE REPOSÉ DE SIRIUS
 
 
 CLASSE:      Kamikaze décapité

@@ -1,4 +1,4 @@
-FÉMIKAZÉ
+FÉMIKAZÉ DE SIRIUS
 
 
 CLASSE:      Fémikaze décapité

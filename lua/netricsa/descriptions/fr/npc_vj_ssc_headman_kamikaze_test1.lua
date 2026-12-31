@@ -1,4 +1,4 @@
-KAMIKAZE, ESSAI 1
+KAMIKAZE, ESSAI 1 DE SIRIUS
 
 
 CLASSE:      Kamikaze décapité, épreuve 1

@@ -1,4 +1,4 @@
-COMMANDEMENT
+COMMANDEMENT DE SIRIUS
 
 
 CLASSE:      Commando décapité

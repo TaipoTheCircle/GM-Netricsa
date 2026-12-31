@@ -1,4 +1,4 @@
-PLASMA GRENADE
+PLASMA GRENADE DE SHAIJU GANDHI
 
 
 ARME:      Grenade du plasma

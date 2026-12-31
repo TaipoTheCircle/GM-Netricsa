@@ -1,4 +1,4 @@
-KAMIKAZE ARABE
+KAMIKAZE ARABE DE SIRIUS
 
 
 CLASSE:      Kamikaze décapité, arabe

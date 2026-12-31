@@ -1,8 +1,9 @@
 if not CLIENT then return end
 NetricsaClassic = NetricsaClassic or {}
 local C = NetricsaClassic
-local ids = {Revolution=true,TFE=true,TSE=true,Red=true,Orange=true,Yellow=true}
-local enabled = CreateClientConVar("netricsa_classic_native", "1", true, false, "Use original Classic presentation")
+local ids = {Revolution=true,TFE=true,TSE=true,Red=true,Orange=true,Yellow=true,WX2=true}
+local enabled = CreateClientConVar("netricsa_classic_native", "1", true, false, "Use original interfaces where available")
+function NetricsaOriginalInterfaceEnabled() return enabled:GetBool() end
 local animated = CreateClientConVar("netricsa_classic_animations", "1", true, false, "Animate Classic NETRICSA")
 local shadows = CreateClientConVar("netricsa_classic_shadows", "1", true, false, "Render Classic model shadows")
 local cache = {}
@@ -107,28 +108,50 @@ local function tiled(material,w,h,r,g,b,a,scale,dx,dy)
 end
 function C.Clouds(w,h,frame)
     local col = color()
-    surface.SetDrawColor(5,6,8,255)
+    local rev=C.StyleID()=="Revolution"
+    if rev then surface.SetDrawColor(5,5,5,255)else surface.SetDrawColor(5,6,8,255)end
     surface.DrawRect(0,0,w,h)
     local t = RealTime()
     local sc = math.max(.4,ScrW()/640)
     local tex = mat("netricsa/classic/clouds")
     local tint = frame and .26 or .19
-    tiled(tex,w,h,col.r*tint,col.g*tint,col.b*tint,128,1.3*sc,math.sin(t*.75)*50,math.sin(t*.9)*40)
-    tiled(tex,w,h,col.r*tint,col.g*tint,col.b*tint,105,.8*sc,math.sin(t*.95)*50,math.sin(t*.8)*40)
+    -- Revolution reference: dark neutral haze (sampled median 6,7,7), not amber.
+    local rr,gg,bb=col.r*tint,col.g*tint,col.b*tint
+    if rev then rr,gg,bb=12,12,14 end
+    tiled(tex,w,h,rr,gg,bb,128,1.3*sc,math.sin(t*.75)*50,math.sin(t*.9)*40)
+    tiled(tex,w,h,rr,gg,bb,105,.8*sc,math.sin(t*.95)*50,math.sin(t*.8)*40)
 end
-function C.Box(w,h,isModel)
+function C.DrawBoxBorder(w,h)
+    local c = color()
+    surface.SetDrawColor(c.r*.65,c.g*.65,c.b*.65,150)
+    surface.DrawOutlinedRect(0,0,w,h,1)
+end
+function C.Box(w,h,isModel,skipBorder)
     C.Clouds(w,h,false)
     local c = color()
     if not isModel then
         tiled(mat("netricsa/classic/grid"),w,h,c.r*.35,c.g*.35,c.b*.35,100,math.max(1,C.Scale()*2),0,0)
     end
-    surface.SetDrawColor(c.r*.65,c.g*.65,c.b*.65,150)
-    surface.DrawOutlinedRect(0,0,w,h,1)
+    if not skipBorder then C.DrawBoxBorder(w,h) end
 end
 function C.Panel(p,w,h,isModel)
     if not C.IsActive() then return false end
-    C.Box(w,h,isModel)
+    -- A DModelPanel fills its background and renders 3D floor/model afterward.
+    -- Its parent paints the exact same frame only after every child has drawn.
+    C.Box(w,h,isModel,isModel and p._classicViewportBorder==true)
     return true
+end
+local function installViewportBorder(panel)
+    local background=panel.GetParent and panel:GetParent()
+    if not IsValid(background) or background._classicViewportBorder then return end
+    background._classicViewportBorder=true
+    local oldPaintOver=background.PaintOver
+    background.PaintOver=function(self,w,h)
+        if oldPaintOver then oldPaintOver(self,w,h) end
+        -- Parent PaintOver follows DModelPanel.Paint and PaintOver, including
+        -- HD fog, and runs in ordinary 2D VGUI coordinates after the 3D clip.
+        if C.IsActive() then C.DrawBoxBorder(w,h) end
+    end
 end
 function C.Cursor()
     return C.StyleID()=="Revolution" and "netricsa/classic/pointer_revolution" or "netricsa/classic/pointer_tse"
@@ -449,7 +472,9 @@ function C.CreateDescription(parent)
         local title,body=s:match("^([^\r\n]*)[\r\n]+(.*)$")
         self._title=title or s
         self._titleChars=chars(self._title)
-        self._body=body or ""
+        -- One visible blank line under the separate title, as in Classic.
+        -- _full remains untouched for copying; preserve every internal paragraph.
+        self._body=(body and body:match("%S"))and ("\n"..body:gsub("^[\r\n]+",""))or ""
         self._start,self._revealEnabled=0,false
         cachedWidth=nil
         scroll:GetVBar():SetScroll(0)
@@ -537,6 +562,7 @@ local floorPath="models/netricsa/classic/floor.mdl"
 -- Use in the same cam.Start3D as DModelPanel and after the opaque base at -.3.
 local originalFloorMesh
 local originalFloorMaterial
+local revolutionFloorMesh,revolutionFloorMaterial
 -- Source blends the translucent floor in linear light (alpha 50/255 was
 -- displayed as 122/255 rather than 50/255). Use the same native texture
 -- geometry with a display-calibrated alpha mip chain, preserving theme hue.
@@ -552,31 +578,47 @@ local function drawOriginalFloor(col)
             ["$translucent"]="1",["$vertexcolor"]="1",["$vertexalpha"]="1",["$nocull"]="1"
         })
     end
-    if not originalFloorMesh then
+    local rev=C.StyleID()=="Revolution"
+    if rev and not revolutionFloorMaterial then
+        revolutionFloorMaterial=CreateMaterial("netricsa_revolution_floor_reference_v1","UnlitGeneric",{
+            ["$basetexture"]="models/netricsa/classic/revolution_floor_reference",
+            ["$vertexcolor"]="1",["$nocull"]="1"
+        })
+    end
+    local floorMaterial=rev and revolutionFloorMaterial or originalFloorMaterial
+    local floorMesh=originalFloorMesh
+    if rev then floorMesh=revolutionFloorMesh end
+    if not floorMesh then
         local d=1968.5039370079
         local vertices={
             {Vector(d,-d,0.12),25,25}, {Vector(d,d,0.12),25,-25},
             {Vector(-d,d,0.12),-25,-25}, {Vector(-d,-d,0.12),-25,25}
         }
         local corners={1,2,3,1,3,4}
-        originalFloorMesh=Mesh(originalFloorMaterial)
-        mesh.Begin(originalFloorMesh,MATERIAL_TRIANGLES,2)
+        floorMesh=Mesh(floorMaterial)
+        mesh.Begin(floorMesh,MATERIAL_TRIANGLES,2)
         for _,i in ipairs(corners) do
             local v=vertices[i]
             mesh.Position(v[1]); mesh.Normal(Vector(0,0,1)); mesh.TexCoord(0,v[2],v[3])
             mesh.Color(255,255,255,255); mesh.AdvanceVertex()
         end
         mesh.End()
+        if rev then revolutionFloorMesh=floorMesh else originalFloorMesh=floorMesh end
     end
     -- Don't let global model-colour state or light suppression modify the mesh tint.
     render.SetColorModulation(1,1,1); render.SetBlend(1)
-    originalFloorMaterial:SetVector("$color",Vector(floorChannel(col.r),floorChannel(col.g),floorChannel(col.b)))
-    render.SetMaterial(originalFloorMaterial)
-    originalFloorMesh:Draw()
+    if rev then
+        floorMaterial:SetVector("$color",Vector(1,1,1))
+    else
+        floorMaterial:SetVector("$color",Vector(floorChannel(col.r),floorChannel(col.g),floorChannel(col.b)))
+    end
+    render.SetMaterial(floorMaterial)
+    floorMesh:Draw()
 end
 -- drawOriginalFloor(col)
 
 local shadowMaterial
+local drawWeaponShadow,destroyWeaponShadow
 local function projected(p)
     return Vector(p.x-.82*p.z,p.y+.54*p.z,.001*p.z)
 end
@@ -645,6 +687,16 @@ function C.AdvancePreview(panel,ent,now)
 end
 function C.InstallModel(panel,kind)
     if not C.IsActive() then return end
+    installViewportBorder(panel)
+    -- Classic static NPC preview: keep a three-quarter view toward the +X
+    -- camera, with the nose on the same screen side. The ordinary layout
+    -- handler still owns drag/return and auto-rotate behavior.
+    if kind=="npc" and not (NetricsaHD and NetricsaHD.IsActive()) then
+        panel.baseAngle=Angle(0,25,0)
+        if not panel.isDragging and not panel.userAngle then
+            panel.currentAngle=panel.baseAngle;panel.targetAngle=panel.baseAngle
+        end
+    end
     panel._classicKind=kind
     panel.FarZ=7000
     panel:SetAmbientLight(Color(60,60,60))
@@ -653,6 +705,7 @@ function C.InstallModel(panel,kind)
     local oldRemove=panel.OnRemove
     panel.OnRemove=function(self)
         if IsValid(self._classicFloor) then self._classicFloor:Remove() end
+        if destroyWeaponShadow then destroyWeaponShadow(self) end
         if oldRemove then oldRemove(self) end
     end
     local oldLayout=panel.LayoutEntity
@@ -689,7 +742,14 @@ function C.InstallModel(panel,kind)
         end
         render.SetColorModulation(1,1,1)
         if animated:GetBool() and RealTime()<startAt(self) then return false end
-        if shadows:GetBool() and not C.shadowError then 
+        if shadows:GetBool() and self._classicKind=="weapon" then
+            -- Item errors are scoped to this card, never disable NPC shadows.
+            local shadowOK,shadowErr=pcall(drawWeaponShadow,self,ent)
+            if not shadowOK and not self._classicItemShadowError then
+                self._classicItemShadowError=true
+                print("[NETRICSA Classic] Item shadow:",shadowErr)
+            end
+        elseif shadows:GetBool() and not C.shadowError then 
             local shadowOK,shadowErr=pcall(drawShadow,ent)
             if not shadowOK then
                 -- Defensive cleanup of render state; no effect on other panels or world.
@@ -737,6 +797,242 @@ local function bodyMask(ent)
     end
     return mask
 end
+-- Only weapon/item previews use this projection. NPCs retain their original
+-- studio shadow path. BoneBindPose.matrix is Source's inverse bind transform.
+do
+    local shadowMat,projection
+    local up=Vector(0,0,1)
+    local black=Color(0,0,0,255)
+    local function init()
+        if not shadowMat then
+            shadowMat=CreateMaterial("netricsa_classic_item_shadow_world_v1","UnlitGeneric",{
+                ["$basetexture"]="color/white",["$color2"]="[0 0 0]",
+                ["$vertexcolor"]="1",["$nocull"]="1"
+            })
+            -- Project already-posed WORLD coordinates along the unchanged
+            -- Classic directional light. The floor is at +0.12 HU, so +0.26
+            -- with tiny nonzero thickness avoids coplanar depth artifacts.
+            projection=Matrix()
+            projection:SetField(1,3,-.82)
+            projection:SetField(2,3,.54)
+            projection:SetField(3,3,.001)
+            projection:SetField(3,4,.26)
+        end
+    end
+    local function release(state)
+        if not state then return end
+        for _,group in pairs(state.groups or {}) do
+            for _,m in ipairs(group.meshes or {}) do
+                if m.Destroy then pcall(m.Destroy,m) end
+            end
+        end
+    end
+    destroyWeaponShadow=function(panel)
+        release(panel._classicItemShadow)
+        panel._classicItemShadow=nil
+        panel._classicItemShadowError=nil
+    end
+    local function vertex(v,bind)
+        if not validVec(v.pos) then return end
+        local weights={}
+        for _,w in ipairs(v.weights or {}) do
+            if type(w.weight)=="number" and w.weight>0 then
+                if not bind[w.bone] then return end
+                weights[#weights+1]={bone=w.bone,weight=w.weight}
+            end
+        end
+        return {p=v.pos,weights=weights,rigid=#weights==0 and -1 or (#weights==1 and weights[1].bone or nil)}
+    end
+    local function build(state,ent,mask,skin)
+        if not util or not util.GetModelMeshes or not Mesh then return false end
+        local source,bind,groups,mixed,bones
+        -- Usually weapon geometry is small and LOD0 is exact. Very large
+        -- community models may have lower detail meshes; keep a strict budget.
+        for lod=0,2 do
+            local meshes,poses=util.GetModelMeshes(ent:GetModel(),lod,mask,skin)
+            if meshes then
+                local count=0
+                for _,m in ipairs(meshes) do count=count+#(m.triangles or {}) end
+                if count>0 and count<=90000 and count%3==0 then
+                    bind={};groups={};mixed={};bones={}
+                    for id,p in pairs(poses or {}) do if p.matrix then bind[id]=p.matrix end end
+                    local valid=true
+                    for _,m in ipairs(meshes) do
+                        local ts=m.triangles or {}
+                        if #ts%3~=0 then valid=false;break end
+                        for i=1,#ts,3 do
+                            local a,b,c=vertex(ts[i],bind),vertex(ts[i+1],bind),vertex(ts[i+2],bind)
+                            if not a or not b or not c then valid=false;break end
+                            if a.rigid~=nil and a.rigid==b.rigid and a.rigid==c.rigid then
+                                local id=a.rigid;local g=groups[id]
+                                if not g then g={verts={},meshes={}};groups[id]=g end
+                                for _,v in ipairs({a,b,c}) do
+                                    g.verts[#g.verts+1]={pos=v.p,normal=up,u=0,v=0,color=black}
+                                end
+                                bones[id]=true
+                            else
+                                for _,v in ipairs({a,b,c}) do
+                                    mixed[#mixed+1]=v
+                                    if #v.weights==0 then bones[-1]=true end
+                                    for _,w in ipairs(v.weights) do bones[w.bone]=true end
+                                end
+                            end
+                        end
+                        if not valid then break end
+                    end
+                    if valid and #mixed<=18000 then source=meshes;break end
+                end
+            end
+        end
+        if not source then return false end
+        state.groups=groups;state.mixed=mixed;state.bind=bind;state.bones=bones
+        -- Static batches contain only rigid triangles. Build once per card/
+        -- bodygroup/skin, then GPU-transform them with the current posed bones.
+        for _,g in pairs(groups) do
+            for i=1,#g.verts,12000 do
+                local vertices={}
+                for j=i,math.min(i+11999,#g.verts) do vertices[#vertices+1]=g.verts[j] end
+                local m=Mesh(shadowMat);g.meshes[#g.meshes+1]=m
+                m:BuildFromTriangles(vertices)
+            end
+            g.verts=nil
+        end
+        return true
+    end
+    local function modelMatrix(ent)
+        -- Only unweighted vertices need the entity transform. Weighted
+        -- vertices already include origin, angle AND model scale in the
+        -- world bone matrices. Never divide the shadow offset by model scale.
+        local m=Matrix()
+        m:SetAngles(ent:GetAngles())
+        local s=math.max(ent:GetModelScale(),.00001)
+        for i=1,3 do for j=1,3 do m:SetField(i,j,m:GetField(i,j)*s) end end
+        m:SetTranslation(ent:GetPos())
+        return m
+    end
+    local function drawRigid(g,m)
+        cam.PushModelMatrix(m,false)
+        local ok,err=pcall(function()
+            for _,obj in ipairs(g.meshes) do obj:Draw() end
+        end)
+        cam.PopModelMatrix()
+        if not ok then error(err) end
+    end
+    local function drawProjected(points)
+        if #points==0 then return end
+        for i=1,#points,12000 do
+            local last=math.min(i+11999,#points)
+            local begun=false
+            local ok,err=pcall(function()
+                mesh.Begin(MATERIAL_TRIANGLES,(last-i+1)/3);begun=true
+                for j=i,last do
+                    mesh.Position(points[j]);mesh.Normal(up)
+                    mesh.TexCoord(0,0,0);mesh.Color(0,0,0,255);mesh.AdvanceVertex()
+                end
+                mesh.End();begun=false
+            end)
+            if begun then pcall(mesh.End) end
+            if not ok then error(err) end
+        end
+    end
+    local function poseVertex(v,world)
+        local p=Vector();local sum=0
+        for _,w in ipairs(v.weights or {}) do
+            local m=world[w.bone]
+            if not m then return end
+            p=p+(m*v.p)*w.weight;sum=sum+w.weight
+        end
+        if sum>0 then p=p/sum else p=world[-1]*v.p end
+        p=projection*p
+        if validVec(p) then return p end
+    end
+    local function drawMixed(vertices,world)
+        if #vertices==0 then return end
+        local points={}
+        for i,v in ipairs(vertices) do
+            points[i]=poseVertex(v,world)
+            if not points[i] then return end
+        end
+        drawProjected(points)
+    end
+    local function drawFallback(panel,ent)
+        -- Model mesh API can reject older/custom ports. Use the already
+        -- collected true studio extrema, with the same current world bone
+        -- transforms, to produce an anchored convex silhouette rather than
+        -- reinstating the incorrect entity RenderMultiply.
+        local g=panel._classicGeometry
+        if not g then return end
+        local points,world={},{}
+        world[-1]=modelMatrix(ent)
+        for id,bind in pairs(g.bind or {}) do
+            local m=ent:GetBoneMatrix(id)
+            if m then world[id]=m*bind end
+        end
+        for _,v in ipairs(g.samples or {}) do
+            local p=poseVertex(v,world)
+            if p then points[#points+1]=p end
+        end
+        if #points<3 then
+            local b=panel._classicPose
+            if not b then return end
+            local a,c=b[1],b[2];local origin=ent:GetPos()
+            for _,x in ipairs({a.x,c.x}) do for _,y in ipairs({a.y,c.y}) do for _,z in ipairs({a.z,c.z}) do
+                points[#points+1]=projection*(Vector(x,y,z)+origin)
+            end end end
+        end
+        table.sort(points,function(a,b)return a.x<b.x or (a.x==b.x and a.y<b.y) end)
+        local function cross(a,b,c)return (b.x-a.x)*(c.y-a.y)-(b.y-a.y)*(c.x-a.x) end
+        local lower,upper={},{}
+        local function insert(t,p)
+            while #t>1 and cross(t[#t-1],t[#t],p)<=.00001 do table.remove(t) end
+            t[#t+1]=p
+        end
+        for i=1,#points do insert(lower,points[i]) end
+        for i=#points,1,-1 do insert(upper,points[i]) end
+        table.remove(lower);table.remove(upper)
+        for _,p in ipairs(upper) do lower[#lower+1]=p end
+        local triangles={}
+        for i=2,#lower-1 do
+            triangles[#triangles+1]=lower[1];triangles[#triangles+1]=lower[i];triangles[#triangles+1]=lower[i+1]
+        end
+        drawProjected(triangles)
+    end
+    drawWeaponShadow=function(panel,ent)
+        local mask,skin=bodyMask(ent),ent:GetSkin() or 0
+        local key=(ent:GetModel() or "")..":"..mask..":"..skin
+        local state=panel._classicItemShadow
+        if not state or state.entity~=ent or state.key~=key then
+            destroyWeaponShadow(panel);init()
+            state={entity=ent,key=key,groups={}}
+            panel._classicItemShadow=state
+            local ok,ready=pcall(build,state,ent,mask,skin)
+            if not ok or not ready then
+                release(state);state.groups={};state.unavailable=true
+                if not ok then error(ready) end
+            end
+        end
+        if panel._classicItemShadowError then return end
+        -- LayoutEntity has now placed the hovering model. Re-evaluate the
+        -- CURRENT pose at that final origin (no matrix overrides on the model).
+        if ent.InvalidateBoneCache then ent:InvalidateBoneCache() end
+        ent:SetupBones()
+        render.SetBlend(1);render.SetColorModulation(1,1,1)
+        render.SetMaterial(shadowMat)
+        if state.unavailable then drawFallback(panel,ent);return end
+        local world={}
+        for id in pairs(state.bones) do
+            if id==-1 then world[id]=modelMatrix(ent)
+            else
+                local bone=ent:GetBoneMatrix(id)
+                if not bone then return end
+                world[id]=bone*state.bind[id]
+            end
+        end
+        for id,g in pairs(state.groups) do drawRigid(g,projection*world[id]) end
+        drawMixed(state.mixed,world)
+    end
+end
+
 -- Choose true vertex extrema per bone in 14 local directions, retaining their original skin weights.
 -- This is substantially cheaper than skinning every vertex every frame, but unlike hitboxes it
 -- includes visual feet, tails, weapons and attachments present in the selected mesh.
@@ -1158,15 +1454,76 @@ local H={}
 NetricsaHD=H
 function H.IsActive()
     local id=C.StyleID()
-    return id=='TFE-HD' or id=='TSE-HD' or id=='NE-HD'
+    return id=='HD Beta' or (enabled:GetBool() and (id=='TFE-HD' or id=='TSE-HD' or id=='NE-HD' or id=='SSEE'))
 end
 local function hp(n)return math.max(1,math.floor(n*C.Scale()+.5))end
+function H.IsBeta() return C.StyleID()=='HD Beta' end
+function H.BetaNavigationColor(name,selected,hover)
+    if selected or hover then return color_white end
+    if name==L('tabs','statistics') then return Color(115,28,28) end
+    return Color(211,211,211)
+end
+function H.BetaProgress(frame)
+    if not IsValid(frame) then return 1 end
+    if frame._classicOpening then return math.Clamp((frame._classicAnimProgress or 0)*.24,0,.24) end
+    local p=frame._hdBetaDescription
+    if IsValid(p) and p.BetaProgress then return .24+.76*p:BetaProgress() end
+    return 1
+end
+function H.BetaLayoutBar(frame,bar)
+    local w,h=frame:GetWide(),frame:GetTall()
+    bar:SetPos(hp(14),h-hp(83));bar:SetSize(math.max(1,w-hp(28)),hp(75));bar:SetZPos(25)
+end
+
 local function hdPalette()
     local id=C.StyleID()
-    if id=='TFE-HD' then return Color(92,235,77),Color(15,102,12),Color(30,93,22),Color(76,218,49) end
+    if id=='TFE-HD' then return Color(92,235,77),Color(9,115,8),Color(8,27,5),Color(76,246,49) end
     if id=='NE-HD' then return Color(207,133,187),Color(105,43,88),Color(85,30,72),Color(238,135,222) end
+    if id=='SSEE' then return Color(221,162,94),Color(49,62,76),Color(20,33,49),Color(237,180,118) end
+    if id=='HD Beta' then return Color(219,219,219),Color(57,57,57),Color(19,19,19),Color(173,173,173) end
     return Color(145,188,207),Color(35,76,94),Color(37,65,101),Color(144,194,225)
 end
+-- Extended Encounter archive metadata. Actual observed max HP takes precedence.
+function H.ExtendedHealth(class,data)
+    data=data or {}
+    local function valid(n) n=tonumber(n);return n and n>0 and n<math.huge and n==n and n or nil end
+    local classes={[class]=true}
+    for c in pairs(data.originalClasses or {}) do if type(c)=="string" then classes[c]=true end end
+    local low,high
+    for c in pairs(classes) do
+        for _,ent in ipairs(ents.FindByClass(c)) do
+            if IsValid(ent) and ent.GetMaxHealth and (c==class or not data.mdl or data.mdl=="" or string.lower(ent:GetModel() or "")==string.lower(data.mdl)) then
+                local n=valid(ent:GetMaxHealth())
+                if n then low=low and math.min(low,n) or n;high=high and math.max(high,n) or n end
+            end
+        end
+    end
+    if low then return low,high,false end
+    local observed=valid(data.maxHealth)
+    if observed then return observed,observed,false end
+    for c in pairs(classes) do
+        local stored=scripted_ents.GetStored(c)
+        local def=stored and stored.t
+        local n=def and valid(def.StartHealth)
+        if n then low=low and math.min(low,n) or n;high=high and math.max(high,n) or n end
+    end
+    return low,high,true
+end
+function H.ExtendedDescription(desc,class,data)
+    if not H.IsActive() or C.StyleID()~="SSEE" then return desc end
+    local labels=({ru={"Здоровье","базовое","нет данных","* Значение может зависеть от сложности."},en={"Health","base","unknown","* Statistics may depend on difficulty."},fr={"Santé","base","inconnue","* Les statistiques peuvent dépendre de la difficulté."},de={"Gesundheit","Basiswert","unbekannt","* Werte können vom Schwierigkeitsgrad abhängen."}})[CurrentLang or "en"]
+    labels=labels or {"Health","base","unknown","* Statistics may depend on difficulty."}
+    -- Do not duplicate a pre-existing health value or rewrite the stored description.
+    for line in tostring(desc):gmatch("[^\r\n]+")do
+        local key=line:match("^%s*([^:]+):")
+        if key and (key:lower()=="health" or key=="Здоровье" or key=="ЗДОРОВЬЕ" or key=="Santé" or key=="Gesundheit") then return desc end
+    end
+    local a,b,base=H.ExtendedHealth(class,data);local display=labels[3]
+    local function fmt(v) return tostring(math.floor(v+.5)) end
+    if a then display=fmt(a);if b and b~=a then display=display.."–"..fmt(b) end;if base then display=display.." ("..labels[2]..")" end end
+    return tostring(desc):gsub("%s+$","").."\n\n-------------\n"..labels[1]..": "..display.."\n-------------\n\n"..labels[4]
+end
+
 local baseActive=C.IsActive
 function C.IsActive()return H.IsActive() or baseActive() end
 local baseFont=C.Font
@@ -1174,19 +1531,34 @@ function C.Font(kind)
     if H.IsActive() then return kind=='title' and 'NetricsaHDDisplay' or 'NetricsaHDText' end
     return baseFont(kind)
 end
+local hdGlowFonts={NetricsaHDText='NetricsaHDTextGlow',NetricsaHDDisplay='NetricsaHDDisplayGlow',NetricsaHDNav='NetricsaHDNavGlow'}
+function H.DrawText(str,font,x,y,col,alignX,alignY)
+    local glow=H.IsActive() and hdGlowFonts[font]
+    if glow then
+        local fg=hdPalette()
+        local white=col.r>=225 and col.g>=225 and col.b>=225
+        local alpha=(white and 195 or 85)*(col.a or 255)/255
+        if H.IsBeta() and col.r>col.g*1.35 then fg=Color(146,34,34);alpha=65*(col.a or 255)/255 end
+        draw.SimpleText(str,glow,x,y,Color(fg.r,fg.g,fg.b,alpha),alignX,alignY)
+    end
+    return draw.SimpleText(str,font,x,y,col,alignX,alignY)
+end
 local function hdFonts()
     surface.CreateFont('NetricsaHDText',{font='Myriad Pro SemiCond',size=hp(22),weight=400,extended=true,antialias=true})
     surface.CreateFont('NetricsaHDDisplay',{font='Myriad Pro Cond',size=hp(27),weight=700,extended=true,antialias=true})
     surface.CreateFont('NetricsaHDNav',{font='Myriad Pro Cond',size=hp(25),weight=700,extended=true,antialias=true})
+    surface.CreateFont('NetricsaHDTextGlow',{font='Myriad Pro SemiCond',size=hp(22),weight=400,extended=true,antialias=true,blursize=hp(2)})
+    surface.CreateFont('NetricsaHDDisplayGlow',{font='Myriad Pro Cond',size=hp(27),weight=700,extended=true,antialias=true,blursize=hp(3)})
+    surface.CreateFont('NetricsaHDNavGlow',{font='Myriad Pro Cond',size=hp(25),weight=700,extended=true,antialias=true,blursize=hp(3)})
 end
 hdFonts();hook.Add('OnScreenSizeChanged','NetricsaHDFonts',hdFonts)
 function H.Rects(w,h)
     local m,g=hp(14),hp(12)
-    local top,foot=hp(70),hp(88)
+    local top,foot=hp(70),hp(H.IsBeta() and 144 or 88)
     local cw,ch=math.max(1,w-2*m),math.max(1,h-top-foot)
     local left=math.floor((cw-g)/2)
-    local nav=math.max(hp(130),math.min(hp(218),math.floor(left*.35)))
-    local row=hp(27)
+    local nav=math.max(hp(130),math.min(hp(H.IsBeta() and 292 or (C.StyleID()=='SSEE' and 164 or 218)),math.floor(left*.35)))
+    local row=hp(H.IsBeta() and 24 or 27)
     local th=math.min(9*row,math.floor(ch*.40))
     row=math.max(1,math.floor(th/9));th=row*9
     return {m=m,g=g,top=top,foot=foot,w=cw,h=ch,left=left,nav=nav,row=row,th=th}
@@ -1251,12 +1623,11 @@ function H.DrawImage(path,material,w,h)
     local pad=hp(6)
     surface.SetDrawColor(0,0,0,255);surface.DrawRect(0,0,w,h)
     if material and not material:IsError() and w>pad*2 and h>pad*2 then
-        local x,y,dw,dh=NetricsaBFE.PlanetRect(path,material,w-pad*2,h-pad*2)
-        surface.SetDrawColor(255,255,255,255);surface.SetMaterial(material)
-        surface.DrawTexturedRect(x+pad,y+pad,dw,dh)
+        NetricsaStaticFrame.Draw(path,material,pad,pad,w-pad*2,h-pad*2)
     end
     local fg=hdPalette()
-    surface.SetDrawColor(fg.r*.58,fg.g*.58,fg.b*.58,210);surface.DrawOutlinedRect(0,0,w,h,1)
+    local tfe=C.StyleID()=='TFE-HD';local strength=tfe and .92 or .58
+    surface.SetDrawColor(fg.r*strength,fg.g*strength,fg.b*strength,tfe and 255 or 210);surface.DrawOutlinedRect(0,0,w,h,1)
 end
 local bClouds,bBox,bNavColor=C.Clouds,C.Box,C.NavColor
 local function cloudLayer(w,h,col,alpha,scale,dx,dy)
@@ -1270,27 +1641,44 @@ function C.Clouds(w,h,frame)
     surface.SetDrawColor(0,0,0,255);surface.DrawRect(0,0,w,h)
     if frame then return end
     local d=math.max(ScrH()*.67,w*.72)
-    cloudLayer(w,h,fog,dense and 215 or 155,d,math.sin(t*.1)*30,math.sin(t*.13)*30)
-    cloudLayer(w,h,fog,dense and 154 or 110,d*.62,math.cos(t*.17)*40,math.sin(t*.12)*30)
+    local tfe=C.StyleID()=='TFE-HD'
+    cloudLayer(w,h,fog,dense and 215 or (tfe and 132 or 155),d,math.sin(t*.1)*30,math.sin(t*.13)*30)
+    cloudLayer(w,h,fog,dense and 154 or (tfe and 85 or 110),d*.62,math.cos(t*.17)*40,math.sin(t*.12)*30)
 end
-function C.Box(w,h,isModel)
-    if not H.IsActive() then return bBox(w,h,isModel) end
+local bDrawBoxBorder=C.DrawBoxBorder
+function C.DrawBoxBorder(w,h)
+    if not H.IsActive() then return bDrawBoxBorder(w,h) end
+    local fg=hdPalette()
+    local tfe=C.StyleID()=='TFE-HD';local strength=tfe and .92 or .58
+    surface.SetDrawColor(fg.r*strength,fg.g*strength,fg.b*strength,tfe and 255 or 210);surface.DrawOutlinedRect(0,0,w,h,1)
+end
+function C.Box(w,h,isModel,skipBorder)
+    if not H.IsActive() then return bBox(w,h,isModel,skipBorder) end
     local fg,panel,fog,floor=hdPalette()
+    if H.IsBeta() and not isModel then
+        surface.SetDrawColor(57,57,57,255);surface.DrawRect(0,0,w,h)
+        surface.SetDrawColor(79,79,79,170);local step=hp(23)
+        for x=0,w,step do surface.DrawLine(x,0,x,h) end
+        for y=0,h,step do surface.DrawLine(0,y,w,y) end
+        if not skipBorder then C.DrawBoxBorder(w,h) end;return
+    end
     if isModel then C.Clouds(w,h,false) else
         surface.SetDrawColor(panel.r*.33,panel.g*.33,panel.b*.33,255);surface.DrawRect(0,0,w,h)
-        cloudLayer(w,h,panel,45,math.max(w,h)*.8,0,0)
+        local tfe=C.StyleID()=='TFE-HD'
+        cloudLayer(w,h,panel,tfe and 70 or 45,math.max(w,h)*.8,0,0)
         local grid=mat('netricsa/hd/grid.png');if not grid:IsError() then
-            surface.SetMaterial(grid);surface.SetDrawColor(fg.r,fg.g,fg.b,44)
-            local tile=hp(32);surface.DrawTexturedRectUV(0,0,w,h,0,0,w/tile,h/tile)
+            local ssee=C.StyleID()=='SSEE';surface.SetMaterial(grid);surface.SetDrawColor(ssee and 96 or fg.r,ssee and 115 or fg.g,ssee and 136 or fg.b,ssee and 80 or (tfe and 32 or 44))
+            local tile=hp(tfe and 24 or 32);surface.DrawTexturedRectUV(0,0,w,h,0,0,w/tile,h/tile)
         end
     end
-    surface.SetDrawColor(fg.r*.58,fg.g*.58,fg.b*.58,210);surface.DrawOutlinedRect(0,0,w,h,1)
+    if not skipBorder then C.DrawBoxBorder(w,h) end
 end
 function C.NavColor(selected,hover)
     if not H.IsActive() then return bNavColor(selected,hover) end
     local fg=hdPalette();return (selected or hover) and color_white or fg
 end
 function H.ListColor(col,selected,hover)
+    if C.StyleID()=='SSEE' and selected then return hdPalette() end
     if selected or hover then return color_white end
     local fg=hdPalette()
     if col.r==150 and col.g==150 and col.b==150 then return Color(fg.r*.55,fg.g*.55,fg.b*.55) end
@@ -1353,6 +1741,11 @@ function C.CreateDescription(parent)
     local canvas=vgui.Create('DPanel',scroll);canvas:Dock(TOP);canvas:SetTall(1)
     p._full='';p._font=C.Font('text');p._color=hdPalette();p._start=0;p._revealEnabled=false
     local cachedW,cachedFont,rows,lh=nil,nil,{},hp(21)
+    if H.IsBeta() and IsValid(_G.NetricsaFrame) then _G.NetricsaFrame._hdBetaDescription=p end
+    function p:BetaProgress()
+        if not self._revealEnabled or #rows<1 then return 1 end
+        return math.Clamp((RealTime()-self._start)*24/math.max(1,#rows),0,1)
+    end
     local function rebuild()
         local w=canvas:GetWide();if w<20 or cachedW==w and cachedFont==p._font then return end
         cachedW,cachedFont=w,p._font;surface.SetFont(p._font);local _,height=surface.GetTextSize('M');lh=math.max(hp(20),height+hp(2))
@@ -1360,7 +1753,7 @@ function C.CreateDescription(parent)
     end
     function p:SetText(s)self._full=tostring(s or '');self._start=0;self._revealEnabled=false;cachedW=nil;scroll:GetVBar():SetScroll(0);rebuild();scroll:InvalidateLayout()end
     function p:SetFontInternal(font)if self._font~=font then self._font=font;cachedFont=nil;rebuild()end end
-    function p:SetFGColor(c)self._color=c end
+    function p:SetFGColor(c)self._color=(C.StyleID()=='SSEE' or H.IsBeta()) and hdPalette() or c end
     function p:SetVerticalScrollbarEnabled(_)end
     function p:InsertColorChange(r,g,b,a)self:SetFGColor(Color(r,g,b,a))end
     function p:AppendText(s)self:SetText(self._full..s)end
@@ -1374,8 +1767,8 @@ function C.CreateDescription(parent)
         for i=first,last do
             local row=rows[i];local y=(i-1)*lh;local c=(i==step and p._revealEnabled) and mixColor(p._color,color_white,.4) or p._color
             if row.left~=nil then
-                draw.SimpleText(row.left,p._font,0,y,c,TEXT_ALIGN_LEFT,TEXT_ALIGN_TOP);draw.SimpleText(row.right,p._font,w-hp(3),y,c,TEXT_ALIGN_RIGHT,TEXT_ALIGN_TOP)
-            else draw.SimpleText(row.text or '',p._font,0,y,c,TEXT_ALIGN_LEFT,TEXT_ALIGN_TOP)end
+                H.DrawText(row.left,p._font,0,y,c,TEXT_ALIGN_LEFT,TEXT_ALIGN_TOP);H.DrawText(row.right,p._font,w-hp(3),y,c,TEXT_ALIGN_RIGHT,TEXT_ALIGN_TOP)
+            else H.DrawText(row.text or '',p._font,0,y,c,TEXT_ALIGN_LEFT,TEXT_ALIGN_TOP)end
         end
     end
     canvas.OnMousePressed=function(_,code)
@@ -1403,7 +1796,7 @@ function C.BeginModel(panel,ent,class,sharedPreview)
     if H.IsActive() then
         panel._hdAnimFrame=nil;panel._hdFloorTile=nil
         if panel._classicKind=='npc' then
-            panel.baseAngle=Angle(0,-50,0)
+            panel.baseAngle=Angle(0,-30,0)
             if not panel.isDragging and not panel.userAngle then
                 panel.currentAngle=panel.baseAngle;panel.targetAngle=panel.baseAngle
                 ent:SetAngles(panel.baseAngle)
@@ -1469,7 +1862,8 @@ function C.InstallModel(panel,kind)
             local _,_,_,tint=hdPalette();local m=hdFloorMesh(self)
             if m then
                 -- The HD texture has native alpha; do not apply the dim Classic gamma conversion a second time.
-                hdFloorMat:SetVector('$color',Vector(tint.r/255*.45,tint.g/255*.45,tint.b/255*.45))
+                local strength=C.StyleID()=='SSEE' and .64 or (C.StyleID()=='TFE-HD' and .95 or .45)
+                hdFloorMat:SetVector('$color',Vector(tint.r/255*strength,tint.g/255*strength,tint.b/255*strength))
                 render.SetColorModulation(1,1,1);render.SetBlend(1);render.SetMaterial(hdFloorMat);m:Draw()
             end
         end)
@@ -1503,21 +1897,20 @@ end
 function H.Header(w,h)
     local fg=hdPalette();local names={ru='ИНЕРТАН',en='NETRICSA',fr='NETRICSA',de='NETRICSA'}
     local title=names[CurrentLang] or 'NETRICSA';local x,y=hp(28),hp(22)
-    local glow=Color(fg.r,fg.g,fg.b,55)
-    for _,v in ipairs({{-2,0},{2,0},{0,-2},{0,2}})do draw.SimpleText(title,'NetricsaHDDisplay',x+v[1],y+v[2],glow,TEXT_ALIGN_LEFT,TEXT_ALIGN_TOP)end
-    draw.SimpleText(title,'NetricsaHDDisplay',x,y,color_white,TEXT_ALIGN_LEFT,TEXT_ALIGN_TOP)
-    if C.StyleID()=='NE-HD' then
+    H.DrawText(title,'NetricsaHDDisplay',x,y,color_white,TEXT_ALIGN_LEFT,TEXT_ALIGN_TOP)
+    if C.StyleID()=='NE-HD' or H.IsBeta() then
         local map=game.GetMap();local f=_G.NetricsaFrame
         if not IsValid(f) or f._hdMap~=map then
             local title=NetricsaData.LoadDescription(map);title=title and title:match('([^\n\r]+)') or map
             if IsValid(f) then f._hdMap=map;f._hdMapTitle=title end
         end
-        draw.SimpleText(IsValid(f) and f._hdMapTitle or map,'NetricsaHDDisplay',w-hp(20),hp(18),fg,TEXT_ALIGN_RIGHT,TEXT_ALIGN_TOP)
+        H.DrawText(IsValid(f) and f._hdMapTitle or map,'NetricsaHDDisplay',w-hp(20),hp(18),fg,TEXT_ALIGN_RIGHT,TEXT_ALIGN_TOP)
     end
 end
 function H.ExitPaint(self,w,h)
     local fg=hdPalette();local names={ru='ВЫХОД',en=C.StyleID()=='NE-HD' and 'CONTINUE' or 'EXIT',fr='SORTIE',de='ENDE'}
-    draw.SimpleText(names[CurrentLang] or names.en,'NetricsaHDDisplay',w/2,h/2,self:IsHovered() and color_white or fg,TEXT_ALIGN_CENTER,TEXT_ALIGN_CENTER)
+    local c=self:IsHovered() and color_white or (H.IsBeta() and Color(115,28,28) or fg)
+    H.DrawText(names[CurrentLang] or names.en,'NetricsaHDDisplay',w/2,h/2,c,TEXT_ALIGN_CENTER,TEXT_ALIGN_CENTER)
 end
 local function collectEntries(p,result)
     if not IsValid(p) then return end
@@ -1542,10 +1935,10 @@ end
 local function footer(frame,key,title,click)
     local b=vgui.Create('DButton',frame);b:SetText('');b:SetZPos(25);b.DoClick=click
     b.Paint=function(self,w,h)
-        local fg=hdPalette();local c=self:IsHovered() and color_white or fg;local box=hp(34);local x=hp(10)
+        local fg=hdPalette();local c=self:IsHovered() and color_white or (H.IsBeta() and key=='F2' and Color(115,28,28) or fg);local box=hp(34);local x=hp(10)
         surface.SetDrawColor(c.r,c.g,c.b,210);surface.DrawOutlinedRect(x,(h-box)/2,box,box,1)
-        draw.SimpleText(key,'NetricsaHDDisplay',x+box/2,h/2,c,TEXT_ALIGN_CENTER,TEXT_ALIGN_CENTER)
-        draw.SimpleText(title,'NetricsaHDDisplay',x+box+hp(8),h/2,c,TEXT_ALIGN_LEFT,TEXT_ALIGN_CENTER)
+        H.DrawText(key,'NetricsaHDDisplay',x+box/2,h/2,c,TEXT_ALIGN_CENTER,TEXT_ALIGN_CENTER)
+        H.DrawText(title,'NetricsaHDDisplay',x+box+hp(8),h/2,c,TEXT_ALIGN_LEFT,TEXT_ALIGN_CENTER)
     end
     return b
 end
@@ -1559,9 +1952,25 @@ function C.StartFrame(frame,nav,content,exit)
     local f2=footer(frame,'F2',tr[1],function()if ready()then surface.PlaySound('netricsa/button_ssm_press.wav');NetricsaTabs.SwitchTab(L('tabs','statistics'))end end)
     local f3=footer(frame,'F3',tr[2],function()if ready()then H.ReadNext(content)end end)
     frame._hdF2,frame._hdF3=f2,f3
+
+    local betaBar
+    if H.IsBeta() then
+        betaBar=vgui.Create('DPanel',frame);betaBar:SetMouseInputEnabled(false);frame._hdBetaBar=betaBar
+        betaBar.Paint=function(_,w,h)
+            local p=H.BetaProgress(frame);local bh=hp(22)
+            surface.SetDrawColor(105,105,105,255);surface.DrawOutlinedRect(0,0,w,bh,2)
+            surface.SetDrawColor(18,18,18,255);surface.DrawRect(3,3,math.max(1,w-6),math.max(1,bh-6))
+            surface.SetDrawColor(191,191,191,255);surface.DrawRect(3,3,math.max(0,(w-6)*p),math.max(1,bh-6))
+            local names=({ru={'ЗАГРУЗКА...','ГОТОВО'},en={'LOADING...','READY'},fr={'CHARGEMENT...','PRÊT'},de={'LADEN...','BEREIT'}})[CurrentLang or 'en'] or {'LOADING...','READY'}
+            H.DrawText(names[p<1 and 1 or 2],'NetricsaHDDisplay',w/2,hp(39),Color(218,218,218),TEXT_ALIGN_CENTER,TEXT_ALIGN_CENTER)
+        end
+        H.BetaLayoutBar(frame,betaBar)
+    end
+
     local function layoutFooter()
         local r=H.Rects(frame:GetWide(),frame:GetTall());local w,h=frame:GetWide(),frame:GetTall()
         fixed(f2,w*.27,h-r.foot+hp(4),math.min(w*.27,hp(310)),hp(42));fixed(f3,w*.59,h-r.foot+hp(4),math.min(w*.27,hp(360)),hp(42))
+        if IsValid(betaBar) then H.BetaLayoutBar(frame,betaBar) end
     end
     layoutFooter();f2:SetVisible(false);f3:SetVisible(false)
     local oldThink=frame.Think
@@ -1574,3 +1983,4 @@ function C.StartFrame(frame,nav,content,exit)
     end
     bStart(frame,nav,content,exit)
 end
+

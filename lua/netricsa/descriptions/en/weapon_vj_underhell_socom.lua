@@ -1,0 +1,8 @@
+SOCOM
+
+
+WEAPON:  SOCOM
+
+DESCRIPTION:
+
+Pistol SOCOM from field records. A specimen from the armament of human forces operating around the sealed A.R.C. complex. Its association with a specific unit has not yet been confirmed.

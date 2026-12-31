@@ -1,4 +1,4 @@
-BOMBRE, ESSAI 1
+BOMBRE, ESSAI 1 DE SIRIUS
 
 
 CLASSE:      Bombard décapité, épreuve 1

@@ -1,5 +1,12 @@
 -- netricsa_special_anims.lua
 SPECIAL_ANIMATIONS = {
+    -- Native Walk: Ugh-Zan III Classic/Xbox (22); Ugh-Zy candidates (9).
+    ["npc_vj_ssc_devil"] = { sequence = "Walk", fallback = "Idle", ughWalk = true },
+    ["npc_vj_ss_xbox_devil"] = { sequence = "Walk", fallback = "Idle", ughWalk = true },
+    ["npc_vj_ssc_ughzy"] = { sequence = "Walk", fallback = "Idle", ughWalk = true },
+    ["npc_vj_sscr_ughzy"] = { sequence = "Walk", fallback = "Idle", ughWalk = true },
+    ["npc_vj_sscr_xbox_ughzy"] = { sequence = "Walk", fallback = "Idle", ughWalk = true },
+
     -- Basic Swords Ghoul is a stock player model with HL2MP activities, not
     -- the generic ACT_WALK/ACT_RUN sequence IDs used for ordinary NPCs.
     ["npc_bs_ghoul"] = {
@@ -11,6 +18,28 @@ SPECIAL_ANIMATIONS = {
     -- Its ACT_FLY is a rappelling sequence, not appropriate for this viewer.
     ["npc_vj_hlrbfr_blue_soldier"] = {
         sequence = "walk1",
+        fallback = "run",
+        allowZero = true
+    },
+    -- HECU Marine models: native walk1 (LD index 0, HD index 1), run fallback.
+    ["npc_vj_halflife1hecuhd"] = {
+        sequence = "walk1",
+        fallback = "run",
+        allowZero = true
+    },
+    ["npc_vj_halflife1hecuhdsource"] = {
+        sequence = "walk1",
+        fallback = "run",
+        allowZero = true
+    },
+    ["npc_vj_halflife1hecu"] = {
+        sequence = "walk1",
+        fallback = "run",
+        allowZero = true
+    },
+    -- Conscript uses the separate native walk_new sequence.
+    ["npc_vj_hlbmm_conscript"] = {
+        sequence = "walk_new",
         fallback = "run",
         allowZero = true
     },
@@ -530,3 +559,4 @@ concommand.Add("netricsa_debug_anims", function(ply, cmd, args)
         end
     end
 end)
+

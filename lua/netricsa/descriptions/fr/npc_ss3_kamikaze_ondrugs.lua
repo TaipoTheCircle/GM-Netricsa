@@ -1,4 +1,4 @@
-KAMIKAZE, SUR LES DRAGS
+KAMIKAZE, SUR LES DRAGS DE SIRIUS
 
 
 CLASSE:      Kamikaze décapité, sur les drogues

@@ -3,13 +3,22 @@ if CLIENT then
     local scanPromptTime = 0
     local lastScanKeyPress = 0
 
+    local function GetNetricsaCardClass(npc)
+        local class = npc:GetClass()
+        if class == "npc_combine_s" and string.lower(npc:GetModel() or "") == "models/player/ndord/automaton_soldier_npc.mdl" then
+            return "npc_automaton"
+        end
+        return class
+    end
+
     -- Net handlers
     net.Receive("Netricsa_ShowScanPrompt", function()
         if NetricsaIsEnabled and not NetricsaIsEnabled() then scanPromptNPC=nil return end
         local entIndex = net.ReadUInt(16)
         local ent = Entity(entIndex)
         if not IsValid(ent) then return end
-        local key = GetNPCAliasKey and GetNPCAliasKey(ent:GetClass()) or ent:GetClass()
+        local class = GetNetricsaCardClass(ent)
+        local key = GetNPCAliasKey and GetNPCAliasKey(class) or class
         if NetricsaData and NetricsaData.ENEMIES and NetricsaData.ENEMIES[key] then scanPromptNPC=nil return end
         scanPromptNPC = ent
         scanPromptTime = CurTime()
@@ -48,7 +57,7 @@ if CLIENT then
             scanColor, TEXT_ALIGN_CENTER)
 
         -- Подсказка - какой NPC сканируется
-        local npcClass = scanPromptNPC:GetClass()
+        local npcClass = GetNetricsaCardClass(scanPromptNPC)
         local displayName = NetricsaData.GetEnemyDisplayName(npcClass) or npcClass
         draw.SimpleText(displayName, "NetricsaText", ScrW() / 2, ScrH() - 130,
             scanColor, TEXT_ALIGN_CENTER)

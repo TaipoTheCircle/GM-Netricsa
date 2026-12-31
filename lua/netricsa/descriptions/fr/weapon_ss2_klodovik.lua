@@ -1,4 +1,4 @@
-CLAWDOVIC
+CLAWDOVIC DE M’DIGBO
 
 
 ARME: Clawdovic

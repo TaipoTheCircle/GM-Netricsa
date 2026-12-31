@@ -1,4 +1,4 @@
-АВТОМАТ FAMAS
+АВТОМАТ FAMAS РАЗРАБОТКИ MANUFACTURE D’ARMES DE SAINT-ÉTIENNE
 
 
 ОРУЖИЕ:  Автомат FAMAS

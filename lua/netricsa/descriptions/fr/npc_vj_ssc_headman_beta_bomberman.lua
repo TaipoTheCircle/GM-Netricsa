@@ -1,4 +1,4 @@
-BOMBRE, BETA
+BOMBRE, BETA DE SIRIUS
 
 
 CLASSE:      Bombier décapité, Beta

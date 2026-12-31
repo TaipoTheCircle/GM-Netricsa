@@ -1,4 +1,4 @@
-GNAAR TROPIQUE, FEMME
+GNAAR TROPIQUE, FEMME DE SIRIUS
 
 
 CLASSE:      Gnaar tropical, femelle

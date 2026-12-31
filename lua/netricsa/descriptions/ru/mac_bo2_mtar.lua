@@ -1,4 +1,4 @@
-АВТОМАТ TAVOR X95
+АВТОМАТ TAVOR X95 РАЗРАБОТКИ ISRAEL WEAPON INDUSTRIES
 
 
 ОРУЖИЕ:  Автомат Tavor X95

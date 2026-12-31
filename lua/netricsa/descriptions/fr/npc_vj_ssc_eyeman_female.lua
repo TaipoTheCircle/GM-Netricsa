@@ -1,4 +1,4 @@
-GNAAR FEMMES
+GNAAR FEMMES DE SIRIUS
 
 
 CLASSE:      Gnaar, femelle

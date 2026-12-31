@@ -1,4 +1,4 @@
-FEMALE GNAAR
+FEMALE GNAAR FROM SIRIUS
 
 
 CLASS:      Gnaar, female

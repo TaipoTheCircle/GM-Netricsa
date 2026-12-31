@@ -1,4 +1,4 @@
-KAMIKAZE, BETA
+KAMIKAZE, BETA DE SIRIUS
 
 
 CLASSE:      Kamikaze décapité, Beta

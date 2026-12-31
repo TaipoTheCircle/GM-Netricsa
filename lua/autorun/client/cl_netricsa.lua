@@ -11,8 +11,10 @@ if CLIENT then
     include("cl_netricsa_classic.lua")
     include("cl_netricsa_utils.lua")
     include("cl_netricsa_special_anims.lua")
+    include("cl_netricsa_preview_pose.lua")
     
     -- 🔹 ПОТОМ ВСЁ ОСТАЛЬНОЕ
+    include("cl_netricsa_shatterverse.lua")
     include("cl_netricsa_tabs.lua")
     include("cl_netricsa_main.lua")
     include("cl_netricsa_hooks.lua")     -- hooks должен быть ПОСЛЕ data!

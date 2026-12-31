@@ -1,4 +1,4 @@
-LASER RIFLE
+LASER RIFLE DE SHAIJU GANDHI
 
 
 ARME:      Rifle laser expérimental

@@ -1,4 +1,4 @@
-ALUDRAN REPTILOID, TÔT
+ALUDRAN REPTILOID, TÔT DU SYSTÈME D’ALUDRA
 
 
 CLASSE:      Reptiloïde d'Aludran, précoce

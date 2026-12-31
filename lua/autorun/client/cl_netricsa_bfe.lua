@@ -1,7 +1,6 @@
 if not CLIENT then return end
 NetricsaBFE=NetricsaBFE or {}
 local B=NetricsaBFE
-local enabled=CreateClientConVar("netricsa_bfe_native","1",true,false,"Use Serious Sam 3 BFE presentation")
 local rotate=CreateClientConVar("netricsa_bfe_rotate","0",true,false,"Rotate BFE preview even during annotation scan")
 local ambient=CreateClientConVar("netricsa_bfe_local_ambient","1",true,false,"Play optional locally installed original BFE ambience")
 local transitionSound=CreateClientConVar("netricsa_bfe_local_transition","1",true,false,"Play locally installed BFE message transition sound")
@@ -24,7 +23,7 @@ local colorBody=Color(189,189,159)
 local colorBorder=Color(107,104,75)
 local colorFocus=Color(239,235,197)
 local noop=function()end
-function B.IsActive()return enabled:GetBool() and STYLES and NetricsaStyle==STYLES.BFE end
+function B.IsActive()return (not NetricsaOriginalInterfaceEnabled or NetricsaOriginalInterfaceEnabled()) and STYLES and NetricsaStyle==STYLES.BFE end
 local function scale()return math.Clamp(ScrH()/1080,.55,2)end
 local function px(n)return math.floor(n*scale()+.5)end
 local function fonts()
@@ -350,6 +349,7 @@ local function validModel(path)
     return type(path)=="string" and path~="" and util.IsValidModel(path)
 end
 function B.WeaponModel(class,saved)
+    saved=NetricsaData.WeaponPreviewModel(class,saved)
     local def=weapons.GetStored(class)
     local world=def and def.WorldModel
     if validModel(saved) and saved~="models/weapons/w_pistol.mdl" then return saved end
@@ -604,15 +604,13 @@ end
 function B.DrawScanImage(panel,path,material,w,h)
     B.ImageTick(panel)
     local age=RealTime()-(panel._bfeStart or RealTime())
-    local x,y,dw,dh=B.PlanetRect(path,material,w,h)
     local z=.82+.18*ease(age/.42)
-    x=x+dw*(1-z)*.5;y=y+dh*(1-z)*.5;dw=dw*z;dh=dh*z
+    local x,y,dw,dh=w*(1-z)*.5,h*(1-z)*.5,w*z,h*z
     local band=math.Clamp(age/.34,0,1);band=ease(band)
     if panel._bfeCollapseStart then band=1-ease((RealTime()-panel._bfeCollapseStart)/.20) end
     panel._bfeHasImage=true;panel._bfePointX=w*.5;panel._bfePointY=h*.5
     if band<=0 then return end
-    surface.SetMaterial(material);surface.SetDrawColor(255,255,255,math.floor(255*math.min(1,band*2)))
-    surface.DrawTexturedRectUV(x,y+dh*(1-band)*.5,dw,dh*band,0,(1-band)*.5,1,(1+band)*.5)
+    NetricsaStaticFrame.Draw(path,material,x,y,dw,dh,math.floor(255*math.min(1,band*2)),y+dh*(1-band)*.5,y+dh*(1+band)*.5)
     if age<.34 then
         surface.SetDrawColor(100,116,150,math.floor(110*(1-age/.34)))
         surface.DrawLine(x,y+dh*.5,x+dw,y+dh*.5)

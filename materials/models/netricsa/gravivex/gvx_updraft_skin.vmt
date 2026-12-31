@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+ "$model" "1"
+	"$basetexture" "gravivex/weapons/updraft"
+	"$envmap" "gravivex/studio"
+	"$envmapmask" "gravivex/weapons/updraft_m"
+	"$envmaptint" "[.3 .3 .3]"
+	"$nocull" "1"
+}

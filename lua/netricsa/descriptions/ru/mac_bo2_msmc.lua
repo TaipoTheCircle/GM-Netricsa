@@ -1,4 +1,4 @@
-КАРАБИН JVPC (MSMC)
+КАРАБИН JVPC (MSMC) РАЗРАБОТКИ DRDO
 
 
 ОРУЖИЕ:   Карабин JVPC (MSMC)

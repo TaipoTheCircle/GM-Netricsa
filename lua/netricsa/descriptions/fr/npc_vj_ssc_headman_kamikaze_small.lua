@@ -1,4 +1,4 @@
-KAMIKAZE, TINY
+KAMIKAZE, TINY DE SIRIUS
 
 
 CLASSE:      Kamikaze décapité, Tiny

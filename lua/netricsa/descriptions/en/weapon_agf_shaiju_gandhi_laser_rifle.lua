@@ -1,4 +1,4 @@
-LASER RIFLE
+LASER RIFLE FROM SHAIJU GANDHI
 
 
 WEAPON:      Experimental Laser Rifle

@@ -1,4 +1,4 @@
-L'ALUDRAN REPTILOID, CHRISTMES (RED)
+L'ALUDRAN REPTILOID, CHRISTMES (RED) DU SYSTÈME D’ALUDRA
 
 
 CLASSE:      Aludran Reptiloid, sous-espèce de vacances

@@ -1,0 +1,10 @@
+"UnlitGeneric"
+{
+ "$basetexture" "gravivex/white"
+ "$model" "1"
+ "$additive" "1"
+ "$nocull" "1"
+ "$envmap" "gravivex/studio"
+ "$envmaptint" "[.35 .35 .35]"
+ "$color" "[0.066667 0.100000 0.027451]"
+}

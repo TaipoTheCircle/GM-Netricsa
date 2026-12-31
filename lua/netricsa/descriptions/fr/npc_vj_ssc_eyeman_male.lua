@@ -1,4 +1,4 @@
-MILLE GNAAR
+MILLE GNAAR DE SIRIUS
 
 
 CLASSE:      Gnaar, Homme

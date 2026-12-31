@@ -1,4 +1,4 @@
-FIRECRACKER, BETA
+FIRECRACKER, BETA DE SIRIUS
 
 
 CLASSE:      Casse-feu décapité, Beta

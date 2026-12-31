@@ -45,6 +45,238 @@ function OpenNetricsa()
     NetricsaFrame:SetTitle("")
     NetricsaFrame:SetDraggable(false)
     NetricsaFrame:MakePopup()
+    if not (NetricsaStartMessage and NetricsaStartMessage.Prepare(NetricsaFrame)) then
+        if NetricsaResume then NetricsaResume.Prepare(NetricsaFrame) end
+    end
+    if NetricsaNext and NetricsaNext.IsActive() then
+        contentPanel=NetricsaNext.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(.5,function() if IsValid(NetricsaFrame) then RunConsoleCommand("netricsa_check") end end)
+        return
+    end
+    if NetricsaXbox and NetricsaXbox.IsActive() then
+        contentPanel=NetricsaXbox.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(.5,function() if IsValid(NetricsaFrame) then RunConsoleCommand("netricsa_check") end end)
+        return
+    end
+    if NetricsaAdvance and NetricsaAdvance.IsActive() then
+        contentPanel=NetricsaAdvance.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(.5,function() if IsValid(NetricsaFrame) then RunConsoleCommand("netricsa_check") end end)
+        return
+    end
+    if NetricsaBogusDetour and NetricsaBogusDetour.IsActive() then
+        contentPanel=NetricsaBogusDetour.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(.5,function() if IsValid(NetricsaFrame) then RunConsoleCommand("netricsa_check") end end)
+        return
+    end
+    if NetricsaBuild and NetricsaBuild.IsActive() then
+        contentPanel=NetricsaBuild.BuildFrame(NetricsaFrame,function(which,value)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(.5,function() if IsValid(NetricsaFrame) then RunConsoleCommand("netricsa_check") end end)
+        return
+    end
+    if NetricsaIHRB and NetricsaIHRB.IsActive() then
+        contentPanel=NetricsaIHRB.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "tactical"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
+    if NetricsaMediEvil and NetricsaMediEvil.IsActive() then
+        contentPanel=NetricsaMediEvil.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "enemies"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
+    if NetricsaHLNative and NetricsaHLNative.IsActive() then
+        contentPanel=NetricsaHLNative.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "tactical"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
+    if NetricsaQ4Native and NetricsaQ4Native.IsActive() then
+        contentPanel=NetricsaQ4Native.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "tactical"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
+    if NetricsaSS2 and NetricsaSS2.IsActive() then
+        contentPanel=NetricsaSS2.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "tactical"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
+    if NetricsaAraxer and NetricsaAraxer.IsActive() then
+        contentPanel=NetricsaAraxer.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "enemies"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
+    if NetricsaOblivion and NetricsaOblivion.IsActive() then
+        contentPanel=NetricsaOblivion.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "enemies"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
+    if NetricsaShatterverse and NetricsaShatterverse.IsActive() then
+        contentPanel=NetricsaShatterverse.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "enemies"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
+    if NetricsaJackoverse and NetricsaJackoverse.IsActive() then
+        contentPanel=NetricsaJackoverse.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "enemies"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
+    if NetricsaPrototype and NetricsaPrototype.IsActive() then
+        contentPanel=NetricsaPrototype.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "enemies"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
+    if NetricsaAlpha and NetricsaAlpha.IsActive() then
+        contentPanel=NetricsaAlpha.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "enemies"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
     if NetricsaClassic.IsActive() then NetricsaFrame._classicOpeningUntil=RealTime()+1 end
     
     -- 🔹 СКРЫВАЕМ СИСТЕМНЫЙ КУРСОР
@@ -253,7 +485,8 @@ for i, name in ipairs(tabs) do
             NetricsaClassic.Box(w,h,false)
             local unread=NetricsaData.GetUnreadCount(name)
             local label=name..(unread>0 and " ("..unread..")" or "")
-            draw.SimpleText(label,"NetricsaHDNav",w-5,h/2,NetricsaClassic.NavColor(_G.NetricsaCurrentTab==name,self:IsHovered()),TEXT_ALIGN_RIGHT,TEXT_ALIGN_CENTER)
+            local c=NetricsaHD.IsBeta and NetricsaHD.IsBeta() and NetricsaHD.BetaNavigationColor(name,_G.NetricsaCurrentTab==name,self:IsHovered()) or NetricsaClassic.NavColor(_G.NetricsaCurrentTab==name,self:IsHovered())
+            NetricsaHD.DrawText(label,"NetricsaHDNav",w-5,h/2,c,TEXT_ALIGN_RIGHT,TEXT_ALIGN_CENTER)
             return
         end
         if NetricsaClassic.IsActive() then
@@ -300,7 +533,7 @@ end
         styleBtn.Paint = function(self, w, h)
             if NetricsaHD and NetricsaHD.IsActive() then
                 NetricsaClassic.Box(w,h,false)
-                draw.SimpleText(L("ui","styles"),"NetricsaHDNav",w-5,h/2,NetricsaClassic.NavColor(false,self:IsHovered()),TEXT_ALIGN_RIGHT,TEXT_ALIGN_CENTER)
+                NetricsaHD.DrawText(L("ui","styles"),"NetricsaHDNav",w-5,h/2,NetricsaClassic.NavColor(false,self:IsHovered()),TEXT_ALIGN_RIGHT,TEXT_ALIGN_CENTER)
                 return
             end
             if NetricsaClassic.IsActive() then NetricsaClassic.Box(w,h,false); self:SetTextColor(NetricsaClassic.NavColor(false,self:IsHovered())); return end
@@ -354,7 +587,7 @@ end
         langBtn.Paint = function(self, w, h)
             if NetricsaHD and NetricsaHD.IsActive() then
                 NetricsaClassic.Box(w,h,false)
-                draw.SimpleText(L("ui","language"),"NetricsaHDNav",w-5,h/2,NetricsaClassic.NavColor(false,self:IsHovered()),TEXT_ALIGN_RIGHT,TEXT_ALIGN_CENTER)
+                NetricsaHD.DrawText(L("ui","language"),"NetricsaHDNav",w-5,h/2,NetricsaClassic.NavColor(false,self:IsHovered()),TEXT_ALIGN_RIGHT,TEXT_ALIGN_CENTER)
                 return
             end
             if NetricsaClassic.IsActive() then NetricsaClassic.Box(w,h,false); self:SetTextColor(NetricsaClassic.NavColor(false,self:IsHovered())); return end
@@ -409,6 +642,7 @@ end
         UpdateCurrentTab(defaultTab)
         print("[Netricsa] Default tab initialized")
         NetricsaBFE.SetupFrame(NetricsaFrame,leftPanel,contentPanel,exitBtn)
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
         
         -- 🔹 ЗАПРАШИВАЕМ СТАТИСТИКУ ПРИ ОТКРЫТИИ NETRICSA
         timer.Simple(0.5, function()
@@ -422,6 +656,7 @@ end
         OpenNetricsa = OpenNetricsa,
         CloseInterface = function()
             if IsValid(NetricsaFrame) then
+                if NetricsaResume then NetricsaResume.Save(NetricsaFrame) end
                 NetricsaClassic.CloseOwnedMenu(NetricsaFrame)
                 NetricsaFrame:Remove()
                 NetricsaFrame=nil
@@ -430,6 +665,30 @@ end
         end,
         RefreshInterface = function()
             if IsValid(NetricsaFrame) and NetricsaFrame:IsVisible() and not NetricsaFrame._classicClosing and not NetricsaFrame._bfeClosing and NetricsaTabs then
+                if NetricsaNext and NetricsaNext.IsActive() then
+                    if NetricsaNext.Refresh then NetricsaNext.Refresh() end
+                    return
+                end
+                if NetricsaXbox and NetricsaXbox.IsActive() then
+                    if NetricsaXbox.Refresh then NetricsaXbox.Refresh() end
+                    return
+                end
+                if NetricsaAdvance and NetricsaAdvance.IsActive() then
+                    if NetricsaAdvance.Refresh then NetricsaAdvance.Refresh() end
+                    return
+                end
+                if NetricsaBogusDetour and NetricsaBogusDetour.IsActive() then
+                    if NetricsaBogusDetour.Refresh then NetricsaBogusDetour.Refresh() end
+                    return
+                end
+                if NetricsaBuild and NetricsaBuild.IsActive() then
+                    if NetricsaBuild.Refresh then NetricsaBuild.Refresh() end
+                    return
+                end
+                if NetricsaResume and NetricsaResume.Enabled() then
+                    NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+                    NetricsaClassic.TakeTab()
+                end
                 NetricsaTabs.SwitchTab(_G.NetricsaCurrentTab or L("tabs","strategic"))
             end
         end,

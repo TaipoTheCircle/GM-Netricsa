@@ -1,4 +1,4 @@
-GNAAR PRIMTIF, FEMME SHAMAN
+GNAAR PRIMTIF, FEMME SHAMAN DE SIRIUS
 
 
 CLASSE:      Gnaar primitif, Chaman femelle

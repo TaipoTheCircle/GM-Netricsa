@@ -1,4 +1,4 @@
-À VAPORWAVE
+À VAPORWAVE DE SIRIUS
 
 
 CLASSE:      Vaporve décapité

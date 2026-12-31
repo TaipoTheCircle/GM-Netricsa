@@ -1,4 +1,4 @@
-FEUILLES DE FEU
+FEUILLES DE FEU DE SIRIUS
 
 
 CLASSE:      Casse-feu décapité

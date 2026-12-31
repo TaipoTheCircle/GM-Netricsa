@@ -1,4 +1,4 @@
-ESSAI 1
+ESSAI 1 DE SIRIUS
 
 
 CLASSE:      Rocketeer décapité, épreuve 1

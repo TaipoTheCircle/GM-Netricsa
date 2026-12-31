@@ -1,4 +1,4 @@
-MALE GNAAR
+MALE GNAAR FROM SIRIUS
 
 
 CLASS:      Gnaar, Male

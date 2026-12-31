@@ -1,4 +1,4 @@
-ROCKÉTÉER
+ROCKÉTÉER DE SIRIUS
 
 
 CLASSE:      Rocketeer décapité

@@ -3,6 +3,20 @@ if CLIENT then
     -- 1. ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ
     -- ============================================================
     NetricsaData = NetricsaData or {}
+    -- Display-only native geometry for the procedural Gravivex world-model placeholders.
+    local gravivexPreviewModels = {
+        gravivex_collider = "models/netricsa/gravivex/collider.mdl",
+        gravivex_horizon = "models/netricsa/gravivex/horizon.mdl",
+        gravivex_rebound = "models/netricsa/gravivex/rebound.mdl",
+        gravivex_shockfront = "models/netricsa/gravivex/shockfront.mdl",
+        gravivex_stakeout = "models/netricsa/gravivex/stakeout.mdl",
+        gravivex_updraft = "models/netricsa/gravivex/updraft.mdl",
+    }
+    function NetricsaData.WeaponPreviewModel(class, original)
+        local preview = gravivexPreviewModels[class]
+        if preview and file.Exists(preview, "GAME") and util.IsValidModel(preview) then return preview end
+        return original
+    end
     -- Archived, per-player userinfo. Keep the public database API loaded even when disabled.
     CreateClientConVar("netricsa_enabled", "1", true, true, "Enable NETRICSA interface and discovery")
     function NetricsaIsEnabled()
@@ -162,7 +176,26 @@ if CLIENT then
     function PlayNetricsaSound()
         if not NetricsaIsEnabled() then return end
         local useKirill = GetConVar("netricsa_sound_kirill"):GetBool()
-        local soundName = useKirill and "netricsa/Info2.wav" or "netricsa/Info.wav"
+        local soundName = "netricsa/Info.wav"
+        if useKirill then
+            soundName = "netricsa/Info2.wav"
+        elseif STYLES and NetricsaStyle then
+            local nativeSound
+            if NetricsaStyle == STYLES.SSA then
+                nativeSound = "netricsa/notifications/ssa_info.wav"
+            elseif NetricsaStyle == STYLES["Serious Sam Alpha"] then
+                nativeSound = "netricsa/notifications/alpha_info.wav"
+            elseif NetricsaStyle == STYLES["Build Engine"] then
+                nativeSound = "netricsa/notifications/build_engine_netricsa.ogg"
+            elseif NetricsaStyle == STYLES["Next Encounter"] then
+                nativeSound = "netricsa/next_encounter/mail.wav"
+            elseif NetricsaStyle == STYLES.SSXBOX then
+                nativeSound = "netricsa/notifications/ssxbox_info.wav"
+            end
+            if nativeSound and file.Exists("sound/" .. nativeSound, "GAME") then
+                soundName = nativeSound
+            end
+        end
         surface.PlaySound(soundName)
         if useKirill then
             print("[Netricsa] 🎵 Playing Kirill sound: " .. soundName)
@@ -285,6 +318,7 @@ if CLIENT then
         local color = Color(255,255,255,255)
         local rendermode, renderfx, material, nodraw, scale = 0, 0, "", false, 1
         local aliasKey = GetNPCAliasKey(npcClass)
+        local maxHealth
 
         pcall(function()
             color = Color(net.ReadUInt(8) or 255, net.ReadUInt(8) or 255, net.ReadUInt(8) or 255, net.ReadUInt(8) or 255)
@@ -295,6 +329,7 @@ if CLIENT then
             scale = net.ReadFloat() or 1
             local receivedAlias = net.ReadString()
             if receivedAlias and receivedAlias ~= "" then aliasKey = GetNPCAliasKey(receivedAlias) end
+            if net.BytesLeft and net.BytesLeft()>=4 then local hp=tonumber(net.ReadFloat());if hp and hp>0 and hp<math.huge then maxHealth=hp end end
         end)
 
         local keyToCheck = aliasKey or npcClass
@@ -307,7 +342,8 @@ if CLIENT then
             alias = aliasKey ~= npcClass and aliasKey or nil,
             originalClasses = old and old.originalClasses or {},
             score = npcScore, color = color, rendermode = rendermode,
-            renderfx = renderfx, material = material, nodraw = nodraw, scale = scale
+            renderfx = renderfx, material = material, nodraw = nodraw, scale = scale,
+            maxHealth = maxHealth or (old and old.maxHealth)
         }
         ENEMIES[keyToCheck].originalClasses[npcClass] = true
         NetricsaData.ENEMIES = ENEMIES
@@ -484,6 +520,9 @@ end)
 
         ENEMIES = data.enemies or {}
         WEAPONS = data.weapons or {}
+        -- Migrate the old Before M4 placeholder without losing the discovered entry or read status.
+        local beforeM4=WEAPONS["weapon_vj_hlrbfr_m4"]
+        if type(beforeM4)=="table" and beforeM4.mdl=="models/vj_hlr/weapons/w_9mmar.mdl" and file.Exists("models/hlbefore/weapons/w_9mmar.mdl","GAME") then beforeM4.mdl="models/hlbefore/weapons/w_9mmar.mdl" end
         READ_STATUS = data.read or { maps = {}, enemies = {}, weapons = {} }
         stats_total_score = data.total_score or 0
 

@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+ "$basetexture" "gravivex/white"
+ "$model" "1"
+ "$nocull" "1"
+ "$color" "[0.200000 0.766667 0.850000]"
+}

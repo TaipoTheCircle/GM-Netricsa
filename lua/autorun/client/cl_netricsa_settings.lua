@@ -60,17 +60,17 @@ if CLIENT then
         pressed=pressed or middlePressed
         if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
         local frame=_G.NetricsaFrame
-        local classic=(NetricsaClassic and NetricsaClassic.IsActive()) or (NetricsaBFE and NetricsaBFE.IsActive()) or (IsValid(frame) and (frame._classicNativeClose~=nil or frame._bfeNativeClose~=nil))
+        local classic=(NetricsaClassic and NetricsaClassic.IsActive()) or (NetricsaBFE and NetricsaBFE.IsActive()) or (NetricsaShatterverse and NetricsaShatterverse.IsActive()) or (IsValid(frame) and (frame._classicNativeClose~=nil or frame._bfeNativeClose~=nil or frame._codexNativeClose~=nil))
         if classic or middlePressed then
             if IsValid(frame) and (frame._classicClosing or frame._bfeClosing) then return end
             if not pressed then return end
             if gui.IsGameUIVisible() or gui.IsConsoleVisible() then return end
-            if IsValid(frame) and frame:IsVisible() and (frame._classicNativeClose or frame._bfeNativeClose or middlePressed) then
+            if IsValid(frame) and frame:IsVisible() and (frame._classicNativeClose or frame._bfeNativeClose or frame._codexNativeClose or middlePressed) then
                 local focus=vgui.GetKeyboardFocus()
                 if IsValid(focus) and focus:GetName()=="DTextEntry" then return end
                 Netricsa_LastPress=CurTime()
                 -- Classic/BFE fire their close event when the animation finishes.
-                if middlePressed and not frame._classicNativeClose and not frame._bfeNativeClose then hook.Run("OnNetricsaClosed") end
+                if middlePressed and not frame._classicNativeClose and not frame._bfeNativeClose and not frame._codexNativeClose then hook.Run("OnNetricsaClosed") end
                 frame:Close()
                 return
             end
@@ -115,13 +115,14 @@ if CLIENT then
                     de={"Originale Classic-Oberfläche","Classic-Animationen","Classic-Modellschatten","NETRICSA nach dem Wechsel erneut öffnen."}
                 })[CurrentLang or "en"]
                 classicLabels=classicLabels or {"Original Classic interface","Classic animations","Classic model shadows","Reopen NETRICSA after changing the Classic interface."}
-                panel:CheckBox(classicLabels[1],"netricsa_classic_native")
+                local nativeLabels=({ru={"Оригинальный интерфейс","Отключи, чтобы вернуть прежний интерфейс для поддерживаемых стилей. Открой ИНЕРТАН снова."},en={"Original interface","Disable to restore the previous interface for supported styles. Reopen NETRICSA."},fr={"Interface originale","Desactiver pour restaurer l'ancienne interface des styles compatibles. Rouvrir NETRICSA."},de={"Originale Oberfläche","Deaktivieren, um die alte Oberfläche unterstützter Stile wiederherzustellen. NETRICSA erneut öffnen."}})[CurrentLang or "en"]
+                nativeLabels=nativeLabels or {"Original interface","Disable to restore the previous interface."}
+                panel:CheckBox(nativeLabels[1],"netricsa_classic_native")
+                panel:Help(nativeLabels[2])
                 panel:CheckBox(classicLabels[2],"netricsa_classic_animations")
                 panel:CheckBox(classicLabels[3],"netricsa_classic_shadows")
-                panel:Help(classicLabels[4])
                 local bfeLabels=({ru={"Оригинальный интерфейс BFE","Автовращение моделей BFE"},en={"Original BFE interface","BFE preview auto-rotation"},fr={"Interface BFE originale","Rotation automatique BFE"},de={"Originale BFE-Oberfläche","Automatische BFE-Drehung"}})[CurrentLang or "en"]
                 panel:CheckBox(CurrentLang=="ru" and "Средняя кнопка мыши открывает и закрывает ИНЕРТАН" or "Middle mouse opens/closes NETRICSA","netricsa_middle_mouse")
-                panel:CheckBox((bfeLabels or {"Original BFE interface"})[1],"netricsa_bfe_native")
                 panel:CheckBox((bfeLabels or {"","BFE preview auto-rotation"})[2],"netricsa_bfe_rotate")
                 panel:CheckBox(CurrentLang=="ru" and "Локальная музыка BFE" or "Local BFE ambience","netricsa_bfe_local_ambient")
 
@@ -187,6 +188,7 @@ if CLIENT then
     local function UT() return utilityText[CurrentLang or "en"] or utilityText.en end
     local function utilityAction(fn)
         local ok = NetricsaData and NetricsaData[fn] and NetricsaData[fn]()
+        if ok and fn=="ClearMessages" and NetricsaResume then NetricsaResume.Clear() end
         notification.AddLegacy(ok and UT().done or UT().failed,ok and NOTIFY_GENERIC or NOTIFY_ERROR,4)
     end
     hook.Add("PopulateToolMenu","Netricsa_UtilityControls",function()
@@ -194,6 +196,11 @@ if CLIENT then
             panel:ClearControls()
             panel:CheckBox(UT().enabled,"netricsa_enabled")
             panel:Help(UT().help)
+            local readingLabels=({ru={"Запоминать последнюю открытую карточку","При следующем открытии ИНЕРТАНа восстановить последний раздел и запись.","Закрывать ИНЕРТАН правой кнопкой мыши"},en={"Remember last viewed card","Resume the last section and entry when opening NETRICSA.","Right mouse button closes NETRICSA"},fr={"Mémoriser la dernière fiche","Reprendre la dernière rubrique et fiche à la réouverture.","Fermer NETRICSA avec le bouton droit"},de={"Letzten Eintrag merken","Beim Öffnen zum letzten Bereich und Eintrag zurückkehren.","NETRICSA mit rechter Maustaste schließen"}})[CurrentLang or "en"]
+            readingLabels=readingLabels or {"Remember last viewed card","Resume the last section and entry when opening NETRICSA.","Right mouse button closes NETRICSA"}
+            panel:CheckBox(readingLabels[3],"netricsa_right_mouse_close")
+            panel:CheckBox(readingLabels[1],"netricsa_remember_reading")
+            panel:Help(readingLabels[2])
             local read=panel:Button(UT().read)
             read.DoClick=function() utilityAction("ReadAllMessages") end
             local clear=panel:Button(UT().clear)
@@ -203,6 +210,17 @@ if CLIENT then
             end
         end)
     end)
+    cvars.RemoveChangeCallback("netricsa_classic_native","Netricsa_OriginalInterfaceSwitch")
+    cvars.AddChangeCallback("netricsa_classic_native",function(_,old,new)
+        if old==new or not STYLES or not NetricsaStyle then return end
+        local supported={Revolution=true,TFE=true,TSE=true,Red=true,Orange=true,Yellow=true,WX2=true,["TFE-HD"]=true,["TSE-HD"]=true,["NE-HD"]=true,SSEE=true,BFE=true,SSXBOX=true,SSA=true,SS2=true,BD=true,["Next Encounter"]=true,Oblivion=true}
+        for name,style in pairs(STYLES) do
+            if style==NetricsaStyle and supported[name] then
+                if NetricsaMain and NetricsaMain.CloseInterface then NetricsaMain.CloseInterface() end
+                break
+            end
+        end
+    end,"Netricsa_OriginalInterfaceSwitch")
     cvars.RemoveChangeCallback("netricsa_enabled","Netricsa_EnableSwitch")
     cvars.AddChangeCallback("netricsa_enabled",function(_,old,new)
         if old==new then return end

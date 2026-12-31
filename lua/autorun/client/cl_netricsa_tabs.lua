@@ -15,7 +15,46 @@ function AddSounds(btn)
         if oldClick then oldClick(self, ...) end
     end
 end
+local function CodexInset(panel, list)
+    if not (NetricsaShatterverse and NetricsaShatterverse.IsActive()) then return end
+    local scale=math.min(ScrW()/1920,ScrH()/1080)
+    local x=math.max(12,math.floor(28*scale+.5))
+    local y=math.max(8,math.floor(16*scale+.5))
+    if list then
+        local outer=math.max(4,math.floor(8*scale+.5))
+        panel:DockMargin(outer,outer,outer,0)
+    end
+    panel:DockPadding(x,y,x,y)
+end
+local function CodexWelcomePos()
+    if NetricsaShatterverse and NetricsaShatterverse.IsActive() then
+        local s=math.min(ScrW()/1920,ScrH()/1080)
+        return math.max(16,math.floor(30*s+.5)),math.max(10,math.floor(18*s+.5))
+    end
+    return 20,10
+end
+
     local function SwitchTab(tabName)
+        if NetricsaNext and NetricsaNext.IsActive() and IsValid(_G.NetricsaFrame) and _G.NetricsaFrame._nextencounter then
+            if NetricsaNext.OpenTab then NetricsaNext.OpenTab(tabName) end
+            return
+        end
+        if NetricsaXbox and NetricsaXbox.IsActive() and IsValid(_G.NetricsaFrame) and _G.NetricsaFrame._xbox then
+            if NetricsaXbox.OpenTab then NetricsaXbox.OpenTab(tabName) end
+            return
+        end
+        if NetricsaAdvance and NetricsaAdvance.IsActive() and IsValid(_G.NetricsaFrame) and _G.NetricsaFrame._advance then
+            if NetricsaAdvance.OpenTab then NetricsaAdvance.OpenTab(tabName) end
+            return
+        end
+        if NetricsaBogusDetour and NetricsaBogusDetour.IsActive() and IsValid(_G.NetricsaFrame) and _G.NetricsaFrame._bogusdetour then
+            if NetricsaBogusDetour.OpenTab then NetricsaBogusDetour.OpenTab(tabName) end
+            return
+        end
+        if NetricsaBuild and NetricsaBuild.IsActive() and IsValid(_G.NetricsaFrame) and _G.NetricsaFrame._build then
+            if NetricsaBuild.OpenTab then NetricsaBuild.OpenTab(tabName) end
+            return
+        end
         -- No new controls / card changes after a Classic close request.
         if IsValid(_G.NetricsaFrame) and (_G.NetricsaFrame._classicClosing or _G.NetricsaFrame._bfeClosing) then return end
         print("[Netricsa] SwitchTab called with:", tabName)
@@ -27,9 +66,25 @@ end
         end
         if NetricsaBFE.IsActive() and _G.NetricsaCurrentTab~=tabName then NetricsaBFE.DismissMenu(_G.NetricsaFrame) end
         _G.NetricsaCurrentTab = tabName
+        if NetricsaResume and NetricsaResume.Enabled() then
+            for _,k in ipairs({"tactical","strategic","weapons","enemies","fractions","planets","statistics"}) do
+                if tabName==L("tabs",k) then NetricsaClassic.Record(k,nil);break end
+            end
+        end
         print("[Netricsa] Clearing contentPanel")
         contentPanel:Clear()
         contentPanel._hdList=nil;contentPanel._hdBottom=nil
+        if NetricsaPrototype and NetricsaPrototype.IsActive() and NetricsaPrototype.BuildTab(contentPanel,tabName) then return end
+        if NetricsaAlpha and NetricsaAlpha.IsActive() and NetricsaAlpha.BuildTab(contentPanel,tabName) then return end
+        if NetricsaJackoverse and NetricsaJackoverse.IsActive() and NetricsaJackoverse.BuildTab(contentPanel,tabName) then return end
+        if NetricsaIHRB and NetricsaIHRB.IsActive() and NetricsaIHRB.BuildTab(contentPanel,tabName) then return end
+        if NetricsaMediEvil and NetricsaMediEvil.IsActive() and NetricsaMediEvil.BuildTab(contentPanel,tabName) then return end
+        if NetricsaHLNative and NetricsaHLNative.IsActive() and NetricsaHLNative.BuildTab(contentPanel,tabName) then return end
+        if NetricsaQ4Native and NetricsaQ4Native.IsActive() and NetricsaQ4Native.BuildTab(contentPanel,tabName) then return end
+        if NetricsaSS2 and NetricsaSS2.IsActive() and NetricsaSS2.BuildTab(contentPanel,tabName) then return end
+        if NetricsaAraxer and NetricsaAraxer.IsActive() and NetricsaAraxer.BuildTab(contentPanel,tabName) then return end
+        if NetricsaOblivion and NetricsaOblivion.IsActive() and NetricsaOblivion.BuildTab(contentPanel,tabName) then return end
+        if NetricsaShatterverse and NetricsaShatterverse.IsActive() and NetricsaShatterverse.BuildTab(contentPanel,tabName) then return end
 
         if tabName == L("tabs","tactical") then
             print("[Netricsa] Creating tactical tab content")
@@ -44,6 +99,7 @@ end
             listPanel:Dock(TOP)
             listPanel:SetTall(200)
             NetricsaBFE.TopPanel(listPanel)
+            CodexInset(listPanel,true)
             local upMat = Material(NetricsaStyle.up or "netricsa/up_bg.png", "noclamp smooth")
             listPanel.Paint = function(self, w, h)
                 if not NetricsaBFE.Panel(self,w,h,false) then
@@ -51,7 +107,8 @@ end
                     surface.SetMaterial(upMat)
                     surface.DrawTexturedRect(0, 0, w, h)
                 end
-                draw.SimpleText(L("ui","welcome"), NetricsaBFE.Font("title"), 20, 10, style.color, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
+                local welcomeX,welcomeY=CodexWelcomePos()
+                draw.SimpleText(L("ui","welcome"), NetricsaBFE.Font("title"), welcomeX, welcomeY, style.color, TEXT_ALIGN_LEFT, TEXT_ALIGN_TOP)
             end
 
             local scroll = vgui.Create("DScrollPanel", listPanel)
@@ -89,6 +146,7 @@ end
                 surface.DrawTexturedRect(0, 0, w, h)
             end
 
+            CodexInset(textPanel,false)
             local descBox = NetricsaBFE.CreateDescription(textPanel)
             descBox:Dock(FILL)
             descBox:SetVerticalScrollbarEnabled(true)
@@ -117,6 +175,7 @@ end
             mapListPanel:Dock(TOP)
             mapListPanel:SetTall(200)
             NetricsaBFE.TopPanel(mapListPanel)
+            CodexInset(mapListPanel,true)
             local upMat = Material(NetricsaStyle.up or "netricsa/up_bg.png", "noclamp smooth")
             mapListPanel.Paint = function(self, w, h)
                 if NetricsaBFE.Panel(self,w,h,false) then return end
@@ -148,9 +207,7 @@ end
                 end
                 local levelImagePath = "levels/" .. mapToShow .. ".png"
                 if file.Exists("materials/" .. levelImagePath, "GAME") then
-                    surface.SetDrawColor(255,255,255,255)
-                    surface.SetMaterial(Material(levelImagePath, "noclamp smooth"))
-                    surface.DrawTexturedRect(0, 0, w, h)
+                    NetricsaStaticFrame.Draw(levelImagePath,Material(levelImagePath,"noclamp smooth"),0,0,w,h)
                 else
                     surface.SetDrawColor(255,0,0,255)
                     surface.DrawRect(0, 0, w, h)
@@ -171,6 +228,7 @@ end
                 surface.DrawTexturedRect(0, 0, w, h)
             end
 
+            CodexInset(textPanel,false)
             local descBox = NetricsaBFE.CreateDescription(textPanel)
             descBox:Dock(FILL)
             descBox:SetVerticalScrollbarEnabled(true)
@@ -209,7 +267,7 @@ end
                     else
                         color = style.color
                     end
-                    draw.SimpleText(displayName, NetricsaBFE.Font("text"), 5, h/2, NetricsaBFE.ListColor(color,bottomPanel.CurrentMap==mapName,self:IsHovered()),
+                    local drawEntry=NetricsaHD and NetricsaHD.DrawText or draw.SimpleText; drawEntry(displayName, NetricsaBFE.Font("text"), 5, h/2, NetricsaBFE.ListColor(color,bottomPanel.CurrentMap==mapName,self:IsHovered()),
                         TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
                 end
                 btn._hdEntryKey=mapName
@@ -467,6 +525,7 @@ end
                 surface.DrawTexturedRect(0, 0, w, h)
             end
 
+            CodexInset(textPanel,false)
             local descBox = NetricsaBFE.CreateDescription(textPanel)
             descBox:Dock(FILL)
             descBox:SetVerticalScrollbarEnabled(true)
@@ -477,6 +536,7 @@ end
             descBox:SetText(L("ui","select_enemy"))
 
 NetricsaBFE.InstallModel(modelPanel,"npc")
+if NetricsaNPCWeaponPreview then NetricsaNPCWeaponPreview.Install(modelPanel) end
 local function OpenEnemy(npcClass)
     local aliasKey = NetricsaData.GetNPCAliasKey(npcClass)
     local keyToCheck = aliasKey or npcClass
@@ -501,6 +561,7 @@ local function OpenEnemy(npcClass)
     end
     
     local displayModel = entData.mdl or "models/props_c17/oildrum001.mdl"
+    if RF2ResolvePaintedPreview then displayModel=RF2ResolvePaintedPreview(npcClass,displayModel) end
     local butterflyPreview = (npcClass == "npc_tes_si_butterfly" or keyToCheck == "npc_tes_si_butterfly")
         and file.Exists("models/netricsa/tes_si_butterfly_preview.mdl", "GAME")
     if butterflyPreview then
@@ -508,6 +569,7 @@ local function OpenEnemy(npcClass)
     end
     modelPanel:SetModel(displayModel)
     local ent = modelPanel:GetEntity()
+    local poseOK = false
     if IsValid(ent) then
         -- Old generic camera remains unchanged for every other edition.
         if not NetricsaBFE.UseMeasuredModel() then
@@ -547,56 +609,15 @@ local function OpenEnemy(npcClass)
         end
 
         -- Анимации
-        local specialAnim = SPECIAL_ANIMATIONS[keyToCheck]
-        local seq = -1
-        local specialZero = false
-        
-        if specialAnim then
-            if specialAnim.allowZero then
-                -- Scoped opt-in: zero is a valid native sequence index.
-                seq = ent:LookupSequence(specialAnim.sequence)
-                if type(seq) ~= "number" or seq < 0 then
-                    seq = ent:LookupSequence(specialAnim.fallback)
-                end
-                if type(seq) ~= "number" then seq = -1 end
-                specialZero = seq == 0
-            else
-                seq = ent:LookupSequence(specialAnim.sequence) or ent:LookupSequence(specialAnim.fallback)
-            end
-        end
-        
-        if seq <= 0 and not specialZero then
-            seq = ent:SelectWeightedSequence(ACT_FLY) or ent:LookupSequence("fly")
-            if seq <= 0 then
-                seq = ent:SelectWeightedSequence(ACT_WALK) or ent:LookupSequence("walk")
-            end
-            if seq <= 0 then
-                seq = ent:SelectWeightedSequence(ACT_RUN) or ent:LookupSequence("run")
-            end
-            if seq <= 0 then
-                seq = ent:SelectWeightedSequence(ACT_IDLE) or ent:LookupSequence("idle")
-            end
-        end
-        
-        if seq > 0 or specialZero then
-            ent:ResetSequence(seq)
-        else
-            local ragdollSeq = ent:LookupSequence("ragdoll")
-            local meltflySeq = ent:LookupSequence("meltfly")
-            local sequenceCount = ent:GetSequenceCount() or 0
-
-            for i = 0, sequenceCount - 1 do
-                if i ~= ragdollSeq and i ~= meltflySeq then
-                    seq = i
-                    break
-                end
-            end
-            ent:ResetSequence(seq)
-        end
+        poseOK = NetricsaPreviewPose.ApplyPanel(modelPanel,ent,keyToCheck,.23)
     end
     
-    if IsValid(ent) and NetricsaBFE.UseMeasuredModel() then NetricsaBFE.BeginModel(modelPanel,ent,npcClass) end
+    if NetricsaNPCWeaponPreview then
+        if IsValid(ent) and poseOK then NetricsaNPCWeaponPreview.Refresh(modelPanel,ent,npcClass) else NetricsaNPCWeaponPreview.Clear(modelPanel) end
+    end
+    if IsValid(ent) and poseOK and NetricsaBFE.UseMeasuredModel() then NetricsaBFE.BeginModel(modelPanel,ent,npcClass) end
     local desc = NetricsaData.LoadDescription(keyToCheck) or "No data available."
+    if NetricsaHD and NetricsaHD.ExtendedDescription then desc=NetricsaHD.ExtendedDescription(desc,npcClass,entData) end
     NetricsaUtils.SetAnimatedText(descBox, desc, 10, 0.005)
 end
 
@@ -616,7 +637,7 @@ end
                     else
                         color = NetricsaStyle.color
                     end
-                    draw.SimpleText(displayName, NetricsaBFE.Font("text"), 5, h/2, NetricsaBFE.ListColor(color,bottomPanel.CurrentEnemy==npcClass,self:IsHovered()),
+                    local drawEntry=NetricsaHD and NetricsaHD.DrawText or draw.SimpleText; drawEntry(displayName, NetricsaBFE.Font("text"), 5, h/2, NetricsaBFE.ListColor(color,bottomPanel.CurrentEnemy==npcClass,self:IsHovered()),
                         TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
                 end
                 btn._bfeEntryKey="npc:"..npcClass
@@ -636,6 +657,7 @@ end
             fracListPanel:Dock(TOP)
             fracListPanel:SetTall(200)
             NetricsaBFE.TopPanel(fracListPanel)
+            CodexInset(fracListPanel,true)
             local upMat = Material(NetricsaStyle.up or "netricsa/up_bg.png", "noclamp smooth")
             fracListPanel.Paint = function(self, w, h)
                 if NetricsaBFE.Panel(self,w,h,false) then return end
@@ -669,7 +691,7 @@ end
                         local mat=Material(imgPath,"noclamp smooth")
                         if NetricsaHD and NetricsaHD.IsActive() then NetricsaHD.DrawImage(imgPath,mat,w,h)
                         elseif NetricsaBFE.IsActive() and not mat:IsError() then NetricsaBFE.DrawScanImage(self,imgPath,mat,w,h)
-                        else surface.SetMaterial(mat);surface.DrawTexturedRect(0,0,w,h) end
+                        else NetricsaStaticFrame.Draw(imgPath,mat,0,0,w,h) end
                     else
                         draw.SimpleText("No Image", NetricsaBFE.Font("text"), w/2, h/2, Color(255,0,0), TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
                     end
@@ -688,6 +710,7 @@ end
                 surface.DrawTexturedRect(0,0,w,h)
             end
 
+            CodexInset(textPanel,false)
             local descBox = NetricsaBFE.CreateDescription(textPanel)
             descBox:Dock(FILL)
             descBox:SetVerticalScrollbarEnabled(true)
@@ -719,7 +742,7 @@ end
                 btn:SetTall(NetricsaBFE.ListRow())
                 btn:SetText("")
                 btn.Paint = function(self,w,h)
-                    draw.SimpleText(displayName or fracName,NetricsaBFE.Font("text"),5,h/2,NetricsaBFE.ListColor(NetricsaStyle.color,bottomPanel.CurrentFrac==fracName,self:IsHovered()),TEXT_ALIGN_LEFT,TEXT_ALIGN_CENTER)
+                    local drawEntry=NetricsaHD and NetricsaHD.DrawText or draw.SimpleText; drawEntry(displayName or fracName,NetricsaBFE.Font("text"),5,h/2,NetricsaBFE.ListColor(NetricsaStyle.color,bottomPanel.CurrentFrac==fracName,self:IsHovered()),TEXT_ALIGN_LEFT,TEXT_ALIGN_CENTER)
                 end
                 btn._bfeEntryKey="faction:"..fracName
                  btn.DoClick = function() OpenFraction(fracName) end
@@ -742,6 +765,7 @@ elseif tabName == L("tabs","planets") then
     planetListPanel:Dock(TOP)
     planetListPanel:SetTall(200)
             NetricsaBFE.TopPanel(planetListPanel)
+            CodexInset(planetListPanel,true)
     local upMat = Material(NetricsaStyle.up or "netricsa/up_bg.png", "noclamp smooth")
     planetListPanel.Paint = function(self, w, h)
         if NetricsaBFE.Panel(self,w,h,false) then return end
@@ -770,7 +794,7 @@ elseif tabName == L("tabs","planets") then
         local planet = bottomPanel.CurrentPlanet
         if planet then
             -- Используем полное имя файла (ss_planet_earth.png)
-            local imgPath = "ssplanets/" .. planet .. ".png"
+            local imgPath = NetricsaPlanetFrame.Path(planet)
             
             -- Проверяем существует ли файл
             if file.Exists("materials/" .. imgPath, "GAME") then
@@ -783,7 +807,9 @@ elseif tabName == L("tabs","planets") then
                         NetricsaHD.DrawImage(imgPath,mat,w,h)
                     elseif NetricsaBFE.IsActive() then
                         NetricsaBFE.DrawScanImage(self,imgPath,mat,w,h)
-                    else surface.DrawTexturedRect(0,0,w,h) end
+                    else
+                        NetricsaStaticFrame.Draw(imgPath,mat,0,0,w,h)
+                    end
                 else
                     -- Заглушка если материал не создался
                     surface.SetDrawColor(50,50,50,255)
@@ -818,6 +844,7 @@ elseif tabName == L("tabs","planets") then
         surface.DrawTexturedRect(0,0,w,h)
     end
 
+    CodexInset(textPanel,false)
     local descBox = NetricsaBFE.CreateDescription(textPanel)
     descBox:Dock(FILL)
     descBox:SetVerticalScrollbarEnabled(true)
@@ -894,7 +921,7 @@ elseif tabName == L("tabs","planets") then
                 else
                     color = NetricsaStyle.color
                 end
-                draw.SimpleText(displayName,NetricsaBFE.Font("text"),5,h/2,NetricsaBFE.ListColor(color,bottomPanel.CurrentPlanet==planetName,self:IsHovered()),
+                local drawEntry=NetricsaHD and NetricsaHD.DrawText or draw.SimpleText; drawEntry(displayName,NetricsaBFE.Font("text"),5,h/2,NetricsaBFE.ListColor(color,bottomPanel.CurrentPlanet==planetName,self:IsHovered()),
                     TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
             end
             btn._bfeEntryKey="planet:"..planetName
@@ -1103,6 +1130,7 @@ end
                 surface.DrawTexturedRect(0, 0, w, h)
             end
 
+            CodexInset(textPanel,false)
             local descBox = NetricsaBFE.CreateDescription(textPanel)
             descBox:Dock(FILL)
             descBox:SetVerticalScrollbarEnabled(true)
@@ -1123,7 +1151,7 @@ end
                 if NetricsaBFE.IsActive() then
                     local mdl=NetricsaBFE.WeaponModel(class,data.mdl)
                     if mdl then modelPanel:SetModel(mdl) else NetricsaBFE.BeginEmpty(modelPanel,class) end
-                else modelPanel:SetModel(data.mdl or "models/weapons/w_pistol.mdl") end
+                else modelPanel:SetModel(NetricsaData.WeaponPreviewModel(class,data.mdl) or "models/weapons/w_pistol.mdl") end
                 local ent = modelPanel:GetEntity()
                 if IsValid(ent) then
                     if NetricsaBFE.UseMeasuredModel() then
@@ -1152,7 +1180,7 @@ end
                     else
                         color = NetricsaStyle.color
                     end
-                    draw.SimpleText(displayName, NetricsaBFE.Font("text"), 5, h/2, NetricsaBFE.ListColor(color,bottomPanel.CurrentWeapon==class,self:IsHovered()), TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
+                    local drawEntry=NetricsaHD and NetricsaHD.DrawText or draw.SimpleText; drawEntry(displayName, NetricsaBFE.Font("text"), 5, h/2, NetricsaBFE.ListColor(color,bottomPanel.CurrentWeapon==class,self:IsHovered()), TEXT_ALIGN_LEFT, TEXT_ALIGN_CENTER)
                 end
                 btn._bfeEntryKey="weapon:"..class
                  btn.DoClick = function() OpenWeapon(class) end
@@ -1207,9 +1235,7 @@ end
                 local mapToShow = game.GetMap()
                 local levelImagePath = "levels/" .. mapToShow .. ".png"
                 if file.Exists("materials/" .. levelImagePath, "GAME") then
-                    surface.SetDrawColor(255,255,255,255)
-                    surface.SetMaterial(Material(levelImagePath, "noclamp smooth"))
-                    surface.DrawTexturedRect(0, 0, w, h)
+                    NetricsaStaticFrame.Draw(levelImagePath,Material(levelImagePath,"noclamp smooth"),0,0,w,h)
                 else
                     surface.SetDrawColor(100,100,100,255)
                     surface.DrawRect(0, 0, w, h)
@@ -1251,6 +1277,11 @@ statsPanel.Paint = function(self, w, h)
     
     local foundSecrets = (stats_secrets or 0)
     local totalSecrets = (stats_secrets_total or 0)
+    local mapFound, mapTotal = hook.Run("Netricsa_MapSecrets")
+    if isnumber(mapFound) and isnumber(mapTotal) and mapTotal >= 0 then
+        totalSecrets = math.max(0, math.floor(mapTotal))
+        foundSecrets = math.Clamp(math.floor(mapFound), 0, totalSecrets)
+    end
     
     local totalScore = NetricsaData.GetTotalScore() or 0 -- НОВОЕ: получаем очки
     NetricsaData.GetNPCAliasKey = GetNPCAliasKey

@@ -1,4 +1,4 @@
-TOXIQUEQUIDE
+BULLSQUID VENIMEUX DE XEN
 
 
 CLASSE:      Mutant de calmars, acide

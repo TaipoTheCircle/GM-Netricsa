@@ -1,4 +1,4 @@
-BOMBRE
+BOMBRE DE SIRIUS
 
 
 CLASSE:      Bombard décapité

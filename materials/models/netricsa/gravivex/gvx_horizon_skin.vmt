@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+ "$model" "1"
+	"$basetexture" "gravivex/weapons/horizon"
+	"$envmap" "gravivex/studio"
+	"$envmapmask" "gravivex/weapons/horizon_m"
+	"$envmaptint" "[.3 .3 .3]"
+	"$nocull" "1"
+}

@@ -1,4 +1,4 @@
-MÉTHODES DE COLT
+MÉTHODES DE COLT DE SIRIUS
 
 
 CLASSE:      Colt Handler décapité

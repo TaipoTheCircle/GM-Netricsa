@@ -43,9 +43,11 @@ local function restore()
     previous, previousCursor = nil, nil
 end
 local function ownedPanel()
+    if (NetricsaMediEvil and NetricsaMediEvil.IsActive()) or (NetricsaHLNative and NetricsaHLNative.IsActive()) or (NetricsaQ4Native and NetricsaQ4Native.IsActive()) then return end
+    if (NetricsaNext and NetricsaNext.IsActive()) or (NetricsaXbox and NetricsaXbox.IsActive()) or (NetricsaAdvance and NetricsaAdvance.IsActive()) or (NetricsaBuild and NetricsaBuild.IsActive()) or (NetricsaOblivion and NetricsaOblivion.IsActive()) then return end
     -- BFE uses the operating-system cursor; prepare() restores any previous
     -- Classic cursor ownership immediately on a hot style switch.
-    if (NetricsaBFE and NetricsaBFE.IsActive()) or (NetricsaHD and NetricsaHD.IsActive()) then return end
+    if (NetricsaBFE and NetricsaBFE.IsActive()) or (NetricsaHD and NetricsaHD.IsActive()) or (NetricsaShatterverse and NetricsaShatterverse.IsActive()) or (NetricsaJackoverse and NetricsaJackoverse.IsActive()) or (NetricsaPrototype and NetricsaPrototype.IsActive()) or (NetricsaAlpha and NetricsaAlpha.IsActive()) or (NetricsaBogusDetour and NetricsaBogusDetour.IsActive()) then return end
     if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
     if not IsValid(NetricsaFrame) or not NetricsaFrame:IsVisible() then return end
     if gui.IsGameUIVisible() or gui.IsConsoleVisible() or not materialForStyle() then return end
@@ -123,36 +125,8 @@ end
 -- HUD отрисовка (Score, Mail, Scan Text)
 hook.Add("HUDPaint", "NetricsaScoreIcon", function()
     if IsNetricsaHidden() then return end
-    if not NetricsaData or not NetricsaStyle or not NetricsaStyle.score then return end
-    
-    local totalScore = NetricsaData.GetTotalScore and NetricsaData.GetTotalScore() or 0
-    
-    local iconMat = Material(NetricsaStyle.score, "noclamp smooth")
-    
-    local texW = iconMat and iconMat:Width() or 0
-    local texH = iconMat and iconMat:Height() or 0
-    if texW <= 0 or texH <= 0 then
-        texW, texH = 64, 64
-    end
-    
-    local maxSize = 160
-    local scale = math.min(maxSize / texW, maxSize / texH)
-    local drawW, drawH = math.floor(texW * scale), math.floor(texH * scale)
-    
-    local x = 20
-    local y = 20
-    
-    surface.SetDrawColor(255, 255, 255, 255)
-    surface.SetMaterial(iconMat)
-    surface.DrawTexturedRect(x, y, drawW, drawH)
-    
-    local cx, cy = x + drawW / 2, y + drawH / 2
-    local scoreText = tostring(totalScore)
-    
-    draw.SimpleText(scoreText, "NetricsaTitle", cx + 1, cy + 1, 
-        Color(0, 0, 0, 180), TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
-    draw.SimpleText(scoreText, "NetricsaTitle", cx, cy, 
-        NetricsaStyle.color or Color(255, 255, 0), TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
+    if not NetricsaData or not NetricsaStyle or not NetricsaStyleHUD then return end
+    NetricsaStyleHUD.DrawScore(NetricsaData.GetTotalScore and NetricsaData.GetTotalScore() or 0)
 end)
 
 hook.Add("HUDPaint","NetricsaScanText",function()
@@ -170,66 +144,59 @@ end)
 
 hook.Add("HUDPaint", "NetricsaMailIcon", function()
     if IsNetricsaHidden() then return end
-    if not NetricsaData or not NetricsaStyle or not NetricsaStyle.mail then return end
-
+    if not NetricsaData or not NetricsaStyle or not NetricsaStyleHUD then return end
     local unread = 0
     if NetricsaData.GetUnreadCount then
         unread = NetricsaData.GetUnreadCount("maps") + NetricsaData.GetUnreadCount(L("tabs","enemies")) + NetricsaData.GetUnreadCount(L("tabs","weapons"))
     end
-    if unread <= 0 then return end
-
-    local iconMat = Material(NetricsaStyle.mail, "noclamp smooth")
-
-    local texW = iconMat and iconMat:Width() or 0
-    local texH = iconMat and iconMat:Height() or 0
-    if texW <= 0 or texH <= 0 then
-        texW, texH = 64, 64
-    end
-
-    local maxSize = 160
-    local scale = math.min(maxSize / texW, maxSize / texH)
-    local drawW, drawH = math.floor(texW * scale), math.floor(texH * scale)
-
-    local x = ScrW() - drawW - 20
-    local y = 20
-
-    local alpha = math.abs(math.sin(CurTime() * 3)) * 255
-
-    surface.SetDrawColor(255, 255, 255, alpha)
-    surface.SetMaterial(iconMat)
-    surface.DrawTexturedRect(x, y, drawW, drawH)
-
-    local cx, cy = x + drawW / 2, y + drawH / 2
-    draw.SimpleText(unread, "NetricsaTitle", cx + 1, cy + 1, Color(0, 0, 0, alpha / 2),
-        TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
-    draw.SimpleText(unread, "NetricsaTitle", cx, cy, Color(255, 0, 0, alpha),
-        TEXT_ALIGN_CENTER, TEXT_ALIGN_CENTER)
+    NetricsaStyleHUD.DrawMail(unread)
 end)
 
+-- One startup briefing per map load, independent of unread flags or saved reading.
+NetricsaStartMessage=NetricsaStartMessage or {}
+local Start=NetricsaStartMessage
+function Start.Begin(map)
+    Start.pending=type(map)=="string" and map~="" and map or nil
+    Start.presented=false
+end
+function Start.Prepare(frame)
+    local map=Start.pending
+    local d=NetricsaData
+    local c=NetricsaClassic
+    if not map or map~=game.GetMap() or not d or not c or not d.SAVED_MAPS then return false end
+    -- Current map is visited now; all standard readers must be able to find it.
+    if d.SAVED_MAPS[map]==nil then d.SAVED_MAPS[map]=true end
+    c.pendingTab="strategic";c.pendingKind="strategic";c.pendingCard=map
+    -- Native readers (Xbox/Next Encounter/Advance/Bogus/Build Engine)
+    -- consume this same shape as their normal restore, without saved scroll.
+    frame._netricsaResumeRestore={kind="strategic",card=map,scroll=0,listScroll=0}
+    frame._netricsaStartBriefing=true
+    Start.pending=nil;Start.presented=true
+    return true
+end
+function Start.ShouldAutoOpen(allow,unread)
+    if not allow or Start.presented then return false end
+    return Start.pending~=nil or (tonumber(unread) or 0)>0
+end
 hook.Add("InitPostEntity", "NetricsaAutoOpen", function()
-    timer.Simple(2, function()
-        if not IsValid(LocalPlayer()) then return end
-        if not NetricsaData then return end
-
-        timer.Simple(0.2, function()
-            if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
-            local cvar = GetConVar("netricsa_auto_open")
-            local shouldOpen = (not cvar) or cvar:GetBool()
-
-            local unread = 0
-            if NetricsaData.GetUnreadCount then
-                unread = NetricsaData.GetUnreadCount("maps") + NetricsaData.GetUnreadCount(L("tabs","enemies")) + NetricsaData.GetUnreadCount(L("tabs","weapons"))
-            end
-
-            if shouldOpen and unread > 0 and NetricsaMain and NetricsaMain.OpenNetricsa then
-                print("[Netricsa] Auto-opening interface after InitPostEntity (unread: " .. unread .. ")")
-                NetricsaMain.OpenNetricsa()
-            elseif unread == 0 then
-                print("[Netricsa] Skipping auto-open: no new notifications")
-            end
-        end)
+    Start.Begin(game.GetMap())
+    timer.Simple(2.2, function()
+        if not IsValid(LocalPlayer()) or not NetricsaData then return end
+        if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
+        local cvar=GetConVar("netricsa_auto_open")
+        local shouldOpen=(not cvar) or cvar:GetBool()
+        local unread=0
+        if NetricsaData.GetUnreadCount then
+            unread=NetricsaData.GetUnreadCount("maps")+NetricsaData.GetUnreadCount(L("tabs","enemies"))+NetricsaData.GetUnreadCount(L("tabs","weapons"))
+        end
+        if Start.ShouldAutoOpen(shouldOpen,unread) and NetricsaMain and NetricsaMain.OpenNetricsa then
+            print("[Netricsa] Opening current map briefing")
+            NetricsaMain.OpenNetricsa()
+        end
     end)
 end)
+
+
 
 local SamVoicePlayed = false
 

@@ -1,4 +1,4 @@
-GNAAR PRIMTIF, MAL
+GNAAR PRIMTIF, MAL DE SIRIUS
 
 
 CLASSE:      Gnaar primitif, Homme

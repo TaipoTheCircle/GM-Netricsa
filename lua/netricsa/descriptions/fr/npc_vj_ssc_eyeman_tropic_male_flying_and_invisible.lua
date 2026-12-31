@@ -1,4 +1,4 @@
-GNAAR TROPIQUE, MALE
+GNAAR TROPIQUE, MALE DE SIRIUS
 
 
 CLASSE:      Gnaar tropical, Homme

@@ -1,4 +1,4 @@
-BOISLANDE BOMBERMAN
+BOISLANDE BOMBERMAN DE SIRIUS
 
 
 CLASSE:      Bomberman boisé décapité

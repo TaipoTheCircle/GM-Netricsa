@@ -169,7 +169,7 @@ STYLES = {
         color   = Color(248, 224, 0)
     },
 
-    NE = {
+    ["Next Encounter"] = {
         grid    = "netricsa/grid_alt11.png",
         model   = "netricsa/model_bg_alt11.png",
         text    = "netricsa/text_bg_alt11.png",
@@ -244,7 +244,7 @@ STYLES = {
         color   = Color(24, 52, 96)
     },
 
-    MineCraft = {
+    ["Araxer's Bestiary"] = {
         grid    = "netricsa/grid_alt16.png",
         model   = "netricsa/model_bg_alt16.png",
         text    = "netricsa/text_bg_alt16.png",
@@ -256,7 +256,7 @@ STYLES = {
         up       = "netricsa/up_bg_alt16.png",
         score   = "netricsa/score_bg_alt16.png",
         cursor  = "netricsa/cursor.png",
-        color   = Color(213, 232, 208)
+        color   = Color(239, 216, 171)
      },
 
     SSEE = {
@@ -289,7 +289,7 @@ STYLES = {
         color   = Color(191,172,26)
      },
 
-    OBLIVION = {
+    Oblivion = {
         grid    = "netricsa/grid_alt19.png",
         model   = "netricsa/model_bg_alt19.png",
         text    = "netricsa/text_bg_alt19.png",
@@ -358,7 +358,31 @@ STYLES["TFE-HD"]=HDStyle(STYLES.TFE,Color(92,235,77))
 STYLES["TSE-HD"]=HDStyle(STYLES.TSE,Color(145,188,207))
 STYLES["NE-HD"].color=Color(207,133,187)
 
+STYLES["Build Engine"]=HDStyle(STYLES.Revolution,Color(126,233,225))
+STYLES.Shatterverse=HDStyle(STYLES.Revolution,Color(242,205,49))
+for _,k in ipairs({"grid","text","content","left","model","up"})do STYLES.Shatterverse[k]="netricsa/shatterverse/panel.png" end
+
+STYLES.Jackoverse=HDStyle(STYLES.Revolution,Color(239,111,35))
+
+STYLES["NETRISCA v2.01"]=HDStyle(STYLES.Revolution,Color(0,221,255))
+
+STYLES["Serious Sam Alpha"]=HDStyle(STYLES.TFE,Color(52,255,42))
+STYLES["HD Beta"]=HDStyle(STYLES["TSE-HD"],Color(219,219,219))
+STYLES["HD Beta"].bg="netricsa/hd_beta/netricsa.png"
+
+STYLES["MediEvil: Resurrection"]=HDStyle(STYLES.Oblivion,Color(113,69,27))
+
+STYLES["I Hate Running Backwards"]=HDStyle(STYLES.Revolution,Color(220,43,51))
+STYLES["I Hate Running Backwards"].bg="netricsa/ihrb/tomb_background.png"
+
 local STYLE_FILE = "netricsa_style.txt"
+
+local function NormalizeNetricsaStyle(name)
+    if name == "OBLIVION" then return "Oblivion" end
+    if name == "NE" then return "Next Encounter" end
+    if name == "MineCraft" or name == "Minecraft" then return "Araxer's Bestiary" end
+    return name
+end
 
 local function SaveNetricsaStyle(name)
     file.Write(STYLE_FILE, name)
@@ -367,6 +391,9 @@ end
 local function LoadNetricsaStyle()
     if file.Exists(STYLE_FILE, "DATA") then
         local saved = string.Trim(file.Read(STYLE_FILE, "DATA") or "")
+        local canonical = NormalizeNetricsaStyle(saved)
+        if canonical ~= saved then SaveNetricsaStyle(canonical) end
+        saved = canonical
         if STYLES[saved] then
             NetricsaStyle = STYLES[saved]
             return
@@ -377,6 +404,7 @@ end
 
     -- публичная функция смены стиля
 function SetNetricsaStyle(name)
+    name = NormalizeNetricsaStyle(name)
     if STYLES[name] then
         NetricsaStyle = STYLES[name]
         SaveNetricsaStyle(name)

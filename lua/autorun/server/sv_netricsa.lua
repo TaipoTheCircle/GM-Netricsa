@@ -226,6 +226,14 @@ local SPECIAL_BODYGROUP_OVERRIDES = {
 
 
     -- 🔹 ФУНКЦИИ АЛИАСОВ
+local function GetNetricsaCardClass(npc)
+    local class = npc:GetClass()
+    if class == "npc_combine_s" and string.lower(npc:GetModel() or "") == "models/player/ndord/automaton_soldier_npc.mdl" then
+        return "npc_automaton"
+    end
+    return class
+end
+
     local function GetNPCAlias(npcClass)
 if not npcClass then return npcClass end
 return NPC_ALIASES[npcClass] or npcClass
@@ -246,11 +254,11 @@ return SPECIAL_BODYGROUP_OVERRIDES[npcClass] or {}
     end
 
     -- 🔹 ФУНКЦИЯ ПОЛУЧЕНИЯ ДАННЫХ NPC
-    local function GetNetricsaNPCData(npc)
+    local function ReadNetricsaAppearance(npc)
 if not IsValid(npc) then return nil end
 
 local data = {
-    class = npc:GetClass(),
+    class = GetNetricsaCardClass(npc),
     mdl = npc:GetModel() or "",
     skin = npc:GetSkin() or 0,
     bodygroups = {},
@@ -263,9 +271,13 @@ local data = {
 }
 
 -- Получаем bodygroup
-local numBGs = npc:GetNumBodyGroups() or 0
+local numBGs = npc:GetNumBodyGroups()
+if type(numBGs) ~= "number" or numBGs < 0 or numBGs > 255 or numBGs % 1 ~= 0 or data.mdl == "" then return nil end
 for i = 0, numBGs - 1 do
-    data.bodygroups[i+1] = npc:GetBodygroup(i) or 0
+    local bg = npc:GetBodygroup(i)
+    local count = npc:GetBodygroupCount(i)
+    if type(bg) ~= "number" or bg < 0 or bg > 255 or bg % 1 ~= 0 or (type(count)=="number" and count>0 and bg>=count) then return nil end
+    data.bodygroups[i+1] = bg
 end
 
 -- Получаем цвет
@@ -290,46 +302,56 @@ return data
     end
 
 -- 🔹 [ДОБАВИТЬ] Функция получения данных DrGBase NPC
-local function GetDrGBaseData(ent)
-    if not IsValid(ent) then return nil end
-    
-    local data = {
-class = ent:GetClass(),
-mdl = ent:GetModel() or "",
-skin = ent:GetSkin() or 0,
-bodygroups = {},
-color = {r = 255, g = 255, b = 255, a = 255},
-rendermode = 0,
-renderfx = 0,
-material = "",
-nodraw = false,
-scale = 1
-    }
-    
-    -- Получаем bodygroup
-    local numBGs = ent:GetNumBodyGroups() or 0
-    for i = 0, numBGs - 1 do
-data.bodygroups[i+1] = ent:GetBodygroup(i) or 0
-    end
-    
-    -- Получаем цвет
-    if ent.GetRenderColor then
-local r, g, b, a = ent:GetRenderColor()
-data.color = {r = r or 255, g = g or 255, b = b or 255, a = a or 255}
-    else
-local col = ent:GetColor()
-if col and type(col) == "table" and col.r then
-    data.color = {r = col.r, g = col.g, b = col.b, a = col.a}
+-- Keep snapshots privately per entity, not per class or EntIndex. A dead NPC,
+-- its corpse and a new NPC reusing the index cannot replace a live sample.
+local LiveAppearance = setmetatable({}, {__mode="k"})
+local DamageAppearance = setmetatable({}, {__mode="k"})
+local FinalAppearance = setmetatable({}, {__mode="k"})
+local AppearanceCandidates = setmetatable({}, {__mode="k"})
+local function IsAppearanceCorpse(ent)
+    if not IsValid(ent) then return true end
+    local class=ent:GetClass()
+    return class=="prop_ragdoll" or class=="prop_ragdoll_attached" or (ent.IsRagdoll and ent:IsRagdoll()) or false
 end
+local function IsAppearanceDead(ent)
+    if IsAppearanceCorpse(ent) then return true end
+    if ent.Dead==true or ent.Dying==true or ent.VJ_IsDying==true or ent.DrGBaseDead==true then return true end
+    if NPC_STATE_DEAD and ent.GetNPCState and ent:GetNPCState()==NPC_STATE_DEAD then return true end
+    return false
+end
+local function IsLivingAppearance(ent)
+    return not IsAppearanceDead(ent) and ent.Health and ent:Health()>0
+end
+local function CaptureLiveAppearance(ent)
+    if not IsLivingAppearance(ent) or FinalAppearance[ent] or DamageAppearance[ent] then return LiveAppearance[ent] end
+    local data=ReadNetricsaAppearance(ent)
+    if data then LiveAppearance[ent]=data end
+    return LiveAppearance[ent]
+end
+local function GetNetricsaNPCData(ent,atDeath,special)
+    if IsAppearanceCorpse(ent) then return nil end
+    local data
+    if atDeath then
+        -- Freeze the last living sample. Never read a death-animation mesh.
+        local pending=DamageAppearance[ent]
+        data=FinalAppearance[ent] or (pending and pending.data) or LiveAppearance[ent]
+        FinalAppearance[ent]=data or true
+        AppearanceCandidates[ent]=nil
+    elseif IsLivingAppearance(ent) and not FinalAppearance[ent] then
+        local pending=DamageAppearance[ent]
+        data=(pending and pending.data) or CaptureLiveAppearance(ent)
+    elseif special and not IsAppearanceDead(ent) and not FinalAppearance[ent] then
+        -- Existing instant noncombat/static entries may have no hitpoints.
+        data=LiveAppearance[ent] or ReadNetricsaAppearance(ent)
     end
-    
-    data.rendermode = ent:GetRenderMode() or 0
-    data.renderfx = ent:GetRenderFX() or 0
-    data.material = ent:GetMaterial() or ""
-    data.nodraw = ent:GetNoDraw() or false
-    data.scale = ent:GetModelScale() or 1
-    
+    if type(data)~="table" then return nil end
+    data=table.Copy(data)
+    local hp=IsValid(ent) and ent.GetMaxHealth and tonumber(ent:GetMaxHealth())
+    if hp and hp>0 and hp<math.huge then data.maxHealth=hp end
     return data
+end
+local function GetDrGBaseData(ent)
+    return GetNetricsaNPCData(ent)
 end
 
 concommand.Add("netricsa_debug_send", function(ply, cmd, args)
@@ -386,7 +408,7 @@ end
 if #recipients==0 then return end
 
 -- Получаем bodygroup с учётом специальных настроек
-local bodygroups = npcData.bodygroups or {}
+local bodygroups = table.Copy(npcData.bodygroups or {})
 local specialBGs = GetSpecialBodygroups(npcClass)
 
 -- Применяем специальные bodygroup
@@ -418,6 +440,7 @@ net.WriteUInt(bg or 0, 8)
     net.WriteFloat(npcData.scale or 1)
     -- 🔹 ОТПРАВЛЯЕМ АЛИАС
     net.WriteString(aliasKey or npcClass)
+    net.WriteFloat(tonumber(npcData.maxHealth) or 0)
 net.Send(recipients)
 for _,p in ipairs(recipients) do MarkDiscovered(p,aliasKey or npcClass) end
     end
@@ -593,6 +616,8 @@ return ent.IsNextBot and ent:IsNextBot() or false
 
     local function IsEnemy(npc)
 if not IsValid(npc) then return false end
+-- A mission may explicitly mark an instance as a non-target without changing its class or card.
+if npc.Netricsa_IgnoreEnemyStats==true then return false end
 local isNextBot = IsNextBot(npc)
 local npcClass = npc:GetClass()
 if IsDrGBaseNPC(npc) or isNextBot then
@@ -622,6 +647,34 @@ return true
     
     return false
 end
+
+local function IsAppearanceCandidate(ent)
+    if IsAppearanceCorpse(ent) then return false end
+    return ent:IsNPC() or IsDrGBaseNPC(ent) or IsNextBot(ent) or IsVJBaseNPC(ent)
+end
+local function WatchAppearance(ent)
+    if not IsAppearanceCandidate(ent) then return end
+    AppearanceCandidates[ent]=true
+    CaptureLiveAppearance(ent)
+end
+hook.Add("OnEntityCreated","Netricsa_WatchLiveAppearance",function(ent)
+    -- Some bases apply randomized model/skin/bodygroups in delayed spawn code.
+    timer.Simple(0,function()
+        if not IsAppearanceCandidate(ent) then return end
+        WatchAppearance(ent)
+        for _,delay in ipairs({.1,.35}) do timer.Simple(delay,function() if IsValid(ent) then WatchAppearance(ent) end end) end
+    end)
+end)
+hook.Add("InitPostEntity","Netricsa_WatchLiveAppearance",function()
+    for _,ent in ipairs(ents.GetAll()) do WatchAppearance(ent) end
+end)
+timer.Create("Netricsa_RefreshLiveAppearance",.2,0,function()
+    for ent in pairs(AppearanceCandidates) do
+        if not IsValid(ent) or FinalAppearance[ent] then AppearanceCandidates[ent]=nil
+        else CaptureLiveAppearance(ent) end
+    end
+end)
+
 
     util.AddNetworkString("Netricsa_UpdateStats")
 
@@ -744,106 +797,55 @@ end)
 -- Замените оба хука на один
 
 hook.Add("EntityTakeDamage", "Netricsa_SnapshotBeforeDeath", function(ent, dmg)
-    if not IsValid(ent) then return end
-    
-    if not (ent:IsNPC() or IsDrGBaseNPC(ent) or IsNextBot(ent) or IsVJBaseNPC(ent)) then
-return
-    end
-    
-    if ent.NetricsaSnapshot then return end
-
-    if dmg:GetDamage() >= ent:Health() then
--- 🔹 СОЗДАЕМ СНАПШОТ С ТЕКУЩИМИ ПАРАМЕТРАМИ
-local colorData = ent:GetColor()
-local colorTable
-
--- 🔹 Проверяем, есть ли у NPC свой метод для получения цвета
-if ent.GetRenderColor then
-    -- 🔹 Для VJ NPC или кастомных NPC
-    local r, g, b, a = ent:GetRenderColor()
-    colorTable = {
-r = r or 255,
-g = g or 255,
-b = b or 255,
-a = a or 255
-    }
-elseif colorData and type(colorData) == "table" and colorData.r then
-    -- 🔹 Стандартный метод
-    colorTable = {
-r = colorData.r,
-g = colorData.g,
-b = colorData.b,
-a = colorData.a
-    }
-else
-    -- 🔹 Цвет по умолчанию
-    colorTable = {r = 255, g = 255, b = 255, a = 255}
-end
-
-ent.NetricsaSnapshot = {
-    class = ent:GetClass(),
-    mdl = ent:GetModel() or "",
-    skin = ent:GetSkin() or 0,
-
-    bodygroups = (function()
-local t = {}
-for i = 0, ent:GetNumBodyGroups() - 1 do
-    t[i + 1] = ent:GetBodygroup(i)
-end
-return t
-    end)(),
-
-    -- 🔥 ВАЖНО: Получаем текущие значения ПРЯМО СЕЙЧАС
-    color = colorTable,
-    rendermode = ent:GetRenderMode() or 0,
-    renderfx = ent:GetRenderFX() or 0,
-    material = ent:GetMaterial() or "",
-    nodraw = ent:GetNoDraw() or false,
-    scale = ent:GetModelScale() or 1
-}
-
--- 🔹 ОТЛАДКА: Выводим информацию о цвете
-print("[Netricsa] Snapshot for " .. ent:GetClass() .. 
-      " - RenderMode: " .. tostring(ent:GetRenderMode()) ..
-      " - Color: " .. colorTable.r .. "," .. colorTable.g .. "," .. colorTable.b .. "," .. colorTable.a ..
-      " - Material: " .. tostring(ent:GetMaterial()))
-    end
+    if not IsAppearanceCandidate(ent) or FinalAppearance[ent] or not IsLivingAppearance(ent) then return end
+    AppearanceCandidates[ent]=true
+    if not LiveAppearance[ent] and not DamageAppearance[ent] then CaptureLiveAppearance(ent) end
+    -- Preserve the previous living frame, even when another damage hook
+    -- removes bodygroups before this hook or final damage differs from raw damage.
+    if DamageAppearance[ent] then return end
+    local data=LiveAppearance[ent]
+    local token={data=data}
+    DamageAppearance[ent]=token
+    timer.Simple(0,function()
+        if DamageAppearance[ent]==token and IsLivingAppearance(ent) and not FinalAppearance[ent] then
+            DamageAppearance[ent]=nil
+        end
+    end)
 end)
-
-
 
     hook.Add("OnNPCKilled", "NetricsaTrackCombined", function(npc, attacker)
 if not IsValid(npc) then return end
 
-local npcClass = npc:GetClass()
+local npcData = GetNetricsaNPCData(npc,true)
+local npcClass = GetNetricsaCardClass(npc)
+-- Preserve the last living model identity only for the specific Automaton.
+if npcClass == "npc_combine_s" and npcData and npcData.class == "npc_automaton" then npcClass = npcData.class end
 local aliasKey = GetNPCAlias(npcClass)
 
 if not IsAliasAlreadyTracked(npcClass) then
-    TrackedEnemies[npcClass] = true
-    local npcData = GetNetricsaNPCData(npc)
     if npcData then
+    TrackedEnemies[npcClass] = true
 SendNPCToClient(npcClass, npcData, aliasKey, nil)
 print("[Netricsa] Added NPC: " .. npcClass .. " (alias: " .. aliasKey .. ")")
     end
 else
-    local data
+    local data=npcData
     for _,p in ipairs(player.GetAll()) do
         if NetricsaClientEnabled(p) and relearn[p] and not relearn[p][aliasKey] then
-            data=data or GetNetricsaNPCData(npc)
             if data then SendNPCToClient(npcClass,data,aliasKey,p) end
         end
     end
 end
 
 -- Отправка очков
-if NetricsaClientEnabled(attacker) then
+if npc.Netricsa_IgnoreEnemyStats~=true and NetricsaClientEnabled(attacker) then
     net.Start("Netricsa_AddScoreForNPC")
 net.WriteString(npcClass)
     net.Send(attacker)
 end
 
 -- Обновление статистики
-if IsValid(attacker) and attacker:IsPlayer() then
+if npc.Netricsa_IgnoreEnemyStats~=true and IsValid(attacker) and attacker:IsPlayer() then
     local id = npc:EntIndex()
     if trackedNPCs[id] and not trackedNPCs[id].killed then
 trackedNPCs[id].killed = true
@@ -861,9 +863,8 @@ concommand.Add("netricsa_scan_drgbase", function(ply, cmd, args)
     for _, ent in ipairs(ents.GetAll()) do
 if IsValid(ent) and IsDrGBaseNPC(ent) and not TrackedEnemies[ent:GetClass()] then
     local data = GetDrGBaseData(ent)
+    if data then
     data.class = ent:GetClass()
-    ent.NetricsaSnapshot = data
-    
     TrackedEnemies[ent:GetClass()] = true
     
     net.Start("Netricsa_AddEnemy")
@@ -883,9 +884,12 @@ net.WriteUInt(data.renderfx, 8)
 net.WriteString(data.material)
 net.WriteBool(data.nodraw)
 net.WriteFloat(data.scale)
+net.WriteString(data.class)
+net.WriteFloat(tonumber(data.maxHealth) or 0)
     net.Send(ply)
     
     scanned = scanned + 1
+    end
 end
     end
     
@@ -1105,14 +1109,11 @@ timer.Simple(0, function()
     if not IsValid(ent) then return end
     if ent:GetClass() == "monster_nihilanth" then
 local npcClass = ent:GetClass()
-local mdl = ent:GetModel() or ""
-local skin = ent:GetSkin() or 0
-
-local bgCount = ent:GetNumBodyGroups() or 0
-local bodygroups = {}
-for i = 0, bgCount-1 do
-    bodygroups[i+1] = ent:GetBodygroup(i)
-end
+local npcData=GetNetricsaNPCData(ent,false,true)
+if not npcData then return end
+local mdl,skin=npcData.mdl,npcData.skin
+local bodygroups=npcData.bodygroups
+local bgCount=#bodygroups
 
 net.Start("Netricsa_AddEnemy")
     net.WriteString(npcClass)
@@ -1305,7 +1306,7 @@ return
     end
     
     -- 🔹 ПОЛУЧАЕМ ДАННЫЕ NPC
-    local npcData = GetNetricsaNPCData(ent)
+    local npcData = GetNetricsaNPCData(ent,false,true)
     if not npcData then
 print("[Netricsa] Failed to get NPC data for: " .. npcClass)
 return
@@ -1342,10 +1343,7 @@ if (isDrGBase or isNextBot) and IsEnemy(ent) then
     local id = ent:EntIndex()
     if not trackedNPCs[id] then
 -- Создаём снапшот для DrGBase NPC
-if isDrGBase then
-    ent.NetricsaSnapshot = GetDrGBaseData(ent)
-    ent.NetricsaSnapshot.class = ent:GetClass()
-end
+WatchAppearance(ent)
 
 trackedNPCs[id] = {
     entity = ent,
@@ -1405,7 +1403,7 @@ return cur
 
     -- 🔹 Проверка, является ли энтити валидной целью для сканирования
     local function IsValidScanTarget(ent)
-if not IsValid(ent) then return false end
+if not IsLivingAppearance(ent) or FinalAppearance[ent] then return false end
 return ent:IsNPC() or IsDrGBaseNPC(ent) or IsNextBot(ent)
     end
 
@@ -1437,7 +1435,7 @@ if not IsValidScanTarget(npc) then return false end
 if npc:Health() <= 0 then return false end
 
 -- Тип NPC уже в базе
-local npcClass = npc:GetClass()
+local npcClass = GetNetricsaCardClass(npc)
 local aliasKey=GetNPCAlias(npcClass)
 if relearn[ply] then
     if relearn[ply][aliasKey] then return false end
@@ -1537,7 +1535,7 @@ if not CanScanNPC(ply, targetNPC) then
     return
 end
 
-local npcClass = targetNPC:GetClass()
+local npcClass = GetNetricsaCardClass(targetNPC)
 local aliasKey = GetNPCAlias(npcClass)
 
 -- Помечаем как отсканированный конкретно этот NPC
@@ -1546,14 +1544,12 @@ local npcID = targetNPC:EntIndex()
 if not ScannedNPCs[playerID] then
     ScannedNPCs[playerID] = {}
 end
-ScannedNPCs[playerID][npcID] = true
-
 -- Добавляем в Netricsa
 if not (TrackedEnemies and TrackedEnemies[npcClass]) or (relearn[ply] and not relearn[ply][aliasKey]) then
-    TrackedEnemies[npcClass] = true
-
     local npcData = GetNetricsaNPCData(targetNPC)
     if npcData then
+    ScannedNPCs[playerID][npcID] = true
+    TrackedEnemies[npcClass] = true
 SendNPCToClient(npcClass, npcData, aliasKey, ply)
 print("[Netricsa] NPC scanned: " .. npcClass .. " (alias: " .. aliasKey .. ") by " .. ply:GetName())
 ply:ChatPrint("[Netricsa] New enemy scanned: " .. aliasKey)
