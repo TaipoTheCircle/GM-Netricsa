@@ -16,6 +16,6 @@
         "LICENSE",
         "README.md",
         ".github",
-        "docs"
+        "docs", "docs/*", "docs/images/*", "docs/images/screenshots/*", "docs/gifs/*"
     ]
 }
