@@ -13,15 +13,9 @@ THREAT:     Very High
 
 DESCRIPTION:
 
-The Slayer is one of the most iconic and terrifying enemies on the island. Created as a representation of execution by beheading, its body is gruesomely melded: its head is detached and held above its body by flesh and steel apparati, while its limbs have transformed into long, lethal blades. 
+These monsters, among the most numerous to this day, were the first to emerge. The creatures' heads seem to be separated from their bodies, barely held in place by steel rods. Their arms and legs end in sharply honed blades. On the one hand, these creatures clearly symbolize victims of decapitation, but on the other, I do not recall anyone at Abbott being executed in such a manner. Then again, anything is possible on Carnate.
 
-Slayers move with unnatural agility, able to skulk along walls and ceilings, drop down on victims, or slash at them from "above". They are often heard before seen - their blade-limbs scrape and whisper, giving away their approach.
-
-I first witnessed these creatures jumping out of the ground itself, their heads are detached from their torso, held aloft by hideous contraptions. their limbs have been replaced by blades of the sharpest steel.
-
-To my eyes, they appear to be a manifestation of decapitation, yet it seems improbable anyone ever had their head chopped off in Abbott. I suppose on carnage anything is possible.
-
-I have dubbed these monstrosities slayers.
+I have decided to call them Slayers.
 
 TIPS:
 

@@ -35,6 +35,8 @@ local profiles={
  Q4CW={mode="tech",color={220,237,252},border={87,154,209},bg={16,29,47},shape="coldwar"},
  Shatterverse={mode="comic",color={255,255,255},border={242,205,49}},
  Jackoverse={mode="tech",color={255,255,255},border={239,111,35},bg={28,38,57},shape="jackoverse"},
+ ["Someone Fishy"]={mode="fishy",color={45,18,63},border={9,113,166},bg={194,213,248}},
+ ["The Suffering"]={mode="parchment",color={50,36,21},border={92,69,39}},
  ["NETRISCA v2.01"]={mode="prototype",color={0,221,255},border={239,0,239}},
 }
 H.Profiles=profiles
@@ -81,7 +83,7 @@ end
 local function positionScale()
  return math.Clamp(math.min(ScrW()/1366,ScrH()/768),.25,2.5)
 end
-local bases={classic=28,hd=25,bfe=21,pixel=27,halflife=27,tech=29,parchment=28,prototype=26,bogus=28,alpha_native=27,ss2=36,comic=40,console=50}
+local bases={fishy=30,classic=28,hd=25,bfe=21,pixel=27,halflife=27,tech=29,parchment=28,prototype=26,bogus=28,alpha_native=27,ss2=36,comic=40,console=50}
 local function scale(p)
  return H.IndicatorHeight()/(bases[p.mode] or 28)
 end
@@ -101,6 +103,7 @@ local function fonts(s)
  make("NetricsaHUDAlpha","Netricsa Alpha Console",22,400,false)
  make("NetricsaHUDTech","Consolas",23,800,true)
  make("NetricsaHUDJack","Jackoverse Head",23,400,true)
+ make("NetricsaHUDFishy","Amatic SC",31,700,true)
  make("NetricsaHUDPaper","Georgia",23,700,true)
  make("NetricsaHUDComic","Arial Narrow",34,1000,true,true)
  make("NetricsaHUDLabel","Arial",13,500,true,true)
@@ -357,7 +360,29 @@ local function alphaNative(p,t,mail,s,a)
  icon(p.score,0,0,h,h,Color(255,255,255))
  number(t,h+7*b,0,h,"alpha_digits",Color(0,230,0),TEXT_ALIGN_LEFT,math.max(1,ScrW()*.44-h-7*b),true)
 end
-local renderers={alpha_native=alphaNative,classic=classic,console=console,ss2=ss2,pixel=pixel,halflife=halflife,tech=tech,parchment=parchment,comic=comic,prototype=prototype,bogus=bogus}
+-- Pastel identity-card counters adapted from the wiki, not a purported native game HUD.
+local function fishy(p,t,mail,s,a)
+ local h=30*s;local pos=positionScale();local margin=14*pos;local cap=math.max(1,ScrW()*.44-margin)
+ local font,tw=fitFont(t,"NetricsaHUDFishy",math.max(1,cap-39*s))
+ local w=math.min(math.max(68*s,tw+39*s),cap);local x=mail and ScrW()-margin-w or margin;local y=12*pos
+ draw.RoundedBox(math.floor(h*.35),x,y+3*s,w,h,Color(72,22,37,math.floor(a*.65)))
+ draw.RoundedBox(math.floor(h*.35),x,y,w,h,Color(255,251,238,math.floor(a*.94)))
+ draw.RoundedBox(math.floor(h*.26),x+2*s,y+2*s,h-4*s,h-4*s,mail and Color(180,0,124,a) or Color(29,32,94,a))
+ if mail then
+  glyph("mail",x+5*s,y+5*s,h-10*s,h-10*s,Color(255,255,255,a),s)
+ else
+  -- A pearl is the Someone Fishy currency / score symbol, not a diamond medal.
+  -- The lilac lower crescent and round highlight stay legible at HUD scale.
+  local px,py,size=x+4*s,y+4*s,h-8*s
+  draw.RoundedBox(math.floor(size*.5),px,py,size,size,Color(207,195,235,a))
+  local b=size*.91
+  draw.RoundedBox(math.floor(b*.5),px+(size-b)*.5,py+size*.015,b,b,Color(247,245,251,a))
+  local shine=size*.34
+  draw.RoundedBox(math.floor(shine*.5),px+size*.20,py+size*.13,shine,shine,Color(255,255,255,a))
+ end
+ text(t,font,x+h+5*s,y+h*.5,alpha(p.color,a),TEXT_ALIGN_LEFT,0)
+end
+local renderers={fishy=fishy,alpha_native=alphaNative,classic=classic,console=console,ss2=ss2,pixel=pixel,halflife=halflife,tech=tech,parchment=parchment,comic=comic,prototype=prototype,bogus=bogus}
 -- Explicit signatures; in Lua only a trailing vararg expands.
 renderers.hd=function(p,t,mail,s,a)hd(p,t,mail,s,a,false)end
 renderers.bfe=function(p,t,mail,s,a)hd(p,t,mail,s,a,true)end

@@ -232,6 +232,36 @@ function OpenNetricsa()
         timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
         return
     end
+    if NetricsaSuffering and NetricsaSuffering.IsActive() then
+        contentPanel=NetricsaSuffering.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "enemies"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
+    if NetricsaSomeoneFishy and NetricsaSomeoneFishy.IsActive() then
+        contentPanel=NetricsaSomeoneFishy.BuildFrame(NetricsaFrame,function(which,value)
+            NetricsaClassic.Remember(_G.NetricsaCurrentTab)
+            if which=="style" then SetNetricsaStyle(value) else CurrentLang=value;SaveLanguage(value) end
+            if IsValid(NetricsaFrame) then NetricsaFrame:Remove() end
+            NetricsaFrame=nil
+            OpenNetricsa()
+        end)
+        _G.NetricsaContentPanel=contentPanel;NetricsaMain.contentPanel=contentPanel
+        local restoreTab=NetricsaClassic.TakeTab()
+        NetricsaTabs.SwitchTab(L("tabs",restoreTab or "enemies"))
+        if NetricsaResume then NetricsaResume.Attach(NetricsaFrame) end
+        timer.Simple(0.5,function() RunConsoleCommand("netricsa_check") end)
+        return
+    end
     if NetricsaJackoverse and NetricsaJackoverse.IsActive() then
         contentPanel=NetricsaJackoverse.BuildFrame(NetricsaFrame,function(which,value)
             NetricsaClassic.Remember(_G.NetricsaCurrentTab)
@@ -448,7 +478,7 @@ draw.SimpleText(versionText, NetricsaBFE.Font("title"), 20, 10, style.color, TEX
         end
 
         -- ловим нажатия клавиш
-        hook.Add("Think", "NetricsaHotkeys", function()
+        NetricsaUIPause.AddThink("NetricsaHotkeys", function()
             if not IsValid(NetricsaFrame) or not NetricsaFrame:IsVisible() or NetricsaFrame._classicOpening or NetricsaFrame._classicClosing or NetricsaFrame._bfeClosing then return end
 
             if input.WasKeyPressed(KEY_F2) then

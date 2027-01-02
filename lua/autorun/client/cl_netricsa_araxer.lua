@@ -114,7 +114,7 @@ function S.BuildTab(content,tab)
  local title=label(content,"",272,18,224,28,"title",s)
  local art=panel(content,272,52,104,104,s,"preview")
  local model=vgui.Create("DModelPanel",art);model:SetPos(4*s,4*s);model:SetSize(96*s,96*s);model:SetFOV(40);model:SetMouseInputEnabled(false);model:SetVisible(false)
- model.LayoutEntity=function(self,ent) ent:SetAngles(Angle(0,RealTime()*20%360,0));self:RunAnimation() end
+ model.LayoutEntity=function(self,ent) ent:SetAngles(Angle(0,RealTime()*20%360,0));NetricsaUIPause.Animate(self) end
  local pic=panel(art,4,4,96,96,s);pic.Paint=function(self,w,h)
   if not self.img or self.img:IsError() then return end
   local a,b=self.img:Width(),self.img:Height();local k=math.min(w/math.max(a,1),h/math.max(b,1))
@@ -224,7 +224,7 @@ function S.BuildFrame(frame,change)
  local nativeClose=frame.Close;frame._codexNativeClose=true
  frame.Close=function(self) if not self._araxerClosed then self._araxerClosed=true;hook.Run("OnNetricsaClosed") end;nativeClose(self) end
  local pressed={}
- hook.Add("Think","NetricsaAraxerKeys",function()
+ NetricsaUIPause.AddThink("NetricsaAraxerKeys",function()
   if not IsValid(frame) or not frame:IsVisible() or not S.IsActive() then hook.Remove("Think","NetricsaAraxerKeys");return end
   local function key(k,fn)local down=input.IsKeyDown(k);if down and not pressed[k] and not gui.IsGameUIVisible() and not gui.IsConsoleVisible() then fn()end;pressed[k]=down end
   key(KEY_ESCAPE,function()frame:Close()end)

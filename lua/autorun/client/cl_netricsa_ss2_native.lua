@@ -147,7 +147,7 @@ function S.BuildTab(content,tab)
  local art=panel(content,0,247,356,191,s,true)
  art.Paint=function(self,w,h)box(0,0,w,h,s);tex("bars",w*.50,h*.10,w*.45,h*.80,Color(125,204,230,36));tex("net_alpha",w*.10,h*.43,w*.80,h*.53,Color(55,160,230,75))end
  local model=vgui.Create("DModelPanel",art);model:SetPos(8*s,5*s);model:SetSize(340*s,180*s);model:SetFOV(40);model:SetMouseInputEnabled(false);model:SetVisible(false)
- model.LayoutEntity=function(self,ent)ent:SetAngles(Angle(0,RealTime()*20%360,0));self:RunAnimation()end
+ model.LayoutEntity=function(self,ent)ent:SetAngles(Angle(0,RealTime()*20%360,0));NetricsaUIPause.Animate(self)end
  if NetricsaNPCWeaponPreview then NetricsaNPCWeaponPreview.Install(model)end
  local photo=panel(art,10,8,336,175,s)
  photo.Paint=function(self,w,h)
@@ -254,7 +254,7 @@ function S.BuildFrame(frame,change)
  local nativeClose=frame.Close;frame._codexNativeClose=true
  frame.Close=function(self)if not self._ss2Closed then self._ss2Closed=true;snd("back2");hook.Run("OnNetricsaClosed")end;nativeClose(self)end
  local pressed={}
- hook.Add("Think","NetricsaSS2Keys",function()
+ NetricsaUIPause.AddThink("NetricsaSS2Keys",function()
   if not IsValid(frame) or not frame:IsVisible()or not S.IsActive()then hook.Remove("Think","NetricsaSS2Keys");return end
   local function key(k,fn)local down=input.IsKeyDown(k);if down and not pressed[k] and not gui.IsGameUIVisible()and not gui.IsConsoleVisible()then fn()end;pressed[k]=down end
   key(KEY_ESCAPE,function()frame:Close()end)

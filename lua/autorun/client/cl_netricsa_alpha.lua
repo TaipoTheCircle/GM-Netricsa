@@ -133,7 +133,7 @@ function A.BuildTab(content,tab)
   outline(w,h,s,edge)
  end)
  local model=vgui.Create("DModelPanel",portrait);model:SetPos(x(3),x(3));model:SetSize(x(299),x(271));model:SetVisible(false);portrait.model=model
- model.LayoutEntity=function(self,ent)if not anim()then return end;self:RunAnimation();ent:SetAngles(Angle(0,(RealTime()-(self._alphaEpoch or RealTime()))*26,0))end
+ model.LayoutEntity=function(self,ent)if not anim()then return end;NetricsaUIPause.Animate(self);ent:SetAngles(Angle(0,(RealTime()-(self._alphaEpoch or RealTime()))*26,0))end
  if NetricsaNPCWeaponPreview then NetricsaNPCWeaponPreview.Install(model)end
  local titlebox=box(content,325,193,305,22,bordered);local title=label(titlebox,"",x(4),0,x(297),x(22),"NetricsaAlphaTitle")
  local article=box(content,325,215,305,255,bordered);local body=rich(article,x(4),x(4),x(297),x(247))
@@ -187,7 +187,7 @@ function A.BuildFrame(frame,change)
   button(shell,function()local n=NetricsaData.GetUnreadCount and NetricsaData.GetUnreadCount(t)or 0;return txt(i)..(n>0 and " ("..n..")"or "")end,0,x(42+(i-1)*29),x(165),x(23),function()NetricsaTabs.SwitchTab(t)end,function()return _G.NetricsaCurrentTab==t end,"NetricsaAlphaNav",s,true)
  end
  local native=frame.Close;frame._codexNativeClose=true;frame.Close=function(self,...)if not self._alphaClosed then self._alphaClosed=true;hook.Run("OnNetricsaClosed")end;native(self,...)end
- local pressed={};hook.Add("Think","NetricsaAlphaKeys",function()
+ local pressed={};NetricsaUIPause.AddThink("NetricsaAlphaKeys",function()
   if not IsValid(frame)or not frame:IsVisible()or not A.IsActive()then hook.Remove("Think","NetricsaAlphaKeys");return end
   local function key(k,fn)local down=input.IsKeyDown(k);if down and not pressed[k]and not gui.IsGameUIVisible()and not gui.IsConsoleVisible()then fn()end;pressed[k]=down end
   key(KEY_F2,function()NetricsaTabs.SwitchTab(L("tabs","statistics"))end);key(KEY_O,menu);key(KEY_F3,function()if content._alphaNext then content._alphaNext()end end)

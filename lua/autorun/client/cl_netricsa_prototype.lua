@@ -111,7 +111,7 @@ local function art(parent,row,kind,x,y,w,h)
  model:SetFOV(35);model:SetLookAt(center);model:SetCamPos(center+Vector(distance*.78,distance*.57,distance*.12))
  model.LayoutEntity=function(self,e)
   if NetricsaClassic and NetricsaClassic.AnimationEnabled and not NetricsaClassic.AnimationEnabled()then return end
-  self:RunAnimation()
+  NetricsaUIPause.Animate(self)
  end
  if kind=="enemies"and poseOK and NetricsaNPCWeaponPreview then pcall(NetricsaNPCWeaponPreview.Refresh,model,ent,row.class)end
  return model
@@ -175,7 +175,7 @@ function P.BuildTab(content,tab)
  local wanted=NetricsaClassic and NetricsaClassic.Take and NetricsaClassic.Take(kind)
  if not wanted and kind=="strategic"then wanted=game.GetMap()end
  for i,row in ipairs(rows)do if row.class==wanted then selected=i;break end end
- if selected>0 then timer.Simple(0,function()if IsValid(list)then list:InvalidateLayout(true);list:GetVBar():SetScroll((selected-1)*rowH);update()end end)else update()end
+ if selected>0 then NetricsaUIPause.Simple(0,function()if IsValid(list)then list:InvalidateLayout(true);list:GetVBar():SetScroll((selected-1)*rowH);update()end end)else update()end
  content._prototypeNext=function()select(selected+1,true)end;content._prototypePrev=function()select(selected-1,true)end
  content._prototypeBack=function()if IsValid(detail)then showList();return true end end
  return true
@@ -204,7 +204,7 @@ function P.BuildFrame(frame,change)
  button(frame,tr(1),w-math.floor(50*s),math.floor(5*s),math.floor(39*s),math.max(19,math.floor(20*s)),function()frame:Close()end)
  local native=frame.Close;frame._codexNativeClose=true
  frame.Close=function(self)if not self._prototypeClosed then self._prototypeClosed=true;hook.Run("OnNetricsaClosed")end;native(self)end
- local pressed={};hook.Add("Think","NetricsaPrototypeKeys",function()
+ local pressed={};NetricsaUIPause.AddThink("NetricsaPrototypeKeys",function()
   if not IsValid(frame)or not frame:IsVisible()or not P.IsActive()then hook.Remove("Think","NetricsaPrototypeKeys");return end
   local function key(k,fn)local down=input.IsKeyDown(k);if down and not pressed[k]and not gui.IsGameUIVisible()and not gui.IsConsoleVisible()then fn()end;pressed[k]=down end
   key(KEY_F2,function()NetricsaTabs.SwitchTab(L("tabs","statistics"))end)

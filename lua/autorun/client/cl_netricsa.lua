@@ -1,4 +1,5 @@
 if CLIENT then
+    if not NetricsaUIPause then include("cl_00_netricsa_pause.lua") end
     -- 🔹 СНАЧАЛА САМЫЕ БАЗОВЫЕ МОДУЛИ (без зависимостей)
     include("cl_netricsa_fonts.lua")
     include("cl_netricsa_lang.lua")      -- L() функция

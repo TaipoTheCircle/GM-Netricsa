@@ -363,6 +363,8 @@ STYLES.Shatterverse=HDStyle(STYLES.Revolution,Color(242,205,49))
 for _,k in ipairs({"grid","text","content","left","model","up"})do STYLES.Shatterverse[k]="netricsa/shatterverse/panel.png" end
 
 STYLES.Jackoverse=HDStyle(STYLES.Revolution,Color(239,111,35))
+STYLES["Someone Fishy"]=HDStyle(STYLES.Revolution,Color(196,78,143))
+STYLES["The Suffering"]=HDStyle(STYLES.Oblivion,Color(79,50,24))
 
 STYLES["NETRISCA v2.01"]=HDStyle(STYLES.Revolution,Color(0,221,255))
 

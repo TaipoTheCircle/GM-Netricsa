@@ -545,7 +545,7 @@ end
 
 function C.AnimateText(rt,text)
     if not C.IsActive() then return false end
-    timer.Remove("NetricsaTextAnim")
+    NetricsaUIPause.Remove("NetricsaTextAnim")
     text=tostring(text or "")
     rt:SetText(text) -- full byte-exact string, including the first character
     local c=color()
@@ -698,6 +698,8 @@ function C.InstallModel(panel,kind)
         end
     end
     panel._classicKind=kind
+    -- Native family only: CompModels.cpp uses 100 deg/s and 10 deg pitch for item cards.
+    panel._classicNativeWeapon=kind=="weapon" and ids[C.StyleID()]==true and not (NetricsaHD and NetricsaHD.IsActive())
     panel.FarZ=7000
     panel:SetAmbientLight(Color(60,60,60))
     panel:SetDirectionalLight(BOX_TOP,Color(230,216,195))
@@ -1285,14 +1287,16 @@ end
 -- Keep the grid horizon near mid-panel: shallow downward pitch, independent of model size.
 function C.FitCamera(panel,w,h)
     local ratio=math.Clamp(w/math.max(h,1),.35,3.8)
-    local fov=40;local tx=math.tan(math.rad(fov)*.5);local ty=tx/ratio
+    local nativeItem=panel._classicNativeWeapon==true
+    local fov=nativeItem and 90 or 40;local tx=math.tan(math.rad(fov)*.5);local ty=tx/ratio
     local hd=NetricsaHD and NetricsaHD.IsActive()
-    local pitch=hd and .055 or .025;local c=1/math.sqrt(1+pitch*pitch);local sn=pitch*c
+    local pitch=nativeItem and 0 or (hd and .055 or .025);local c=1/math.sqrt(1+pitch*pitch);local sn=pitch*c
     local size=panel._classicFitSize
     local hover=panel._classicHover or 0
     local radius=math.sqrt(size.x*size.x+size.y*size.y)*.5
-    local focus=hover+size.z*.53
-    local occY=hd and .91 or .74;local occX=hd and .94 or (panel._classicKind=="weapon" and .74 or .84)
+    -- Native camera has a level horizon; reference items occupy roughly half the panel.
+    local focus=hover+size.z*(nativeItem and .62 or .53)
+    local occY=nativeItem and .56 or (hd and .91 or .74);local occX=nativeItem and .52 or (hd and .94 or (panel._classicKind=="weapon" and .74 or .84))
     local d=0
     -- Solve over the horizontal cylinder, using the exact circle support function instead of
     -- combining mutually impossible worst-case x and y. Vertical top/bottom use z extents.
@@ -1365,6 +1369,12 @@ function C.BeginModel(panel,ent,class,sharedPreview)
     panel._classicBounds={mn*scale,mx*scale}
     panel._classicScale=scale
     panel._classicFitSize=maxDimensions*scale
+    panel._classicNativeWeaponAnchor=nil
+    if panel._classicNativeWeapon then
+        local lo,hi=rotatedBounds(stableMin,stableMax,Angle(-10,0,0),scale)
+        panel._classicFitSize=hi-lo
+        panel._classicNativeWeaponAnchor=(stableMin+stableMax)*(.5*scale)
+    end
     panel._classicStableAnchor=panel._classicKind=='npc' and not sharedPreview and Vector((stableMin.x+stableMax.x)*.5*scale,(stableMin.y+stableMax.y)*.5*scale,stableMin.z*scale) or nil
     panel._classicFlying=panel._classicKind=="npc" and isFlying(ent,class)
     local width=math.max(panel._classicFitSize.x,panel._classicFitSize.y)
@@ -1443,6 +1453,11 @@ function C.PlaceModel(panel,ent)
         local q=Vector(anchor.x,anchor.y,0);q:Rotate(ang)
         -- Animate the bones normally; never move the entire NPC up/down with the foot pose.
         mid=q;z=-anchor.z+(panel._classicHover or 0)
+    end
+    if panel._classicNativeWeaponAnchor then
+        -- Rotate around a fixed model-local pivot instead of re-centering a changing world AABB.
+        local q=Vector(panel._classicNativeWeaponAnchor.x,panel._classicNativeWeaponAnchor.y,panel._classicNativeWeaponAnchor.z)
+        q:Rotate(ang);mid=q
     end
     ent:SetPos(Vector(-mid.x,-mid.y,z))
 end

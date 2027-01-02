@@ -21,9 +21,31 @@ local function blocked(s)
   or compact:find("ragdoll",1,true)~=nil or compact:find("meltfly",1,true)~=nil
   or s:find("^ref_")~=nil or s:find("^refpose")~=nil
 end
+-- Flight, jumps and landings can be mis-labelled falling sequences, especially HECU.
+-- Never treat them as normal locomotion in the automatic animation picker.
+local function airborne(s)
+ s=norm(s)
+ if s=="" then return false end
+ local air={"fly","flying","flight","glide","fall","falling","freefall","jump","airborne","inair","takeoff","landing","parachute","rappel","hover"}
+ for token in s:gmatch("[^_]+")do
+  for _,word in ipairs(air)do
+   if token:sub(1,#word)==word then return true end
+  end
+  if token=="land" or token=="air" then return true end
+ end
+ return false
+end
+local function airborneActivity(ent,id)
+ local act=call(ent,"GetSequenceActivity",id)
+ if type(act)~="number" or act<0 then return false end
+ for _,name in ipairs({"ACT_FLY","ACT_GLIDE","ACT_HOVER","ACT_FALL","ACT_JUMP","ACT_LAND"})do
+  if type(_G[name])=="number" and act==_G[name] then return true end
+ end
+ return false
+end
 local function badAuto(s)
  s=norm(s)
- return blocked(s) or s:find("death",1,true) or s:find("^die") or s:find("_die") or s:find("^dead") or s:find("_dead")
+ return blocked(s) or airborne(s) or s:find("death",1,true) or s:find("^die") or s:find("_die") or s:find("^dead") or s:find("_dead")
   or s:find("attack",1,true) or s:find("shoot",1,true) or (s:find("fire",1,true) and not s:find("idle",1,true))
   or s:find("flinch",1,true) or s:find("hurt",1,true) or s:find("reload",1,true)
   or s:find("rappel",1,true) or s:find("transition",1,true) or s:find("spawn",1,true)
@@ -31,7 +53,7 @@ local function badAuto(s)
   or s:find("idle_to",1,true) or s:find("to_idle",1,true) or s:find("turn",1,true)
 end
 local preferred={"idle","idle01","idle1","idle_01","idle_all","idle_all_01","idle_all_02","idle_unarmed","idle_stand","stand_idle","idle_relaxed","idle_passive","idle_neutral","stand","stand01","stand_all","idle_loop","idlecomputer","idle_patrol","idle_all_scared"}
-local moving={"fly","fly_all","flying","glide","swim","swim_all","swimming","walk","walk_all","walk1","walk_new","walk_unarmed","walkforward","walk_forward","run","run_all","run_all_01","run_passive","run1","run01","run_forward","sprint","crawl","scuttle","slither","trot","move","locomotion","hover"}
+local moving={"swim","swim_all","swimming","walk","walk_all","walk1","walk_new","walk_unarmed","walkforward","walk_forward","run","run_all","run_all_01","run_passive","run1","run01","run_forward","sprint","crawl","scuttle","slither","trot","move","locomotion"}
 local boneAliases={
  lu={"ValveBiped.Bip01_L_UpperArm","Bip01 L UpperArm","Bip01_L_UpperArm","L_UpperArm","upperarm_l","LeftArm","mixamorig:LeftArm","Arm_L"},
  lf={"ValveBiped.Bip01_L_Forearm","Bip01 L Forearm","Bip01_L_Forearm","L_Forearm","lowerarm_l","forearm_l","LeftForeArm","mixamorig:LeftForeArm","ForeArm_L"},
@@ -97,11 +119,10 @@ local function score(name,activity)
  -- Prefer real locomotion over stationary poses. An explicit locomotion
  -- activity is more reliable than fuzzy sequence labels.
  local function movingRank(s)
-  if s:find("fly",1,true) or s:find("glide",1,true) then return 849
-  elseif s:find("swim",1,true) then return 845
+  if s:find("swim",1,true) then return 845
   elseif s:find("walk",1,true) or s:find("crawl",1,true) or s:find("slither",1,true) or s:find("scuttle",1,true) or s:find("trot",1,true) then return 840
   elseif s:find("run",1,true) or s:find("sprint",1,true) then return 830
-  elseif s:find("locomotion",1,true) or s:find("move",1,true) or s:find("strafe",1,true) or s:find("hover",1,true) or s:find("levitat",1,true) then return 820 end
+  elseif s:find("locomotion",1,true) or s:find("move",1,true) or s:find("strafe",1,true) then return 820 end
  end
  rank=movingRank(activity)
  if not rank then
@@ -169,7 +190,7 @@ local function candidates(ent,class,count)
   local n,a,info=label(ent,i)
   -- Source additive/gesture layers do not define a full-body pose.
   if not explicit and type(info.flags)=="number" and bit and bit.band and bit.band(info.flags,4)~=0 then return end
-  if blocked(n) or blocked(a) or (not explicit and (badAuto(n) or badAuto(a))) then return end
+  if blocked(n) or blocked(a) or airborne(n) or airborne(a) or airborneActivity(ent,i) or (not explicit and (badAuto(n) or badAuto(a))) then return end
   if not all[i] or rank>all[i].rank then all[i]={id=i,rank=rank} end
  end
  local function named(name,rank,explicit)
@@ -203,7 +224,7 @@ local function candidates(ent,class,count)
  if scripted_ents and scripted_ents.Get and class then
   local ok,def=pcall(scripted_ents.Get,class)
   if ok and type(def)=="table" then
-   for _,k in ipairs({"AnimTbl_Fly","AnimTbl_Swim","AnimTbl_Walk","AnimTbl_Run","AnimTbl_Move"}) do
+   for _,k in ipairs({"AnimTbl_Swim","AnimTbl_Walk","AnimTbl_Run","AnimTbl_Move"}) do
     local function authoredMove(v)
      local id=type(v)=="string" and call(ent,"LookupSequence",v) or type(v)=="number" and call(ent,"SelectWeightedSequence",v) or nil
      if type(id)~="number" or id<0 or id>=count then return end
@@ -220,11 +241,11 @@ local function candidates(ent,class,count)
    end
   end
  end
- for i,a in ipairs({"ACT_IDLE","ACT_IDLE_RELAXED","ACT_IDLE_STIMULATED","ACT_HL2MP_IDLE","ACT_IDLE_ANGRY","ACT_IDLE_AIM_RELAXED","ACT_IDLE_AIM_STIMULATED","ACT_IDLE_HURT","ACT_HOVER"}) do
+ for i,a in ipairs({"ACT_IDLE","ACT_IDLE_RELAXED","ACT_IDLE_STIMULATED","ACT_HL2MP_IDLE","ACT_IDLE_ANGRY","ACT_IDLE_AIM_RELAXED","ACT_IDLE_AIM_STIMULATED","ACT_IDLE_HURT"}) do
   if type(_G[a])=="number" then named(_G[a],510-i,false) end
  end
  for i,n in ipairs(moving) do named(n,950-i,false) end
- for i,a in ipairs({"ACT_FLY","ACT_GLIDE","ACT_SWIM","ACT_WALK","ACT_HL2MP_WALK","ACT_WALK_AIM","ACT_RUN","ACT_HL2MP_RUN","ACT_RUN_AIM","ACT_SPRINT","ACT_HOVER","ACT_CRAWL"}) do
+ for i,a in ipairs({"ACT_SWIM","ACT_WALK","ACT_HL2MP_WALK","ACT_WALK_AIM","ACT_RUN","ACT_HL2MP_RUN","ACT_RUN_AIM","ACT_SPRINT","ACT_CRAWL"}) do
   if type(_G[a])=="number" then named(_G[a],900-i,false) end
  end
  for i=0,count-1 do

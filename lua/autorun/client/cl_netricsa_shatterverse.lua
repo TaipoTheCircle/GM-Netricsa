@@ -297,7 +297,7 @@ function S.BuildFrame(frame,change)
  frame._codexNativeClose=frame.Close
  frame.Close=function(self) if not self._codexClosing then self._codexClosing=true;hook.Run("OnNetricsaClosed") end;self:_codexNativeClose() end
  local pressed={}
- hook.Add("Think","NetricsaCodexKeys",function()
+ NetricsaUIPause.AddThink("NetricsaCodexKeys",function()
   if not IsValid(frame) or not frame:IsVisible() or not S.IsActive() then hook.Remove("Think","NetricsaCodexKeys");return end
   local function key(k,fn)
    local down=input.IsKeyDown(k);if down and not pressed[k] and not gui.IsGameUIVisible() and not gui.IsConsoleVisible() then fn() end;pressed[k]=down

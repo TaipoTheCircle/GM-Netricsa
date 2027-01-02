@@ -146,7 +146,7 @@ function M.BuildTab(content,tab)
  for _,entry in ipairs(entries) do add(entry) end
  scroll:GetCanvas():SetTall(math.max(h,pos))
  scroll:InvalidateLayout(true)
- timer.Simple(0,function() if IsValid(scroll) then scroll:InvalidateLayout(true);bar:SetScroll(targetY) end end)
+ NetricsaUIPause.Simple(0,function() if IsValid(scroll) then scroll:InvalidateLayout(true);bar:SetScroll(targetY) end end)
  local current=nil
  scroll.Think=function(self)
   if (self._checked or 0)>RealTime() then return end;self._checked=RealTime()+.15
@@ -209,7 +209,7 @@ function M.BuildFrame(frame,change)
  button(frame,tr(2),bx+bw*.25,by+bh*.916,bw*.13,bh*.045,function()options("language")end)
  button(frame,tr(3),bx+bw*.74,by+bh*.916,bw*.13,bh*.045,function()frame:Close()end)
  local pressed={}
- hook.Add("Think","NetricsaMediEvilKeys",function()
+ NetricsaUIPause.AddThink("NetricsaMediEvilKeys",function()
   if not IsValid(frame) or not frame:IsVisible() or not M.IsActive() then hook.Remove("Think","NetricsaMediEvilKeys");return end
   local function k(code,fn) local down=input.IsKeyDown(code);if down and not pressed[code] and not gui.IsGameUIVisible() and not gui.IsConsoleVisible() then fn()end;pressed[code]=down end
   k(KEY_UP,function()if content._medMove then content._medMove(-1)end end)

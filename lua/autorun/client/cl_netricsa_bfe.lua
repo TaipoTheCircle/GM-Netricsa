@@ -342,7 +342,7 @@ function B.CreateDescription(parent)
 end
 function B.AnimateText(rt,text)
     if not B.IsActive() or not rt._bfeDescription then return false end
-    timer.Remove("NetricsaTextAnim");rt:SetText(text);return true
+    NetricsaUIPause.Remove("NetricsaTextAnim");rt:SetText(text);return true
 end
 local function ease(t)t=math.Clamp(t,0,1);return t*t*(3-2*t)end
 local function validModel(path)
@@ -801,7 +801,7 @@ local function wrapEntryButtons(scr,preview,text,modelTab)
                 if modelTab and not IsValid(preview:GetEntity()) then return action(self,...) end
                 local args={...};local token=preview._bfeClickToken
                 preview._bfeCollapseStart=RealTime();text:SetVisible(false)
-                timer.Simple(.20,function()
+                NetricsaUIPause.Simple(.20,function()
                     if not IsValid(self) or not IsValid(preview) or preview._bfeClickToken~=token or not B.IsActive() then return end
                     if IsValid(frame) and frame._bfeClosing then return end
                     action(self,unpack(args))

@@ -98,7 +98,7 @@ function I.BuildTab(content,tab)
  local list=vgui.Create("DScrollPanel",content);list:SetPos(0,28*s);list:SetSize(454*s,372*s);local scroll=list:GetVBar();scroll:SetWide(7*s);scroll.Paint=function(self,w,h)rect(0,0,w,h,Color(3,3,3,70))end;scroll.btnGrip.Paint=function(self,w,h)rect(0,0,w,h,Color(172,29,38,210))end;if IsValid(scroll.btnUp)then scroll.btnUp.Paint=function()end end;if IsValid(scroll.btnDown)then scroll.btnDown.Paint=function()end end
  local canvas=list:GetCanvas();local art=panel(content,477,0,475,194,s);local model=vgui.Create("DModelPanel",art);model:SetPos(4*s,0);model:SetSize(467*s,194*s);model:SetVisible(false);model:SetFOV(38);model:SetMouseInputEnabled(true)
  model.LayoutEntity=function(self,ent)
-  local yaw=self._ihrbYaw or -22;if self._drag then yaw=yaw+(gui.MouseX()-self._dragX)*.4 else yaw=yaw+RealTime()*12 end;ent:SetAngles(Angle(0,yaw%360,0));self:RunAnimation()
+  local yaw=self._ihrbYaw or -22;if self._drag then yaw=yaw+(gui.MouseX()-self._dragX)*.4 else yaw=yaw+RealTime()*12 end;ent:SetAngles(Angle(0,yaw%360,0));NetricsaUIPause.Animate(self)
  end
  model.OnMousePressed=function(self,c)if c==MOUSE_LEFT then self._ihrbYaw=(self._ihrbYaw or -22)+RealTime()*12;self._drag=true;self._dragX=gui.MouseX();self:MouseCapture(true)end end
  model.OnMouseReleased=function(self,c)if c==MOUSE_LEFT and self._drag then self._ihrbYaw=(self._ihrbYaw or -22)+(gui.MouseX()-self._dragX)*.4-RealTime()*12;self._drag=nil;self:MouseCapture(false)end end
@@ -165,7 +165,7 @@ function I.BuildFrame(frame,change)
  local back=vgui.Create("DButton",frame);back:SetText("");back:SetPos(bx+54*s,by+517*s);back:SetSize(175*s,42*s);back.Paint=function(self,a,b)local x=2*s;draw.SimpleText(caps(tr(1)),"IHRB_back",x,b/2,white,TEXT_ALIGN_LEFT,TEXT_ALIGN_CENTER);surface.SetFont("IHRB_back");local tw=surface.GetTextSize(caps(tr(1)));draw.SimpleText("ESC","IHRB_nav",x+tw+7*s,b/2,red,TEXT_ALIGN_LEFT,TEXT_ALIGN_CENTER)end;back.DoClick=function()frame:Close()end
  button(frame,tr(2),bx/s+742,by/s+521,110,26,s,function()menu("style")end);button(frame,tr(3),bx/s+852,by/s+521,110,26,s,function()menu("language")end)
  local nativeClose=frame.Close;frame._codexNativeClose=true;frame.Close=function(self)if not self._ihrbClosed then self._ihrbClosed=true;hook.Run("OnNetricsaClosed")end;nativeClose(self)end
- local pressed={};hook.Add("Think","NetricsaIHRBKeys",function()
+ local pressed={};NetricsaUIPause.AddThink("NetricsaIHRBKeys",function()
   if not IsValid(frame)or not frame:IsVisible()or not I.IsActive()then hook.Remove("Think","NetricsaIHRBKeys");return end
   local function key(code,fn)local down=input.IsKeyDown(code);if down and not pressed[code]and not gui.IsGameUIVisible()and not gui.IsConsoleVisible()then fn()end;pressed[code]=down end
   key(KEY_ESCAPE,function()frame:Close()end);key(KEY_F1,function()cycle(-1)end);key(KEY_F2,function()cycle(1)end);key(KEY_LEFT,function()if content._ihrbPrev then content._ihrbPrev()end end);key(KEY_RIGHT,function()if content._ihrbNext then content._ihrbNext()end end)

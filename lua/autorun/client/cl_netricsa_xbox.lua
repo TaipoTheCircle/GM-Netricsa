@@ -300,7 +300,7 @@ function S.BuildFrame(frame,change)
      art.LayoutEntity=function(self,ent)
       local a=Angle(0,state.rotation and S.RotationYaw(state.rotation,RealTime()) or -33,0);ent:SetAngles(a)
       local c=Vector(center.x,center.y,center.z);c:Rotate(a);ent:SetPos(-c)
-      if k=="enemies" then self:RunAnimation() end
+      if k=="enemies" then NetricsaUIPause.Animate(self) end
      end
      if k=="enemies" and NetricsaNPCWeaponPreview and NetricsaNPCWeaponPreview.Refresh then pcall(NetricsaNPCWeaponPreview.Refresh,art,e,row.class)end
      state.modelCamera={dist=dist,pitch=pitch};art:SetVisible(false);state.model=true;return

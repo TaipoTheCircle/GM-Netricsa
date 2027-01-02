@@ -199,7 +199,7 @@ function B.BuildFrame(frame,change)
  frame._codexNativeClose=true
  frame.Close=function(self) if not self._bookClosed then self._bookClosed=true;snd("itm_book_close");hook.Run("OnNetricsaClosed") end;nativeClose(self) end
  local pressed={}
- hook.Add("Think","NetricsaOblivionKeys",function()
+ NetricsaUIPause.AddThink("NetricsaOblivionKeys",function()
   if not IsValid(frame) or not frame:IsVisible() or not B.IsActive() then hook.Remove("Think","NetricsaOblivionKeys");return end
   local function key(k,fn) local down=input.IsKeyDown(k);if down and not pressed[k] and not gui.IsGameUIVisible() and not gui.IsConsoleVisible() then fn() end;pressed[k]=down end
   key(KEY_F2,function()NetricsaTabs.SwitchTab(L("tabs","statistics"))end)

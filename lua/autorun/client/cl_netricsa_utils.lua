@@ -87,8 +87,8 @@ end
         local i = 0
         step = step or 2
         speed = speed or 0.01
-        timer.Remove("NetricsaTextAnim")
-        timer.Create("NetricsaTextAnim", speed, math.ceil(#text / step), function()
+        NetricsaUIPause.Remove("NetricsaTextAnim")
+        NetricsaUIPause.Create("NetricsaTextAnim", speed, math.ceil(#text / step), function()
             if not IsValid(rt) then return end
 
             i = i + step
@@ -96,7 +96,7 @@ end
             rt:AppendText(part)
 
             if i >= utf8.len(text) then
-                timer.Remove("NetricsaTextAnim")
+                NetricsaUIPause.Remove("NetricsaTextAnim")
             end
         end)
     end

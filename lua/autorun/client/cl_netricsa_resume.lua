@@ -79,7 +79,7 @@ function R.Attach(frame)
         local panel=_G.NetricsaContentPanel
         local tab=_G.NetricsaCurrentTab
         local list=findList(panel)
-        timer.Simple(0,function()
+        NetricsaUIPause.Simple(0,function()
             if IsValid(frame) and IsValid(list) and _G.NetricsaCurrentTab==tab then
                 list:InvalidateLayout(true)
                 local bar=list:GetVBar()
@@ -89,7 +89,7 @@ function R.Attach(frame)
     end
 end
 local wasRight=false
-hook.Add("Think","Netricsa_RightMouseClose",function()
+NetricsaUIPause.AddThink("Netricsa_RightMouseClose",function()
     local down=input.IsMouseDown(MOUSE_RIGHT)
     local pressed=down and not wasRight
     wasRight=down

@@ -13,15 +13,9 @@ MENACE:     Très élevé
 
 DESCRIPTION:
 
-La Tueuse est l'un des ennemis les plus emblématiques et terrifiants de l'île. Créée en tant que représentation de l'exécution par décapitation, son corps est épouvantablement mêlé : sa tête est détachée et maintenue au-dessus de son corps par la chair et l'acier, tandis que ses membres se sont transformés en longues lames mortelles.
+Ces monstres, qui comptent encore aujourd'hui parmi les plus nombreux, furent les premiers à émerger. Leurs têtes semblent détachées du corps, à peine retenues par des tiges d'acier. Leurs bras et leurs jambes se terminent en lames affûtées. D'un côté, ces créatures symbolisent manifestement des victimes décapitées ; de l'autre, je ne me souviens pas que quiconque ait été exécuté de cette façon à Abbott. Après tout, à Carnate, tout est possible.
 
-Les tueuses se déplacent avec une agilité anti-naturelle, capables de s'écraser le long des murs et des plafonds, de tomber sur les victimes ou de les abattre de « plus haut ». Ils sont souvent entendus avant d'être vus - leurs lames grattent et murmurent, donnant leur approche.
-
-J'ai d'abord vu ces créatures sauter du sol lui-même, leur tête est détachée de leur torse, tenue à l'écart par des contraptions hideuses. leurs membres ont été remplacés par des lames d'acier le plus tranchant.
-
-À mes yeux, ils semblent être une manifestation de décapitation, mais il semble improbable que quelqu'un ait jamais eu sa tête coupée à Abbott. Sur le carnage, tout est possible.
-
-J'ai surnommé ces monstres tueuses.
+J'ai décidé de les appeler Slayers.
 
 CONSEILS:
 

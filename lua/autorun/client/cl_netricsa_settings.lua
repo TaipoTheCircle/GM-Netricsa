@@ -48,7 +48,7 @@ if CLIENT then
     local classicKeyDown=false
     local middleDown=false
     local middleEnabled=CreateClientConVar("netricsa_middle_mouse","1",true,false,"Optional middle mouse button opens/closes NETRICSA alongside the configured keyboard key")
-    hook.Add("Think", "Netricsa_CustomOpenKey", function()
+    NetricsaUIPause.AddThink("Netricsa_CustomOpenKey", function()
         local key = StringToKey(GetConVar(cvar_name):GetString())
         local down = input.IsKeyDown(key)
         local pressed = down and not classicKeyDown
@@ -68,15 +68,15 @@ if CLIENT then
             if IsValid(frame) and frame:IsVisible() and (frame._classicNativeClose or frame._bfeNativeClose or frame._codexNativeClose or middlePressed) then
                 local focus=vgui.GetKeyboardFocus()
                 if IsValid(focus) and focus:GetName()=="DTextEntry" then return end
-                Netricsa_LastPress=CurTime()
+                Netricsa_LastPress=RealTime()
                 -- Classic/BFE fire their close event when the animation finishes.
                 if middlePressed and not frame._classicNativeClose and not frame._bfeNativeClose and not frame._codexNativeClose then hook.Run("OnNetricsaClosed") end
                 frame:Close()
                 return
             end
             if vgui.CursorVisible() then return end
-            if not Netricsa_LastPress or CurTime()-Netricsa_LastPress>.5 then
-                Netricsa_LastPress=CurTime()
+            if not Netricsa_LastPress or RealTime()-Netricsa_LastPress>.5 then
+                Netricsa_LastPress=RealTime()
                 if OpenNetricsa then OpenNetricsa() end
             end
             return
@@ -84,8 +84,8 @@ if CLIENT then
         -- Non-Classic behavior remains unchanged.
         if vgui.CursorVisible() then return end
         if down then
-            if not Netricsa_LastPress or CurTime() - Netricsa_LastPress > 0.5 then
-                Netricsa_LastPress = CurTime()
+            if not Netricsa_LastPress or RealTime() - Netricsa_LastPress > 0.5 then
+                Netricsa_LastPress = RealTime()
                 if OpenNetricsa then
                     OpenNetricsa()
                 end
@@ -199,8 +199,20 @@ if CLIENT then
             local readingLabels=({ru={"Запоминать последнюю открытую карточку","При следующем открытии ИНЕРТАНа восстановить последний раздел и запись.","Закрывать ИНЕРТАН правой кнопкой мыши"},en={"Remember last viewed card","Resume the last section and entry when opening NETRICSA.","Right mouse button closes NETRICSA"},fr={"Mémoriser la dernière fiche","Reprendre la dernière rubrique et fiche à la réouverture.","Fermer NETRICSA avec le bouton droit"},de={"Letzten Eintrag merken","Beim Öffnen zum letzten Bereich und Eintrag zurückkehren.","NETRICSA mit rechter Maustaste schließen"}})[CurrentLang or "en"]
             readingLabels=readingLabels or {"Remember last viewed card","Resume the last section and entry when opening NETRICSA.","Right mouse button closes NETRICSA"}
             panel:CheckBox(readingLabels[3],"netricsa_right_mouse_close")
+            panel:CheckBox(({ru="Пауза при открытии ИНЕРТАНа (одиночная игра)",en="Pause when NETRICSA is open (singleplayer)",fr="Pause pendant NETRICSA (solo)",de="Spielpause waehrend NETRICSA (Einzelspieler)"})[CurrentLang or "en"] or "Pause when NETRICSA is open (singleplayer)","netricsa_pause_singleplayer")
             panel:CheckBox(readingLabels[1],"netricsa_remember_reading")
             panel:Help(readingLabels[2])
+            local grant=panel:Button(({ru="Выдать все сообщения",en="Give all messages",fr="Donner tous les messages",de="Alle Nachrichten freischalten"})[CurrentLang or "en"] or "Give all messages")
+            grant.DoClick=function()
+                if not NetricsaCatalogGrant or not NetricsaCatalogGrant.Request then notification.AddLegacy(UT().failed,NOTIFY_ERROR,4);return end
+                grant:SetEnabled(false)
+                local started=NetricsaCatalogGrant.Request(function(ok,n)
+                    if IsValid(grant) then grant:SetEnabled(true) end
+                    local msg=ok and (UT().done..string.format(" +%d / +%d / +%d",n.maps,n.enemies,n.weapons)) or UT().failed
+                    notification.AddLegacy(msg,ok and NOTIFY_GENERIC or NOTIFY_ERROR,4)
+                end)
+                if not started then grant:SetEnabled(true) end
+            end
             local read=panel:Button(UT().read)
             read.DoClick=function() utilityAction("ReadAllMessages") end
             local clear=panel:Button(UT().clear)

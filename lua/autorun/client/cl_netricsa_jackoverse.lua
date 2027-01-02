@@ -140,7 +140,7 @@ function J.BuildTab(content,tab)
   elseif not IsValid(self.model) or not self.model:IsVisible() then draw.SimpleText(tr(9),"JackoverseSmall",a/2,b/2,gray,TEXT_ALIGN_CENTER,TEXT_ALIGN_CENTER) end
  end
  local model=vgui.Create("DModelPanel",portrait);model:SetPos(7,7);model:SetSize(pw-14,h*.53-14);model:SetVisible(false);portrait.model=model
- model.LayoutEntity=function(self,ent) if NetricsaClassic and NetricsaClassic.AnimationEnabled and not NetricsaClassic.AnimationEnabled() then return end;self:RunAnimation() end
+ model.LayoutEntity=function(self,ent) if NetricsaClassic and NetricsaClassic.AnimationEnabled and not NetricsaClassic.AnimationEnabled() then return end;NetricsaUIPause.Animate(self) end
  if NetricsaNPCWeaponPreview then NetricsaNPCWeaponPreview.Install(model) end
  local dataPanel=vgui.Create("DPanel",left);dataPanel:SetPos(0,h*.53+gap);dataPanel:SetSize(pw,h*.47-gap);dataPanel.Paint=function(self,a,b)draw.RoundedBox(6,0,0,a,b,navy)end
  label(dataPanel,kind=="enemies" and tr(1) or tr(2),"JackoverseHeading",pad,3,pw-pad*2,math.max(24,h*.065),white,4)
@@ -204,7 +204,7 @@ function J.BuildFrame(frame,change)
  button(frame,tr(7),w-side-fw,h-footer,fw,footer,function()frame:Close()end)
  local native=frame.Close;frame._codexNativeClose=true
  frame.Close=function(self)if not self._jackClosed then self._jackClosed=true;hook.Run("OnNetricsaClosed")end;native(self)end
- local pressed={};hook.Add("Think","NetricsaJackoverseKeys",function()
+ local pressed={};NetricsaUIPause.AddThink("NetricsaJackoverseKeys",function()
   if not IsValid(frame) or not frame:IsVisible() or not J.IsActive()then hook.Remove("Think","NetricsaJackoverseKeys");return end
   local function key(k,fn)local down=input.IsKeyDown(k);if down and not pressed[k] and not gui.IsGameUIVisible() and not gui.IsConsoleVisible()then fn()end;pressed[k]=down end
   key(KEY_F2,function()NetricsaTabs.SwitchTab(L("tabs","statistics"))end)

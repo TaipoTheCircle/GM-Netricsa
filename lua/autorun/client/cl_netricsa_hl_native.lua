@@ -182,7 +182,7 @@ function S.BuildTab(content,tab)
  for i=-4,4 do line(w*.5+i*w*.12,h*.98,w*.5+i*w*.04,h*.6,color(P.accent,35))end
  line(w*.5-10*s,h*.5,w*.5+10*s,h*.5,color(P.accent,75));line(w*.5,h*.5-10*s,w*.5,h*.5+10*s,color(P.accent,75))end
  local model=vgui.Create("DModelPanel",art);model:SetPos(8*X,5*Y);model:SetSize((aw-16)*X,(ah-11)*Y);model:SetFOV(40);model:SetMouseInputEnabled(false);model:SetVisible(false)
- model.LayoutEntity=function(self,ent)ent:SetAngles(Angle(0,RealTime()*20%360,0));self:RunAnimation()end
+ model.LayoutEntity=function(self,ent)ent:SetAngles(Angle(0,RealTime()*20%360,0));NetricsaUIPause.Animate(self)end
  if NetricsaNPCWeaponPreview then NetricsaNPCWeaponPreview.Install(model)end
  local photo=panel(art,10,8,aw-20,ah-16,s)
  photo.Paint=function(self,w,h)
@@ -307,7 +307,7 @@ function S.BuildFrame(frame,change)
  local nativeClose=frame.Close;frame._codexNativeClose=true
  frame.Close=function(self)if not self._hlClosed then self._hlClosed=true;snd("back2");hook.Run("OnNetricsaClosed")end;nativeClose(self)end
  local pressed={}
- hook.Add("Think","NetricsaHLNativeKeys",function()
+ NetricsaUIPause.AddThink("NetricsaHLNativeKeys",function()
   if not IsValid(frame) or not frame:IsVisible()or not S.IsActive()then hook.Remove("Think","NetricsaHLNativeKeys");return end
   local function key(k,fn)local down=input.IsKeyDown(k);if down and not pressed[k] and not gui.IsGameUIVisible()and not gui.IsConsoleVisible()then fn()end;pressed[k]=down end
   key(KEY_ESCAPE,function()frame:Close()end)

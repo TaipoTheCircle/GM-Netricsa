@@ -47,7 +47,7 @@ local function ownedPanel()
     if (NetricsaNext and NetricsaNext.IsActive()) or (NetricsaXbox and NetricsaXbox.IsActive()) or (NetricsaAdvance and NetricsaAdvance.IsActive()) or (NetricsaBuild and NetricsaBuild.IsActive()) or (NetricsaOblivion and NetricsaOblivion.IsActive()) then return end
     -- BFE uses the operating-system cursor; prepare() restores any previous
     -- Classic cursor ownership immediately on a hot style switch.
-    if (NetricsaBFE and NetricsaBFE.IsActive()) or (NetricsaHD and NetricsaHD.IsActive()) or (NetricsaShatterverse and NetricsaShatterverse.IsActive()) or (NetricsaJackoverse and NetricsaJackoverse.IsActive()) or (NetricsaPrototype and NetricsaPrototype.IsActive()) or (NetricsaAlpha and NetricsaAlpha.IsActive()) or (NetricsaBogusDetour and NetricsaBogusDetour.IsActive()) then return end
+    if (NetricsaBFE and NetricsaBFE.IsActive()) or (NetricsaHD and NetricsaHD.IsActive()) or (NetricsaShatterverse and NetricsaShatterverse.IsActive()) or (NetricsaSuffering and NetricsaSuffering.IsActive()) or (NetricsaSomeoneFishy and NetricsaSomeoneFishy.IsActive()) or (NetricsaJackoverse and NetricsaJackoverse.IsActive()) or (NetricsaPrototype and NetricsaPrototype.IsActive()) or (NetricsaAlpha and NetricsaAlpha.IsActive()) or (NetricsaBogusDetour and NetricsaBogusDetour.IsActive()) then return end
     if NetricsaIsEnabled and not NetricsaIsEnabled() then return end
     if not IsValid(NetricsaFrame) or not NetricsaFrame:IsVisible() then return end
     if gui.IsGameUIVisible() or gui.IsConsoleVisible() or not materialForStyle() then return end

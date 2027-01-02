@@ -371,7 +371,9 @@ net.Receive("Netricsa_AddWeapon", function()
     
     print("[Netricsa DEBUG] AddWeapon received! Class:", class, "MDL:", mdl)
 
-    if not WEAPONS[class] then
+    if WEAPONS[class] and WEAPONS[class].catalogOnly then
+        WEAPONS[class].mdl=mdl;WEAPONS[class].catalogOnly=nil;SaveProgress()
+    elseif not WEAPONS[class] then
         WEAPONS[class] = { mdl = mdl }
         NetricsaData.WEAPONS = WEAPONS
         SaveProgress()
@@ -773,6 +775,61 @@ end)
     local function UtilityRefresh()
         NetricsaData.showScan = false
         if NetricsaMain and NetricsaMain.RefreshInterface then NetricsaMain.RefreshInterface() end
+    end
+    -- Explicit catalog grant: merge once, retain all discovered appearances, read flags and score.
+    function NetricsaData.GrantCatalogRows(rows)
+        if is_loading_process or type(rows)~="table" then return false end
+        local oldMaps,oldEnemies,oldWeapons,oldRead,oldSuppress=SAVED_MAPS,ENEMIES,WEAPONS,READ_STATUS,suppressCurrentMap
+        local function copy(t)local result={};for k,v in pairs(t or {}) do result[k]=v end;return result end
+        SAVED_MAPS,ENEMIES,WEAPONS=copy(oldMaps),copy(oldEnemies),copy(oldWeapons)
+        READ_STATUS={maps=copy(oldRead.maps),enemies=copy(oldRead.enemies),weapons=copy(oldRead.weapons)}
+        local count={maps=0,enemies=0,weapons=0,textOnly=0}
+        local function validKey(k)return type(k)=="string" and #k>0 and #k<200 and k:match("^[%w_%-%.]+$") end
+        for key in pairs(rows.maps or {}) do
+            if validKey(key) and not SAVED_MAPS[key] then SAVED_MAPS[key]=true;READ_STATUS.maps[key]=nil;count.maps=count.maps+1 end
+        end
+        for key,v in pairs(rows.enemies or {}) do
+            if validKey(key) and type(v)=="table" then
+                local alias=GetNPCAliasKey(key)
+                if not ENEMIES[alias] then
+                    local mdl=type(v.mdl)=="string" and file.Exists(v.mdl,"GAME") and v.mdl or ""
+                    ENEMIES[alias]={mdl=mdl,skin=math.max(0,tonumber(v.skin) or 0),bodygroups={},score=GetScoreForNPC(alias),
+                        originalClasses={[key]=true},color=Color(255,255,255,255),scale=1,catalogOnly=mdl=="",maxHealth=tonumber(v.maxHealth)}
+                    READ_STATUS.enemies[alias]=nil;count.enemies=count.enemies+1;if mdl=="" then count.textOnly=count.textOnly+1 end
+                end
+            end
+        end
+        for key,v in pairs(rows.weapons or {}) do
+            if validKey(key) and type(v)=="table" and not WEAPONS[key] then
+                local mdl=NetricsaData.WeaponPreviewModel(key,type(v.mdl)=="string" and v.mdl or "")
+                if type(mdl)~="string" or not file.Exists(mdl,"GAME") then mdl="" end
+                WEAPONS[key]={mdl=mdl,catalogOnly=mdl==""}
+                READ_STATUS.weapons[key]=nil;count.weapons=count.weapons+1;if mdl=="" then count.textOnly=count.textOnly+1 end
+            end
+        end
+        if count.maps+count.enemies+count.weapons==0 then
+            SAVED_MAPS,ENEMIES,WEAPONS,READ_STATUS=oldMaps,oldEnemies,oldWeapons,oldRead
+            return true,count
+        end
+        local raw=file.Read(NetricsaData.PROGRESS_FILE,"DATA")
+        local oldBackup=file.Read(NetricsaData.BACKUP_FILE,"DATA")
+        if raw and raw~="" then
+            local prefix="netricsa_before_catalog_"..tostring(os.time());local backup=prefix..".json";local i=0
+            while file.Exists(backup,"DATA") and i<999 do i=i+1;backup=prefix.."_"..i..".json" end
+            if file.Exists(backup,"DATA") then SAVED_MAPS,ENEMIES,WEAPONS,READ_STATUS=oldMaps,oldEnemies,oldWeapons,oldRead;return false end
+            file.Write(backup,raw)
+            if file.Read(backup,"DATA")~=raw then SAVED_MAPS,ENEMIES,WEAPONS,READ_STATUS=oldMaps,oldEnemies,oldWeapons,oldRead;return false end
+        end
+        suppressCurrentMap=false
+        if not SaveProgress(true,true) then
+            SAVED_MAPS,ENEMIES,WEAPONS,READ_STATUS,suppressCurrentMap=oldMaps,oldEnemies,oldWeapons,oldRead,oldSuppress
+            NetricsaData.SAVED_MAPS,NetricsaData.ENEMIES,NetricsaData.WEAPONS,NetricsaData.READ_STATUS=oldMaps,oldEnemies,oldWeapons,oldRead
+            if raw then file.Write(NetricsaData.PROGRESS_FILE,raw) end
+            if oldBackup then file.Write(NetricsaData.BACKUP_FILE,oldBackup) end
+            return false
+        end
+        UtilityRefresh()
+        return true,count
     end
     function NetricsaData.ReadAllMessages()
         if is_loading_process then return false end

@@ -76,6 +76,8 @@ end
         contentPanel._hdList=nil;contentPanel._hdBottom=nil
         if NetricsaPrototype and NetricsaPrototype.IsActive() and NetricsaPrototype.BuildTab(contentPanel,tabName) then return end
         if NetricsaAlpha and NetricsaAlpha.IsActive() and NetricsaAlpha.BuildTab(contentPanel,tabName) then return end
+        if NetricsaSuffering and NetricsaSuffering.IsActive() and NetricsaSuffering.BuildTab(contentPanel,tabName) then return end
+        if NetricsaSomeoneFishy and NetricsaSomeoneFishy.IsActive() and NetricsaSomeoneFishy.BuildTab(contentPanel,tabName) then return end
         if NetricsaJackoverse and NetricsaJackoverse.IsActive() and NetricsaJackoverse.BuildTab(contentPanel,tabName) then return end
         if NetricsaIHRB and NetricsaIHRB.IsActive() and NetricsaIHRB.BuildTab(contentPanel,tabName) then return end
         if NetricsaMediEvil and NetricsaMediEvil.IsActive() and NetricsaMediEvil.BuildTab(contentPanel,tabName) then return end
@@ -387,13 +389,13 @@ function modelPanel:LayoutEntity(ent)
     -- Если сейчас перетаскивание, обновляем позицию и запоминаем время
     if self.isDragging then
         self.currentAngle = ent:GetAngles()
-        self.lastDragTime = CurTime()
+        self.lastDragTime = RealTime()
         self.userAngle = ent:GetAngles()  -- Запоминаем угол пользователя
     else
         -- Если не перетаскиваем, плавно возвращаемся к целевому углу
         
         -- Проверяем, прошло ли достаточно времени после последнего перетаскивания
-        local timeSinceDrag = CurTime() - self.lastDragTime
+        local timeSinceDrag = RealTime() - self.lastDragTime
         
         if timeSinceDrag > self.returnDelay and self.userAngle then
             -- Плавно интерполируем от запомненного угла пользователя к целевому
@@ -438,7 +440,7 @@ function modelPanel:LayoutEntity(ent)
     -- Применяем текущий угол к модели
     ent:SetAngles(self.currentAngle)
     
-    self:RunAnimation()
+    NetricsaUIPause.Animate(self)
 end
 
 -- Обработка мыши
@@ -471,7 +473,7 @@ end
 function modelPanel:OnMouseReleased(mouseCode)
     if mouseCode == MOUSE_LEFT and self.isDragging then
         self.isDragging = false
-        self.lastDragTime = CurTime()  -- Запоминаем время отпускания
+        self.lastDragTime = RealTime()  -- Запоминаем время отпускания
         
         -- Обновляем userAngle последним положением
         local ent = self:GetEntity()
@@ -560,6 +562,13 @@ local function OpenEnemy(npcClass)
         entData.bodygroups = {}
     end
     
+    if entData.catalogOnly then
+        modelPanel:SetVisible(false)
+        if NetricsaNPCWeaponPreview then NetricsaNPCWeaponPreview.Clear(modelPanel) end
+        NetricsaUtils.SetAnimatedText(descBox,NetricsaData.LoadDescription(keyToCheck) or "No data available.",10,0.005)
+        return
+    end
+    modelPanel:SetVisible(true)
     local displayModel = entData.mdl or "models/props_c17/oildrum001.mdl"
     if RF2ResolvePaintedPreview then displayModel=RF2ResolvePaintedPreview(npcClass,displayModel) end
     local butterflyPreview = (npcClass == "npc_tes_si_butterfly" or keyToCheck == "npc_tes_si_butterfly")
@@ -997,18 +1006,18 @@ function modelPanel:LayoutEntity(ent)
     
     -- ДЛЯ ОРУЖИЯ АВТО-ВРАЩЕНИЕ ВСЕГДА ВКЛЮЧЕНО (игнорируем конвар)
     -- При авто-вращении цель зависит от времени (только по горизонтали)
-    self.targetAngle = Angle(0, RealTime() *30 % 360, 0) -- МЕДЛЕННОЕ вращение
+    self.targetAngle = self._classicNativeWeapon and Angle(-10, RealTime() *100 % 360, 0) or Angle(0, RealTime() *30 % 360, 0) -- МЕДЛЕННОЕ вращение
     
     -- Если сейчас перетаскивание, обновляем позицию и запоминаем время
     if self.isDragging then
         self.currentAngle = ent:GetAngles()
-        self.lastDragTime = CurTime()
+        self.lastDragTime = RealTime()
         self.userAngle = ent:GetAngles()  -- Запоминаем угол пользователя
     else
         -- Если не перетаскиваем, плавно возвращаемся к целевому углу
         
         -- Проверяем, прошло ли достаточно времени после последнего перетаскивания
-        local timeSinceDrag = CurTime() - self.lastDragTime
+        local timeSinceDrag = RealTime() - self.lastDragTime
         
         if timeSinceDrag > self.returnDelay and self.userAngle then
             -- Плавно интерполируем от запомненного угла пользователя к целевому
@@ -1022,14 +1031,14 @@ function modelPanel:LayoutEntity(ent)
             local targetY = self.targetAngle.y
             
             -- Для вертикали возвращаемся к 0 (горизонтально)
-            local targetP = 0
+            local targetP = self.targetAngle.p
             
             -- Находим кратчайший путь для горизонтали
             local diffY = (targetY - startAngle.y + 540) % 360 - 180
             local newY = startAngle.y + diffY * progress
             
             -- Вертикаль интерполируем к 0
-            local newP = startAngle.p * (1 - progress)
+            local newP = startAngle.p * (1 - progress) + targetP * progress
             
             self.currentAngle = Angle(newP, newY, 0)
             
@@ -1049,7 +1058,7 @@ function modelPanel:LayoutEntity(ent)
     -- Применяем текущий угол к модели
     ent:SetAngles(self.currentAngle)
     
-    self:RunAnimation()
+    NetricsaUIPause.Animate(self)
 end
 
 -- Обработка мыши (та же, что и раньше)
@@ -1078,7 +1087,7 @@ end
 function modelPanel:OnMouseReleased(mouseCode)
     if mouseCode == MOUSE_LEFT and self.isDragging then
         self.isDragging = false
-        self.lastDragTime = CurTime()
+        self.lastDragTime = RealTime()
         
         local ent = self:GetEntity()
         if IsValid(ent) then
@@ -1148,6 +1157,12 @@ end
                 NetricsaData.READ_STATUS.weapons[class] = true
                 NetricsaData.SaveProgress()
                 local data = NetricsaData.WEAPONS[class]
+                if data.catalogOnly then
+                    modelPanel:SetVisible(false)
+                    NetricsaUtils.SetAnimatedText(descBox,NetricsaData.LoadDescription(class) or "No data available.",10,0.005)
+                    return
+                end
+                modelPanel:SetVisible(true)
                 if NetricsaBFE.IsActive() then
                     local mdl=NetricsaBFE.WeaponModel(class,data.mdl)
                     if mdl then modelPanel:SetModel(mdl) else NetricsaBFE.BeginEmpty(modelPanel,class) end
